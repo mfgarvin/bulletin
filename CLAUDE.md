@@ -786,6 +786,37 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.42 (2026-11-24) - A dated Mass outlives the bulletin that announced it; Christmas is never a restatement
+
+For the app's Christmas card (Introibo, `lib/utils/christmas.dart`), which
+reads a parish's dated Dec 24 (from noon) / Dec 25 Masses as its Christmas
+schedule.
+
+**Carry-forward (`_carry_dated_masses`, `database/notion.py`).** A dated Mass
+used to live exactly as long as the bulletin kept printing it: the write is
+wholesale and the holiday splice takes dated entries from the new extraction
+only. A parish announcing Christmas on Dec 6 and running a different insert on
+Dec 13 lost Christmas for that week. Now a stored dated Mass from today to
+`DATED_MASS_HORIZON_DAYS` out survives a bulletin that does not mention its
+date. **The newest bulletin is authoritative per date**: any dated Mass on a
+date replaces everything stored for it, so a revised Christmas Eve does not
+publish both versions; a restated date with *fewer* Masses than stored is a
+warning (partial reprint vs real change - only the bulletin settles it).
+Runs after the splice, which only touches recurring entries. Removing a
+carried Mass is `notion_fixes` `drop_masses` with its date. Replayed on the
+11-24 snapshot: all 241 future dated Masses carried when the extraction drops
+them, and an unchanged week is a no-op on all 189 rows. Known residue: the
+Holy Day "no Mass extracted for that date" warning still fires in Christmas
+week for a bulletin that relies on a carried schedule - it inspects the
+extraction, not what is written.
+
+**`_dedupe_masses` no longer drops a Christmas Mass as a restatement**
+(`_is_christmas_mass`: Dec 25, or Dec 24 from 12:00). Christmas Day 2026 is a
+Friday, so a "Christmas Day 8:30" beside a weekly Friday 8:30 was dropped -
+and the app now lets Christmas Masses displace the weekly ones on Dec 25, so
+the 8:30 would have vanished rather than shown twice. Dec 24 morning is an
+Advent weekday and still dedupes.
+
 ### v2.5.41 (2026-11-24) - Thanksgiving: the holiday Mass replaces the day; a printed year beats a guessed one
 
 Out of the 2026-11-21 triage (`docs/fixlog.md`).

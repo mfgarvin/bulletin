@@ -480,6 +480,17 @@ def _clean_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassTi
     return _dedupe_masses(kept, report)
 
 
+def _is_christmas_mass(mass: MassTime) -> bool:
+    """A dated Mass of Christmas: Dec 24 from noon (the vigil and the night),
+    or any time on Dec 25. Dec 24 *morning* is an Advent weekday - a dated
+    08:30 there really is the daily Mass restated, and stays droppable.
+    Mirrors `isChristmasMass` in the app's lib/utils/christmas.dart."""
+    d = mass.mass_date
+    if d is None or d.month != 12:
+        return False
+    return d.day == 25 or (d.day == 24 and mass.time >= 1200)
+
+
 def _dedupe_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassTime]:
     """Collapse exact duplicates and dated Masses that restate a recurring one."""
     from utils.monthly_recurrence import derive_ordinal  # local: keeps import light
@@ -534,12 +545,19 @@ def _dedupe_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassT
     # one-off if something about it differs — a different venue, an outdoor
     # setting, a special celebration. Otherwise it is the weekly Mass restated
     # under a date heading, and the app would show it twice.
+    #
+    # Christmas is exempt (`_is_christmas_mass`): there the dated list IS the
+    # day's schedule. The app shows a parish's Christmas Masses on their own
+    # card and lets them displace its weekly Masses on Dec 25, so a Christmas
+    # Day 08:30 dropped here for matching the weekly Friday 08:30 would vanish
+    # from the app entirely rather than appear twice.
     kept: list[MassTime] = []
     for mass in result:
         if (
             mass.mass_date is not None
             and (mass.day, mass.time) in recurring
             and not _DISTINCT_MASS_RE.search(mass.notes or "")
+            and not _is_christmas_mass(mass)
         ):
             report.repair(
                 f"mass: dropped dated Mass {mass.mass_date} {mass.day.value} "

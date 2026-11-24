@@ -10,6 +10,7 @@ from typing import Optional
 from notion_client import APIResponseError, AsyncClient
 
 from schemas import BulletinExtraction, ParishRecord
+from utils.bulletin_week import DATED_MASS_HORIZON_DAYS
 from utils.retry import retry_async
 
 from .base import DatabaseClient
@@ -188,6 +189,84 @@ def _slot_label(entry: dict, day_key: str) -> str:
     """'0830' for a schedule entry, for the held-weekday log line."""
     time = entry.get("time", entry.get("start_time"))
     return f"{time:04d}" if isinstance(time, int) else str(time)
+
+
+def _carry_dated_masses(
+    stored: Optional[list[dict]],
+    new: list[dict],
+    today: date,
+    horizon_days: int = DATED_MASS_HORIZON_DAYS,
+) -> tuple[Optional[list[dict]], list[str], list[str]]:
+    """Keep stored future dated Masses that this week's bulletin did not reprint.
+
+    Until this, a dated Mass lived exactly as long as the bulletin kept
+    printing it: `save_extraction` writes the new list wholesale, and the
+    holiday splice deliberately takes dated entries from the new extraction
+    only. A parish that announces its Christmas schedule on Dec 6 and runs a
+    different insert on Dec 13 lost Christmas from the app for that week -
+    the most expensive week of the year to lose it. Advance notice of a dated
+    Mass is still true a week later; the bulletin has merely moved on.
+
+    **The newest bulletin is authoritative per date.** If it prints *any*
+    dated Mass for a date, it is restating that date's schedule and nothing
+    stored for the date is carried - so a revised Christmas Eve (10pm moved to
+    9pm) replaces the old one rather than publishing both. When the restated
+    date has fewer Masses than stored, that is returned as a warning: usually
+    a partial reprint (a "Children's Mass at 4" teaser), occasionally a real
+    change, and only the bulletin settles which.
+
+    Carried only from `today` (a past date has nothing to announce) to
+    `horizon_days` out (the extraction-time plausibility window, so a stored
+    year typo can't be kept alive past where it would have been dropped).
+    Removing a carried Mass is a Notion edit: `notion_fixes` `drop_masses`
+    with its date, and next week there is nothing stored to carry.
+
+    Returns `(entries, notes, warnings)`; entries is None when nothing was
+    carried, and the caller writes the new value unchanged.
+    """
+    if not stored:
+        return None, [], []
+
+    def when(e: dict) -> Optional[date]:
+        try:
+            return date.fromisoformat(e["mass_date"]) if e.get("mass_date") else None
+        except (TypeError, ValueError):
+            return None
+
+    restated: dict[date, int] = {}
+    for e in new:
+        d = when(e)
+        if d is not None:
+            restated[d] = restated.get(d, 0) + 1
+
+    last = today + timedelta(days=horizon_days)
+    carried: list[dict] = []
+    stored_by_date: dict[date, int] = {}
+    for e in stored:
+        d = when(e)
+        if d is None or not (today <= d <= last):
+            continue
+        stored_by_date[d] = stored_by_date.get(d, 0) + 1
+        if d not in restated:
+            carried.append(e)
+
+    warnings = [
+        f"Dated Masses on {d.isoformat()} went from {stored_by_date[d]} stored "
+        f"to {restated[d]} in this bulletin. The newest bulletin wins per date, "
+        f"so the others were not carried - check it is a revision and not a "
+        f"partial reprint (restore any via utils.notion_fixes)."
+        for d in sorted(stored_by_date)
+        if d in restated and restated[d] < stored_by_date[d]
+    ]
+    if not carried:
+        return None, [], warnings
+
+    labels = sorted(f"{e['mass_date']} {_slot_label(e, 'day')}" for e in carried)
+    notes = [
+        f"carried {len(carried)} dated Mass{'es' if len(carried) != 1 else ''} "
+        f"this bulletin did not reprint: {labels}"
+    ]
+    return new + carried, notes, warnings
 
 
 class NotionClient(DatabaseClient):
@@ -388,6 +467,15 @@ class NotionClient(DatabaseClient):
                 log.append(f"Holiday week: {note}")
             if spliced is not None:
                 entries, mass_json = spliced, json.dumps(spliced)
+            # After the splice, which only ever touches recurring entries.
+            carried, notes, carry_warnings = _carry_dated_masses(
+                stored, entries, date.today()
+            )
+            for note in notes:
+                log.append(f"Dated Masses: {note}")
+            retractions.extend(carry_warnings)
+            if carried is not None:
+                entries, mass_json = carried, json.dumps(carried)
             warning = self._partial_retraction(
                 row, "Mass Times", "Mass times",
                 self._recurring_keys(stored or [], "mass_date", "day", "time"),
