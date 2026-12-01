@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:49:22+00:00",
+  "generated_at": "2026-12-01T18:58:45+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
   "parish_count": 189,
   "parishes": [
@@ -1076,7 +1076,7 @@
     {
       "parish_id": "0116",
       "page_id": "2df29b8f-0e6e-8125-a2de-c7579c4ef0ba",
-      "last_edited_time": "2026-11-28T18:30:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -1100,7 +1100,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1830, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Thursday before First Saturday; or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1830, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Thursday before First Saturday; or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Advent Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -1397,7 +1397,7 @@
     {
       "parish_id": "0138",
       "page_id": "2df29b8f-0e6e-8196-b853-e1c72bc28a23",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -1421,7 +1421,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Wednesday\", \"start_time\": 845, \"end_time\": 930, \"end_next_day\": false, \"notes\": \"Wednesday before First Friday only\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"In the confessional\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Wednesday\", \"start_time\": 845, \"end_time\": 930, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Wednesday before First Friday only\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"In the confessional\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 830, \"end_time\": 945, \"end_next_day\": false, \"mass_date\": \"2026-12-18\", \"notes\": \"After daily Mass during the week before Christmas\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 830, \"end_time\": 945, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"After daily Mass during the week before Christmas\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 830, \"end_time\": 945, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"After daily Mass during the week before Christmas\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1830, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-13\", \"notes\": \"Advent Communal Penance\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -2253,7 +2253,7 @@
     {
       "parish_id": "0241",
       "page_id": "2df29b8f-0e6e-8164-87b9-f65d2e7da474",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -2277,7 +2277,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1830, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Advent confession schedule\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1530, \"end_next_day\": false, \"mass_date\": \"2026-12-19\", \"notes\": \"Advent confession schedule\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -2895,7 +2895,7 @@
     {
       "parish_id": "0414",
       "page_id": "2df29b8f-0e6e-8100-83b0-f89558dc754d",
-      "last_edited_time": "2026-11-28T18:39:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -2919,7 +2919,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Wednesday of each month\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"First Wednesday of each month\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Advent Penance Service\", \"cancelled\": false, \"site_label\": \"at St. Ann Church\"}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -3537,7 +3537,7 @@
     {
       "parish_id": "0571",
       "page_id": "2df29b8f-0e6e-8176-8787-e572904eee14",
-      "last_edited_time": "2026-11-28T18:37:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -3561,7 +3561,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1830, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -4393,7 +4393,7 @@
     {
       "parish_id": "0875",
       "page_id": "2df29b8f-0e6e-8176-abbc-e8fb7dcbb7ca",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4417,7 +4417,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 845, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1000, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 845, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1000, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 550, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-04\", \"notes\": \"Additional confessions (First Friday)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 730, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-04\", \"notes\": \"Additional confessions (First Friday)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-04\", \"notes\": \"Additional confessions (First Friday)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 730, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-05\", \"notes\": \"Additional confessions (First Saturday)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-05\", \"notes\": \"Additional confessions (First Saturday)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 730, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-19\", \"notes\": \"Additional confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": \"Additional confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1630, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"Additional confessions\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -4500,7 +4500,7 @@
     {
       "parish_id": "0882",
       "page_id": "2df29b8f-0e6e-8134-b02d-d8dbbd8dd2a7",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4524,7 +4524,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1630, \"end_time\": 1730, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"First Fridays or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1630, \"end_time\": 1730, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"First Fridays or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -4607,7 +4607,7 @@
     {
       "parish_id": "0884",
       "page_id": "2df29b8f-0e6e-81c8-bef3-de60123024dd",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4631,7 +4631,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Additional Christmas week confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Additional Christmas week confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": \"Additional Christmas week confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": \"Additional Christmas week confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"Additional Christmas week confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"Additional Christmas week confessions\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -4928,7 +4928,7 @@
     {
       "parish_id": "0920",
       "page_id": "2df29b8f-0e6e-81dc-9ab8-ccf6aa935093",
-      "last_edited_time": "2026-11-28T18:34:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4952,7 +4952,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": 1830, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"notes\": \"1st Saturday of the month\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": 1830, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"1st Saturday of the month\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-14\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-19\", \"notes\": \"Additional confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Additional confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1200, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"Additional confessions\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -5463,7 +5463,7 @@
     {
       "parish_id": "1094",
       "page_id": "2df29b8f-0e6e-810e-b79a-cc461cb27fb8",
-      "last_edited_time": "2026-11-28T18:34:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -5487,7 +5487,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Confessions with Fr Tim\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": \"Confessions with Fr Tim\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -6105,7 +6105,7 @@
     {
       "parish_id": "1142",
       "page_id": "2df29b8f-0e6e-818d-b7d7-d53b1ce69e9b",
-      "last_edited_time": "2026-11-28T18:30:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6129,7 +6129,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1445, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1445, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Advent Communal Penance Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1400, \"end_time\": 1545, \"end_next_day\": false, \"mass_date\": \"2026-12-19\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -6212,7 +6212,7 @@
     {
       "parish_id": "1170",
       "page_id": "2df29b8f-0e6e-8164-b56c-cc53b73b4a3b",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6236,7 +6236,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1930, \"end_time\": 2000, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 945, \"end_time\": 1045, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1930, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 945, \"end_time\": 1045, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1200, \"end_time\": 1300, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Special Advent confession time\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 900, \"end_time\": 930, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Special Advent confession time\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -6319,7 +6319,7 @@
     {
       "parish_id": "1236",
       "page_id": "2df29b8f-0e6e-814b-9672-cd82002f2a82",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:57:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6343,7 +6343,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1730, \"end_time\": 1825, \"end_next_day\": false, \"notes\": \"Wednesdays of Advent (Dec 2, 9, 16 & 23)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1730, \"end_time\": 1825, \"end_next_day\": false, \"mass_date\": \"2026-12-02\", \"notes\": \"Wednesdays of Advent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1730, \"end_time\": 1825, \"end_next_day\": false, \"mass_date\": \"2026-12-09\", \"notes\": \"Wednesdays of Advent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1730, \"end_time\": 1825, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Wednesdays of Advent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1730, \"end_time\": 1825, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"Wednesdays of Advent\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -7175,7 +7175,7 @@
     {
       "parish_id": "13722",
       "page_id": "2df29b8f-0e6e-8160-a0b6-e9792b401e99",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -7199,7 +7199,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1600, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1715, \"end_time\": 1815, \"end_next_day\": false, \"mass_date\": \"2026-12-02\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1715, \"end_time\": 1815, \"end_next_day\": false, \"mass_date\": \"2026-12-09\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 930, \"end_time\": 1030, \"end_next_day\": false, \"mass_date\": \"2026-12-18\", \"notes\": \"In the Chapel\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -7710,7 +7710,7 @@
     {
       "parish_id": "1485",
       "page_id": "2df29b8f-0e6e-8109-94f9-cdad8bfc117c",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -7734,7 +7734,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Thursday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Weekly Sacrament of Reconciliation (Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1630, \"end_time\": 1800, \"end_next_day\": false, \"notes\": \"First Wednesday of the month (Monthly Reconciliation, many priests available)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Thursday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Weekly Sacrament of Reconciliation (Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1630, \"end_time\": 1800, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"First Wednesday of the month (Monthly Reconciliation, many priests available)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1630, \"end_time\": 1800, \"end_next_day\": false, \"mass_date\": \"2026-12-02\", \"notes\": \"Sacrament of Reconciliation (many priests available)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -8245,7 +8245,7 @@
     {
       "parish_id": "1584",
       "page_id": "2df29b8f-0e6e-81a0-a7ea-d9771ccce630",
-      "last_edited_time": "2026-11-28T18:29:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -8269,7 +8269,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1400, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-06\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -8459,7 +8459,7 @@
     {
       "parish_id": "1608",
       "page_id": "2df29b8f-0e6e-81be-a332-f5991e2c9ed6",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -8483,7 +8483,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"10:10 Confessions\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"10:10 Confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-11\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-15\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -8780,7 +8780,7 @@
     {
       "parish_id": "1704",
       "page_id": "2df29b8f-0e6e-8137-9a88-e86f18bc231a",
-      "last_edited_time": "2026-11-28T18:30:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -8804,7 +8804,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"and by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-14\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -9208,7 +9208,7 @@
     {
       "parish_id": "1736",
       "page_id": "2df29b8f-0e6e-8167-abd2-d96cab7fd861",
-      "last_edited_time": "2026-11-28T18:34:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -9232,7 +9232,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1530, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1530, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-09\", \"notes\": \"Evening of Confession\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -11455,7 +11455,7 @@
     {
       "parish_id": "20822",
       "page_id": "2df29b8f-0e6e-8144-8098-fea711d6eb28",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -11479,7 +11479,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1800, \"end_time\": 1845, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1800, \"end_time\": 1845, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1700, \"end_time\": 1830, \"end_next_day\": false, \"mass_date\": \"2026-12-14\", \"notes\": \"Advent Eucharistic Adoration & Penitential Service (7 priests available)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -11776,7 +11776,7 @@
     {
       "parish_id": "22544",
       "page_id": "2df29b8f-0e6e-81f7-9e37-de6b59669d8e",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -11800,7 +11800,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1810, \"end_time\": 1910, \"end_next_day\": false, \"notes\": \"And by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"And by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Sunday of the month, before noon Mass; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1300, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Sunday of the month, after noon Mass; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1100, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Every 1st Friday; and by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1810, \"end_time\": 1910, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"And by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"And by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"First Sunday of the month, before noon Mass; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1300, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"First Sunday of the month, after noon Mass; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1100, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Every 1st Friday; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Advent confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": \"Advent confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"Advent confessions\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12097,7 +12097,7 @@
     {
       "parish_id": "2492",
       "page_id": "2df29b8f-0e6e-8111-8e9d-e44a2298f21e",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12121,7 +12121,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1700, \"end_time\": 1730, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Thursday before First Friday\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1700, \"end_time\": 1730, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Thursday before First Friday\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"mass_date\": \"2026-12-20\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"mass_date\": \"2026-12-20\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12632,7 +12632,7 @@
     {
       "parish_id": "37345",
       "page_id": "2df29b8f-0e6e-8113-8e64-e38cb4218084",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12656,7 +12656,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1600, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"Other times by appointment.\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1600, \"end_time\": 1630, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Other times by appointment.\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": 1930, \"end_next_day\": false, \"mass_date\": \"2026-12-01\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12739,7 +12739,7 @@
     {
       "parish_id": "40500",
       "page_id": "2df29b8f-0e6e-8178-b473-d98ff8e84300",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12763,7 +12763,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-15\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1800, \"end_time\": 1830, \"end_next_day\": false, \"mass_date\": \"2026-12-19\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-20\", \"notes\": \"After all morning Masses\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12953,7 +12953,7 @@
     {
       "parish_id": "5493",
       "page_id": "2df29b8f-0e6e-8179-a9a5-ea00e4206a69",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12977,7 +12977,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": \"In church or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"RITE 1 \\u2013 Individual\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"In church or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"RITE 1 \\u2013 Individual\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1830, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-14\", \"notes\": \"Penance Service (Rite 2 \\u2013 Communal)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -13060,7 +13060,7 @@
     {
       "parish_id": "amherst",
       "page_id": "2df29b8f-0e6e-811d-8d86-ede10ab44dd5",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -13084,7 +13084,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Thursday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"notes\": \"Individual Reconciliation\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"notes\": \"Individual Reconciliation\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Thursday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Individual Reconciliation\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Individual Reconciliation\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1400, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-06\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": \"(St. Joseph Church)\"}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -13488,7 +13488,7 @@
     {
       "parish_id": "holy-family-parma-oh",
       "page_id": "2df29b8f-0e6e-8155-8723-ea9777416b47",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -13512,7 +13512,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1700, \"end_time\": 1900, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": 2100, \"end_next_day\": false, \"mass_date\": \"2026-12-02\", \"notes\": \"Advent Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -16270,7 +16270,7 @@
     {
       "parish_id": "sc-p",
       "page_id": "2df29b8f-0e6e-8104-8424-c7773b03b3a2",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -16294,7 +16294,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Thursday before the First Friday of each month\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1545, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Thursday before the First Friday of each month\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1300, \"end_time\": 1400, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Extra confessions (in church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Extra confessions (in church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1300, \"end_time\": 1400, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": \"Extra confessions\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -17554,7 +17554,7 @@
     {
       "parish_id": "st-anthony-of-padua-akron-oh",
       "page_id": "2df29b8f-0e6e-814c-bae0-e942686c0400",
-      "last_edited_time": "2026-11-28T18:34:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -17578,7 +17578,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 1650, \"end_time\": 1725, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1540, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"start_time\": 1650, \"end_time\": 1725, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1540, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1700, \"end_time\": 1830, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Advent communal penance service (individual confessions available)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -17768,7 +17768,7 @@
     {
       "parish_id": "st-bernadette-westlake-oh",
       "page_id": "2df29b8f-0e6e-8112-bdcd-c502ed4c9799",
-      "last_edited_time": "2026-12-01T14:41:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -17792,7 +17792,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Also available by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Also available by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1600, \"end_time\": 1700, \"end_next_day\": false, \"mass_date\": \"2026-12-15\", \"notes\": \"Confessions also available by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 930, \"end_time\": 1030, \"end_next_day\": false, \"mass_date\": \"2026-12-16\", \"notes\": \"Confessions also available by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 2000, \"end_time\": 2100, \"end_next_day\": false, \"mass_date\": \"2026-12-22\", \"notes\": \"Confessions also available by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -18517,7 +18517,7 @@
     {
       "parish_id": "st-mary-hudson-oh",
       "page_id": "2df29b8f-0e6e-81a9-922c-ef58001e9be0",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -18541,7 +18541,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 1830, \"end_time\": 1930, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"start_time\": 1830, \"end_time\": 1930, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-14\", \"notes\": \"Communal Penance Service (with individual confessions)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1000, \"end_time\": 1100, \"end_next_day\": false, \"mass_date\": \"2026-12-18\", \"notes\": \"Advent reconciliation\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1200, \"end_time\": 1300, \"end_next_day\": false, \"mass_date\": \"2026-12-19\", \"notes\": \"Advent reconciliation\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -19052,7 +19052,7 @@
     {
       "parish_id": "st-matthias-the-apostle-parma-oh",
       "page_id": "2df29b8f-0e6e-81a1-b271-f89828d3dc11",
-      "last_edited_time": "2026-11-28T18:28:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -19076,7 +19076,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1515, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Or call the parish office to schedule an appointment.\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1515, \"end_time\": 1545, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or call the parish office to schedule an appointment.\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1915, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-07\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -19266,7 +19266,7 @@
     {
       "parish_id": "st-paul-akron-oh",
       "page_id": "2df29b8f-0e6e-8102-b187-d8a5c5644752",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -19290,7 +19290,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Friday\", \"start_time\": 1600, \"end_time\": 1700, \"end_next_day\": false, \"notes\": \"Also by appointment; please call the rectory\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"Also by appointment; please call the rectory\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Friday\", \"start_time\": 1600, \"end_time\": 1700, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Also by appointment; please call the rectory\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Also by appointment; please call the rectory\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 800, \"end_time\": null, \"end_next_day\": false, \"mass_date\": \"2026-12-05\", \"notes\": \"First Saturday Devotions confessions\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -20015,7 +20015,7 @@
     {
       "parish_id": "visitation-of-mary-parish-akron-oh",
       "page_id": "2df29b8f-0e6e-8142-84b5-e4049826988d",
-      "last_edited_time": "2026-12-01T14:40:00.000Z",
+      "last_edited_time": "2026-12-01T18:56:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -20039,7 +20039,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1700, \"end_time\": 1830, \"end_next_day\": false, \"mass_date\": \"2026-12-20\", \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
