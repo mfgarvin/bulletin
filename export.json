@@ -126,7 +126,8 @@
           "end": "19:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -134,7 +135,8 @@
           "end": "17:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -142,7 +144,8 @@
           "end": "10:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": true
+          "cancelled": true,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -304,7 +307,8 @@
           "end": "09:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -470,7 +474,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -544,7 +549,8 @@
           "end": "17:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -610,7 +616,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "After Mass; by appointment also available",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -700,7 +707,8 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -766,7 +774,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "In Church; or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -856,7 +865,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "In Library (by the PSR Office)",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -978,7 +988,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -1078,7 +1089,17 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Sunday",
+          "start": "17:00",
+          "end": "18:30",
+          "end_next_day": false,
+          "notes": "Communal Penance Service",
+          "cancelled": false,
+          "mass_date": "2026-12-20"
         }
       ],
       "adoration": {
@@ -1288,7 +1309,8 @@
           "end": "18:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -1296,7 +1318,8 @@
           "end": "10:00",
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -1304,7 +1327,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -1378,6 +1402,7 @@
           "end_next_day": false,
           "notes": "First Saturday of the month; and by appointment (call parish office)",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -1469,7 +1494,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -1535,6 +1561,7 @@
           "end_next_day": false,
           "notes": "First Thursday of the month",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -1545,7 +1572,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -1650,7 +1678,8 @@
           "end": "18:00",
           "end_next_day": false,
           "notes": "By appointment - call 330.425.8141",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -1658,7 +1687,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "By appointment - call 330.425.8141",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -1908,7 +1938,8 @@
           "end": "10:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -1916,7 +1947,8 @@
           "end": "15:50",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -1998,7 +2030,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "After the 8 AM Mass",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Sunday",
@@ -2006,7 +2039,17 @@
           "end": null,
           "end_next_day": false,
           "notes": "After the 10 AM Mass",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Tuesday",
+          "start": "17:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Advent Confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -2124,6 +2167,7 @@
           "end_next_day": false,
           "notes": "Thursday before First Friday",
           "cancelled": false,
+          "mass_date": null,
           "anchored_week": {
             "weekday": "Friday",
             "weeks_of_month": [
@@ -2138,7 +2182,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -2356,7 +2401,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -2364,7 +2410,8 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -2549,7 +2596,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -2623,7 +2671,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -2705,7 +2754,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -2841,7 +2891,8 @@
           "end": "09:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -2849,7 +2900,8 @@
           "end": "20:00",
           "end_next_day": false,
           "notes": "Holy Hour, Confession and Benediction",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -2857,7 +2909,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -3060,6 +3113,7 @@
           "end_next_day": false,
           "notes": "First Saturday of each month",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -3070,7 +3124,17 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Wednesday",
+          "start": "19:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Communal Penance",
+          "cancelled": false,
+          "mass_date": "2026-12-16"
         }
       ],
       "adoration": {
@@ -3223,7 +3287,8 @@
           "end": "10:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Sunday",
@@ -3231,7 +3296,8 @@
           "end": "12:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Monday",
@@ -3239,7 +3305,8 @@
           "end": "18:20",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Tuesday",
@@ -3247,7 +3314,8 @@
           "end": "18:20",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -3255,7 +3323,8 @@
           "end": "18:20",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Thursday",
@@ -3263,7 +3332,8 @@
           "end": "18:20",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -3271,7 +3341,8 @@
           "end": "18:20",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -3279,7 +3350,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -3417,7 +3489,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -3531,7 +3604,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Church; and by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -3773,7 +3847,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -3895,7 +3970,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "After 8:15am Mass",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -3903,7 +3979,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -3993,7 +4070,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4094,7 +4172,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Or call St. Peter Office for an appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4247,7 +4326,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4375,7 +4455,8 @@
           "end": "17:00",
           "end_next_day": false,
           "notes": "Also by appointment; please call the rectory",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -4383,7 +4464,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Also by appointment; please call the rectory",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4457,7 +4539,8 @@
           "end": "18:20",
           "end_next_day": false,
           "notes": "During Eucharistic Adoration",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4531,7 +4614,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "and by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4613,7 +4697,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4714,7 +4799,8 @@
           "end": "17:20",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -4964,7 +5050,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "RITE 1 – Individual",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -4972,7 +5059,17 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": "In church or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Monday",
+          "start": "18:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Penance Service (Rite 2 – Communal)",
+          "cancelled": false,
+          "mass_date": "2026-12-14"
         }
       ],
       "adoration": {
@@ -5070,7 +5167,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -5248,7 +5346,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -5370,7 +5469,8 @@
           "end": "18:45",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -5506,7 +5606,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -5659,7 +5760,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "Or call the parish office to schedule an appointment.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -5792,7 +5894,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -5800,7 +5903,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -5906,7 +6010,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -6012,7 +6117,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -6182,7 +6288,8 @@
           "end": "17:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -6190,7 +6297,8 @@
           "end": "10:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -6279,7 +6387,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "And by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -6473,7 +6582,8 @@
           "end": "18:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -6482,6 +6592,7 @@
           "end_next_day": false,
           "notes": "First Friday of the month",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -6492,7 +6603,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -6766,7 +6878,8 @@
           "end": "19:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -6888,7 +7001,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": "Confessions may also be heard on request at any time.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7021,6 +7135,7 @@
           "end_next_day": false,
           "notes": "Last Wednesday of each month; confessions also available by appointment with a priest.",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             -1
           ]
@@ -7031,7 +7146,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Confessions also available by appointment with a priest.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7113,7 +7229,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7202,7 +7319,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Before the 4:00 p.m. Mass; by appointment call the parish office",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7283,7 +7401,8 @@
           "end": "13:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7372,7 +7491,17 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Sunday",
+          "start": "14:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Communal Penance Service",
+          "cancelled": false,
+          "mass_date": "2026-12-06"
         }
       ],
       "adoration": {
@@ -7558,7 +7687,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -7566,7 +7696,8 @@
           "end": "18:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7647,7 +7778,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7732,7 +7864,8 @@
           "end": "09:30",
           "end_next_day": false,
           "notes": "Or anytime by calling the Parish Office",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -7832,7 +7965,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -8001,7 +8135,8 @@
           "end": "10:30",
           "end_next_day": false,
           "notes": "or by appt",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Sunday",
@@ -8010,6 +8145,7 @@
           "end_next_day": false,
           "notes": "Every 2nd Sunday; or by appt",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             2
           ]
@@ -8020,7 +8156,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "or by appt",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -8137,7 +8274,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "and by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -8265,7 +8403,17 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "Other times by appointment.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Tuesday",
+          "start": "18:00",
+          "end": "19:30",
+          "end_next_day": false,
+          "notes": "Communal Penance Service",
+          "cancelled": false,
+          "mass_date": "2026-12-01"
         }
       ],
       "adoration": {
@@ -8419,7 +8567,8 @@
           "end": "11:00",
           "end_next_day": false,
           "notes": "Other times by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -8517,7 +8666,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "or by appointment; call (330) 928-2173",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -8666,6 +8816,7 @@
           "end_next_day": false,
           "notes": "Thursday before First Saturday; or by appointment",
           "cancelled": false,
+          "mass_date": null,
           "anchored_week": {
             "weekday": "Saturday",
             "weeks_of_month": [
@@ -8680,7 +8831,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -8835,6 +8987,7 @@
           "end_next_day": false,
           "notes": "Wednesday before First Friday only",
           "cancelled": false,
+          "mass_date": null,
           "anchored_week": {
             "weekday": "Friday",
             "weeks_of_month": [
@@ -8849,7 +9002,44 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "In the confessional",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Sunday",
+          "start": "18:30",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Advent Communal Penance Service",
+          "cancelled": false,
+          "mass_date": "2026-12-13"
+        },
+        {
+          "day": "Friday",
+          "start": "08:30",
+          "end": "09:45",
+          "end_next_day": false,
+          "notes": "After daily Mass during the week before Christmas",
+          "cancelled": false,
+          "mass_date": "2026-12-18"
+        },
+        {
+          "day": "Monday",
+          "start": "08:30",
+          "end": "09:45",
+          "end_next_day": false,
+          "notes": "After daily Mass during the week before Christmas",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Wednesday",
+          "start": "08:30",
+          "end": "09:45",
+          "end_next_day": false,
+          "notes": "After daily Mass during the week before Christmas",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
         }
       ],
       "adoration": {
@@ -8974,7 +9164,8 @@
           "end": "20:30",
           "end_next_day": false,
           "notes": "Individual Reconciliation",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -8982,7 +9173,8 @@
           "end": "12:00",
           "end_next_day": false,
           "notes": "Individual Reconciliation",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9135,7 +9327,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -9143,7 +9336,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9296,7 +9490,8 @@
           "end": "18:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -9304,7 +9499,8 @@
           "end": "18:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -9312,7 +9508,8 @@
           "end": "10:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9418,7 +9615,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -9426,7 +9624,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9548,7 +9747,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9726,7 +9926,8 @@
           "end": "15:50",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9832,7 +10033,8 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9906,7 +10108,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Before Mass",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -9988,7 +10191,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -10134,7 +10338,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "or by appt.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -10347,7 +10552,44 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Tuesday",
+          "start": "19:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Communal Penance Service",
+          "cancelled": false,
+          "mass_date": "2026-12-15"
+        },
+        {
+          "day": "Saturday",
+          "start": "18:00",
+          "end": "18:30",
+          "end_next_day": false,
+          "notes": "Or until finished",
+          "cancelled": false,
+          "mass_date": "2026-12-19"
+        },
+        {
+          "day": "Sunday",
+          "start": "09:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "After all morning Masses",
+          "cancelled": false,
+          "mass_date": "2026-12-20"
+        },
+        {
+          "day": "Wednesday",
+          "start": "19:00",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Or until finished",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
         }
       ],
       "adoration": {
@@ -10524,7 +10766,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -10749,7 +10992,17 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Monday",
+          "start": "18:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Advent Confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -10886,7 +11139,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Reconciliation",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Tuesday",
@@ -10894,7 +11148,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Reconciliation",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -10902,7 +11157,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Reconciliation",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -11022,7 +11278,8 @@
           "end": "12:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -11030,7 +11287,8 @@
           "end": "12:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Thursday",
@@ -11038,7 +11296,8 @@
           "end": "12:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -11263,7 +11522,8 @@
           "end": "19:00",
           "end_next_day": false,
           "notes": "Or call the office to make an appointment.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -11271,7 +11531,8 @@
           "end": "09:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -11409,7 +11670,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": "In the North Wing confessional; or by appointment (contact parish office)",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -11521,7 +11783,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -11699,7 +11962,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -11816,7 +12080,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Confession is always available upon request; contact either Fr. Jim or Fr. Rod.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -12034,7 +12299,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -12197,6 +12463,7 @@
           "end_next_day": false,
           "notes": "Thursday before the First Friday of each month",
           "cancelled": false,
+          "mass_date": null,
           "anchored_week": {
             "weekday": "Friday",
             "weeks_of_month": [
@@ -12211,7 +12478,35 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "and by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Monday",
+          "start": "13:00",
+          "end": "14:00",
+          "end_next_day": false,
+          "notes": "Extra confessions (in church).",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Monday",
+          "start": "19:00",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Extra confessions (in church).",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Tuesday",
+          "start": "13:00",
+          "end": "14:00",
+          "end_next_day": false,
+          "notes": "Extra confessions (in church).",
+          "cancelled": false,
+          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -12379,6 +12674,7 @@
           "end_next_day": false,
           "notes": "First Fridays or by appointment",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -12389,7 +12685,8 @@
           "end": "17:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -12566,7 +12863,8 @@
           "end": "18:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -12574,7 +12872,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -12728,7 +13027,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "In St. Kevin Chapel; and anytime by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -12818,7 +13118,8 @@
           "end": "13:00",
           "end_next_day": false,
           "notes": "During Adoration; or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -12826,7 +13127,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -12940,7 +13242,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "In the church; and any time upon request",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -13138,6 +13441,7 @@
           "end_next_day": false,
           "notes": "Thursday before First Friday",
           "cancelled": false,
+          "mass_date": null,
           "anchored_week": {
             "weekday": "Friday",
             "weeks_of_month": [
@@ -13152,7 +13456,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -13160,7 +13465,80 @@
           "end": "17:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Sunday",
+          "start": "09:00",
+          "end": "10:00",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-20"
+        },
+        {
+          "day": "Sunday",
+          "start": "11:00",
+          "end": "12:00",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-20"
+        },
+        {
+          "day": "Monday",
+          "start": "15:00",
+          "end": "16:00",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Monday",
+          "start": "19:30",
+          "end": "20:30",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:00",
+          "end": "12:00",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-22"
+        },
+        {
+          "day": "Tuesday",
+          "start": "19:30",
+          "end": "20:30",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-22"
+        },
+        {
+          "day": "Wednesday",
+          "start": "15:00",
+          "end": "16:00",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
+        },
+        {
+          "day": "Wednesday",
+          "start": "19:30",
+          "end": "20:30",
+          "end_next_day": false,
+          "notes": "Sacrament of Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
         }
       ],
       "adoration": {
@@ -13249,7 +13627,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Or by appointment — call the rectory.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -13321,7 +13700,8 @@
           "end": "11:30",
           "end_next_day": false,
           "notes": "Before Mass; and by request",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Sunday",
@@ -13329,7 +13709,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "After Mass; and by request",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -13514,7 +13895,26 @@
           "end": null,
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Wednesday",
+          "start": "18:30",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Advent Confession Schedule",
+          "cancelled": false,
+          "mass_date": "2026-12-16"
+        },
+        {
+          "day": "Saturday",
+          "start": "14:30",
+          "end": "15:30",
+          "end_next_day": false,
+          "notes": "Advent Confession Schedule",
+          "cancelled": false,
+          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -13620,7 +14020,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -13879,6 +14280,7 @@
           "end_next_day": false,
           "notes": "First Sunday of the month, before noon Mass; and by appointment",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -13890,6 +14292,7 @@
           "end_next_day": false,
           "notes": "First Sunday of the month, after noon Mass; and by appointment",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -13900,7 +14303,8 @@
           "end": "19:10",
           "end_next_day": false,
           "notes": "And by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -13909,6 +14313,7 @@
           "end_next_day": false,
           "notes": "Every 1st Friday; and by appointment",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -13919,7 +14324,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "And by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -14064,7 +14470,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "Also available by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -14184,7 +14591,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -14362,7 +14770,26 @@
           "end": "09:30",
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Monday",
+          "start": "18:30",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Advent Evening Prayer and Confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-14"
+        },
+        {
+          "day": "Monday",
+          "start": "18:30",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Advent Evening Prayer and Confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -14476,7 +14903,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -14648,7 +15076,8 @@
           "end": "10:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -14657,6 +15086,7 @@
           "end_next_day": false,
           "notes": "First Friday of the month",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -14667,7 +15097,8 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -14748,7 +15179,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -14949,7 +15381,8 @@
           "end": "19:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -14957,7 +15390,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15039,7 +15473,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "By appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15169,7 +15604,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15251,7 +15687,8 @@
           "end": "17:25",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -15259,7 +15696,8 @@
           "end": "15:40",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15357,7 +15795,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15439,7 +15878,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -15448,6 +15888,7 @@
           "end_next_day": false,
           "notes": "1st Saturday of the month",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -15555,7 +15996,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15774,6 +16216,7 @@
           "end_next_day": false,
           "notes": "First Wednesday of the month (Monthly Reconciliation, many priests available)",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -15784,7 +16227,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Weekly Sacrament of Reconciliation (Church)",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15842,7 +16286,8 @@
           "end": "10:00",
           "end_next_day": false,
           "notes": "Before Sunday Mass or by appt.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -15988,6 +16433,7 @@
           "end_next_day": false,
           "notes": "Every 1st Wednesday",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -15998,7 +16444,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16145,6 +16592,7 @@
           "end_next_day": false,
           "notes": "Thursday before the First Friday",
           "cancelled": false,
+          "mass_date": null,
           "anchored_week": {
             "weekday": "Friday",
             "weeks_of_month": [
@@ -16159,7 +16607,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16241,7 +16690,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16331,7 +16781,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16506,7 +16957,8 @@
           "end": "18:15",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Thursday",
@@ -16514,7 +16966,8 @@
           "end": "18:15",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -16522,7 +16975,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16628,7 +17082,8 @@
           "end": "18:15",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -16636,7 +17091,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16761,7 +17217,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "10:10 Confessions",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -16769,7 +17226,8 @@
           "end": "12:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16858,7 +17316,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -16963,7 +17422,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "After the 9:30am Mass; or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -16971,7 +17431,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -17036,7 +17497,8 @@
           "end": "08:30",
           "end_next_day": false,
           "notes": "Eucharistic Adoration & Confession",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -17142,7 +17604,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -17239,7 +17702,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -17388,7 +17852,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -17463,6 +17928,7 @@
           "end_next_day": false,
           "notes": "At Our Lady of Victory on the second and fourth Saturdays.",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             2,
             4
@@ -17603,7 +18069,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Or by appointment - call the rectory",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -17879,6 +18346,7 @@
           "end_next_day": false,
           "notes": "First Friday (Chapel)",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -17889,7 +18357,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "(Church)",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -18102,7 +18571,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -18232,6 +18702,7 @@
           "end_next_day": false,
           "notes": "1st Tuesday of each month; or by appointment",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -18242,7 +18713,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -18250,7 +18722,8 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -18372,7 +18845,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -18470,7 +18944,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -18657,6 +19132,7 @@
           "end_next_day": false,
           "notes": "First Monday of the month; after 6PM Daily Mass",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -18827,7 +19303,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -18835,7 +19312,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Also by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -19014,7 +19492,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Or call the parish office for an appointment with Father Craig.",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -19072,7 +19551,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Until 2:30 PM",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -19080,7 +19560,8 @@
           "end": "16:45",
           "end_next_day": false,
           "notes": "Before Mass",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -19277,7 +19758,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Monday",
@@ -19285,7 +19767,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Tuesday",
@@ -19293,7 +19776,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -19301,7 +19785,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Thursday",
@@ -19309,7 +19794,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -19317,7 +19803,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -19325,7 +19812,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -19333,7 +19821,80 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Friday",
+          "start": "05:50",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions (First Friday)",
+          "cancelled": false,
+          "mass_date": "2026-12-04"
+        },
+        {
+          "day": "Friday",
+          "start": "07:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions (First Friday)",
+          "cancelled": false,
+          "mass_date": "2026-12-04"
+        },
+        {
+          "day": "Friday",
+          "start": "08:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions (First Friday)",
+          "cancelled": false,
+          "mass_date": "2026-12-04"
+        },
+        {
+          "day": "Saturday",
+          "start": "07:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions (First Saturday)",
+          "cancelled": false,
+          "mass_date": "2026-12-05"
+        },
+        {
+          "day": "Saturday",
+          "start": "08:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions (First Saturday)",
+          "cancelled": false,
+          "mass_date": "2026-12-05"
+        },
+        {
+          "day": "Saturday",
+          "start": "07:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-19"
+        },
+        {
+          "day": "Tuesday",
+          "start": "18:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-22"
+        },
+        {
+          "day": "Wednesday",
+          "start": "16:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Additional confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
         }
       ],
       "adoration": {
@@ -19482,7 +20043,8 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -19628,7 +20190,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -19850,6 +20413,7 @@
           "end_next_day": false,
           "notes": "After the 7:30 am Mass (Thursday before First Friday)",
           "cancelled": false,
+          "mass_date": null,
           "anchored_week": {
             "weekday": "Friday",
             "weeks_of_month": [
@@ -19865,6 +20429,7 @@
           "end_next_day": false,
           "notes": "First Friday",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -19875,7 +20440,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "In the church",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20101,7 +20667,8 @@
           "end": "10:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -20109,7 +20676,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -20117,7 +20685,8 @@
           "end": "20:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20271,7 +20840,8 @@
           "end": "08:00",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Sunday",
@@ -20279,7 +20849,8 @@
           "end": "10:30",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Monday",
@@ -20287,7 +20858,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Tuesday",
@@ -20295,7 +20867,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -20303,7 +20876,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Thursday",
@@ -20311,7 +20885,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -20319,7 +20894,8 @@
           "end": "18:30",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -20327,7 +20903,8 @@
           "end": "09:00",
           "end_next_day": false,
           "notes": "30 minutes prior to Latin Masses",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20424,7 +21001,8 @@
           "end": "19:20",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -20432,7 +21010,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20530,7 +21109,8 @@
           "end": "16:50",
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20628,7 +21208,8 @@
           "end": "18:45",
           "end_next_day": false,
           "notes": "(Church)",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -20636,7 +21217,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": "(Church)",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20769,7 +21351,8 @@
           "end": "19:30",
           "end_next_day": false,
           "notes": "With Eucharistic Adoration",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -20777,7 +21360,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20862,7 +21446,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Or call the Rectory",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -20984,7 +21569,8 @@
           "end": "15:30",
           "end_next_day": false,
           "notes": "Or by appointment with Father Robert Jasany",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -21090,7 +21676,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -21296,19 +21883,12 @@
       "confession": [
         {
           "day": "Wednesday",
-          "start": "17:30",
-          "end": "18:25",
-          "end_next_day": false,
-          "notes": "Wednesdays of Advent (Dec 2, 9, 16 & 23)",
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
           "start": "18:00",
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -21316,7 +21896,44 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Wednesday",
+          "start": "17:30",
+          "end": "18:25",
+          "end_next_day": false,
+          "notes": "Wednesdays of Advent",
+          "cancelled": false,
+          "mass_date": "2026-12-02"
+        },
+        {
+          "day": "Wednesday",
+          "start": "17:30",
+          "end": "18:25",
+          "end_next_day": false,
+          "notes": "Wednesdays of Advent",
+          "cancelled": false,
+          "mass_date": "2026-12-09"
+        },
+        {
+          "day": "Wednesday",
+          "start": "17:30",
+          "end": "18:25",
+          "end_next_day": false,
+          "notes": "Wednesdays of Advent",
+          "cancelled": false,
+          "mass_date": "2026-12-16"
+        },
+        {
+          "day": "Wednesday",
+          "start": "17:30",
+          "end": "18:25",
+          "end_next_day": false,
+          "notes": "Wednesdays of Advent",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
         }
       ],
       "adoration": {
@@ -21477,7 +22094,17 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Wednesday",
+          "start": "19:00",
+          "end": "21:00",
+          "end_next_day": false,
+          "notes": "Advent Communal Penance Service",
+          "cancelled": false,
+          "mass_date": "2026-12-02"
         }
       ],
       "adoration": {
@@ -21583,7 +22210,8 @@
           "end": "16:30",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -21689,7 +22317,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "Or call parish office to schedule",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -21850,7 +22479,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": "In the Church (or by appointment)",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -22020,7 +22650,62 @@
           "end": "16:15",
           "end_next_day": false,
           "notes": "Or by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Monday",
+          "start": "09:00",
+          "end": "10:00",
+          "end_next_day": false,
+          "notes": "Additional Christmas week confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Monday",
+          "start": "19:00",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Additional Christmas week confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Tuesday",
+          "start": "09:00",
+          "end": "10:00",
+          "end_next_day": false,
+          "notes": "Additional Christmas week confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-22"
+        },
+        {
+          "day": "Tuesday",
+          "start": "19:00",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Additional Christmas week confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-22"
+        },
+        {
+          "day": "Wednesday",
+          "start": "09:00",
+          "end": "10:00",
+          "end_next_day": false,
+          "notes": "Additional Christmas week confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
+        },
+        {
+          "day": "Wednesday",
+          "start": "19:00",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Additional Christmas week confessions",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
         }
       ],
       "adoration": {
@@ -22135,6 +22820,7 @@
           "end_next_day": false,
           "notes": "First Wednesday of each month",
           "cancelled": false,
+          "mass_date": null,
           "weeks_of_month": [
             1
           ]
@@ -22145,7 +22831,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -22299,7 +22986,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Monday",
@@ -22307,7 +22995,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Tuesday",
@@ -22315,7 +23004,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Tuesday",
@@ -22323,7 +23013,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -22331,7 +23022,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -22339,7 +23031,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -22347,7 +23040,8 @@
           "end": "17:25",
           "end_next_day": false,
           "notes": "Confession in the Chapel",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Thursday",
@@ -22355,7 +23049,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Thursday",
@@ -22363,7 +23058,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -22371,7 +23067,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -22379,7 +23076,8 @@
           "end": null,
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -22387,7 +23085,8 @@
           "end": "16:00",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -22573,7 +23272,8 @@
           "end": "19:00",
           "end_next_day": false,
           "notes": "Also available by appointment by contacting Fr. Joe Warner at 330-376-5144",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Wednesday",
@@ -22581,7 +23281,8 @@
           "end": "19:00",
           "end_next_day": false,
           "notes": "Also available by appointment by contacting Fr. Joe Warner at 330-376-5144",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Friday",
@@ -22589,7 +23290,8 @@
           "end": "19:00",
           "end_next_day": false,
           "notes": "Also available by appointment by contacting Fr. Joe Warner at 330-376-5144",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
@@ -22775,7 +23477,8 @@
           "end": "15:45",
           "end_next_day": false,
           "notes": null,
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         },
         {
           "day": "Saturday",
@@ -22783,7 +23486,8 @@
           "end": null,
           "end_next_day": false,
           "notes": "After the 4:00pm Mass; and by appointment",
-          "cancelled": false
+          "cancelled": false,
+          "mass_date": null
         }
       ],
       "adoration": {
