@@ -73,6 +73,20 @@ class ConfessionTime(BaseModel):
         False,
         description="True if end_time falls on the following day (slot crosses midnight)",
     )
+    # Named `mass_date` on purpose, not `date`: the export key must be
+    # `mass_date` (the app parses every entry kind with one fromJson that
+    # already reads it, including installed 1.1.0), and code that skips dated
+    # entries checks the attribute by that name (utils/cancellations.py).
+    mass_date: date | None = Field(
+        default=None,
+        description=(
+            "The date of a ONE-OFF confession time: a penance or reconciliation "
+            "service, or extra confessions announced for a specific date "
+            "('Monday, December 21: 3-4 PM'). `day` must be this date's weekday. "
+            "Null for the standing weekly schedule, including a new weekly slot "
+            "announced with a start date."
+        ),
+    )
     notes: Optional[str] = None
     cancelled: bool = Field(default=False, description="True when this slot is NOT being celebrated during the week this bulletin covers, while remaining part of the standing schedule. NEVER set by the extractor - it is written by utils/cancellations.py, which only sets it when the bulletin prints this slot's own time next to a cancellation. The reason, if the bulletin gives one, goes in `notes` like any other fact.")
     site_label: str | None = Field(default=None, description=(

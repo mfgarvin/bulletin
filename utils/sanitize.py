@@ -362,7 +362,10 @@ def _dedupe_ranges(items: list, label: str, report: SanitizeReport) -> list:
     """
     by_key: dict[tuple, ConfessionTime | AdorationTime] = {}
     for item in items:
-        key = (item.day, item.start_time, item.end_time, item.end_next_day)
+        # The date is part of the key: Holy Family Stow's four dated Advent
+        # Wednesdays at 17:30-18:25 are four slots, not one.
+        key = (item.day, item.start_time, item.end_time, item.end_next_day,
+               getattr(item, "mass_date", None))
         existing = by_key.get(key)
         if existing is None:
             by_key[key] = item
@@ -378,7 +381,7 @@ def _dedupe_ranges(items: list, label: str, report: SanitizeReport) -> list:
     by_start: dict[tuple, ConfessionTime | AdorationTime] = {}
     merged: list = []
     for item in by_key.values():
-        key = (item.day, item.start_time)
+        key = (item.day, item.start_time, getattr(item, "mass_date", None))
         prev = by_start.get(key)
         if prev is None:
             by_start[key] = item
@@ -1050,14 +1053,81 @@ def _fold_appointment_only(items: list, label: str, report: SanitizeReport) -> l
     if not keep:  # every slot looked like an addendum; trust the extraction
         return items
 
+    # "Also by appointment" describes the standing schedule, not a dated
+    # penance service, so it is not merged onto one unless nothing else is left.
+    standing = [k for k in keep if getattr(k, "mass_date", None) is None] or keep
     for item in folded:
-        for survivor in keep:
+        for survivor in standing:
             survivor.notes = _merge_notes(survivor.notes, item.notes)
         report.repair(
             f"{label}: dropped {item.day.value} {item.start_time:04d} slot that was "
             f"only an appointment note - folded into the scheduled slots"
         )
     return keep
+
+
+def _align_dated_days(items: list[ConfessionTime], report: SanitizeReport) -> None:
+    """A dated confession's `day` is its date's weekday.
+
+    The app labels an entry by `day` and decides whether it occurs by the
+    date, so a mismatch shows "Tuesday" on a Wednesday service. The date is
+    the stronger reading: a calendar cell or "Wed., Dec. 16" carries both, and
+    the weekday is the half a model gets wrong.
+    """
+    for item in items:
+        if item.mass_date is None:
+            continue
+        weekday = DayOfWeek(item.mass_date.strftime("%A"))
+        if item.day != weekday:
+            report.repair(
+                f"confession: {item.mass_date} {item.start_time:04d} was labelled "
+                f"{item.day.value} - set to {weekday.value}, the date's weekday"
+            )
+            item.day = weekday
+
+
+# What makes a dated confession a real one-off rather than the standing slot
+# printed under a date heading ("Saturday, December 5 ... 3:00 PM Confession").
+_DISTINCT_CONFESSION_RE = re.compile(
+    # Not "Advent": a same-window entry noted only with the season is the
+    # standing slot in an Advent calendar.
+    r"penance|communal|service|extra|additional|extended|"
+    r"priests|confessors|day of|evening of|afternoon of|morning of",
+    re.IGNORECASE,
+)
+
+
+def _drop_dated_restatements(
+    items: list[ConfessionTime], report: SanitizeReport
+) -> list[ConfessionTime]:
+    """Drop a dated confession that is only the standing slot, dated.
+
+    The confession side of `_dedupe_masses`' restatement rule. A parish
+    calendar prints every Saturday's regular confession on its own date, so
+    a model told to date one-offs dates those too, and the app would then
+    show this Saturday's confession twice. A dated entry is kept when it
+    starts at a different time from every weekly slot on that day, or its
+    note names something more than the standing slot (a penance service,
+    extra priests).
+
+    The END does not count. A calendar cell usually prints only the start
+    ("3:00 PM - Confession"), and the model then supplies an end of its own:
+    `2492`'s Thursday-before-First-Friday came back as a dated Dec 31
+    15:00-16:00 beside the standing 15:00-15:45 (2/2 runs). A genuinely
+    longer window says so ("extended"), and is kept by the note.
+    """
+    standing = {(c.day, c.start_time) for c in items if c.mass_date is None}
+    kept = []
+    for item in items:
+        if item.mass_date is not None and (item.day, item.start_time) in standing:
+            if not _DISTINCT_CONFESSION_RE.search(item.notes or ""):
+                report.repair(
+                    f"confession: dropped dated {item.mass_date} {item.day.value} "
+                    f"{item.start_time:04d} - restates the standing weekly slot"
+                )
+                continue
+        kept.append(item)
+    return kept
 
 
 def _check_confession_spans(
@@ -1073,7 +1143,9 @@ def _check_confession_spans(
     apart, so this flags rather than repairs.
     """
     for item in confessions:
-        if item.end_time is None or item.end_next_day:
+        # A dated entry is a penance service, and two hours is its normal
+        # length; the misread-list failure this catches is a weekly shape.
+        if item.end_time is None or item.end_next_day or item.mass_date:
             continue
         minutes = _minutes_between(item.start_time, item.end_time)
         if minutes < LONG_CONFESSION_MINUTES:
@@ -1109,8 +1181,14 @@ def sanitize_extraction(
         site.adoration.times = _drop_suspended(site.adoration.times, "adoration", report)
         site.mass_times = _drop_undated_holy_day_masses(site.mass_times, report)
         site.mass_times = _clean_masses(site.mass_times, report)
+        # Before the dedupe, which keys on the day: two copies of one service
+        # with different weekday labels would otherwise survive as two.
+        _align_dated_days(site.confession_times, report)
         site.confession_times = _clean_ranges(
             site.confession_times, "confession", report
+        )
+        site.confession_times = _drop_dated_restatements(
+            site.confession_times, report
         )
         site.confession_times = _fold_appointment_only(
             site.confession_times, "confession", report

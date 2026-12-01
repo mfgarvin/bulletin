@@ -94,10 +94,16 @@ class ManualFix:
     # a genuine cancellation is re-derived from the page every run, so it
     # never needs stating by hand - and stating one would outlive it.
     uncancel_masses: set[tuple[str, int]] = field(default_factory=set)
-    # Replaces the confession slots outright. For a listing the extractor
+    # Replaces the STANDING confession slots. For a listing the extractor
     # misread structurally, where no per-time correction can express the fix
-    # (one slot has to become two).
+    # (one slot has to become two). Stored dated confessions (penance services,
+    # v2.5.44) are kept, except on a date the stated list itself covers -
+    # otherwise every one of these entries would erase the row's Advent
+    # services on the next apply.
     confession_times: list[ConfessionTime] | None = None
+    # Removes a dated confession: (day, start_time, "YYYY-MM-DD"). The only way
+    # to delete one by hand, since `confession_times` no longer touches them.
+    drop_confessions: set[tuple[str, int, str]] = field(default_factory=set)
     # Replaces the adoration slots outright. For a schedule the bulletin states
     # in prose ("Adoration is Thurs-Sun") while printing only a list of hours it
     # needs covered - there is nothing in the stored data to derive it from.
@@ -1967,14 +1973,33 @@ def plan_fixes(parish: FullParishData) -> tuple[dict[str, Any], list[str]]:
                     )
                     mass.notes = new_note
 
+    if manual and manual.drop_confessions:
+        kept = []
+        for c in site.confession_times:
+            if c.mass_date is not None and (
+                c.day.value, c.start_time, c.mass_date.isoformat()
+            ) in manual.drop_confessions:
+                notes.append(
+                    f"confession: dropped dated {c.mass_date} {c.day.value} "
+                    f"{c.start_time:04d} ({manual.reason})"
+                )
+                continue
+            kept.append(c)
+        site.confession_times = kept
+
     if manual and manual.confession_times is not None:
-        notes.append(
-            f"confession: replaced {len(site.confession_times)} stored slot(s) "
-            f"with {len(manual.confession_times)} stated slot(s) ({manual.reason})"
-        )
-        site.confession_times = [
-            t.model_copy(deep=True) for t in manual.confession_times
+        stated = [t.model_copy(deep=True) for t in manual.confession_times]
+        stated_dates = {t.mass_date for t in stated if t.mass_date is not None}
+        dated = [
+            c for c in site.confession_times
+            if c.mass_date is not None and c.mass_date not in stated_dates
         ]
+        notes.append(
+            f"confession: replaced {len(site.confession_times) - len(dated)} "
+            f"stored slot(s) with {len(stated)} stated slot(s), kept "
+            f"{len(dated)} dated ({manual.reason})"
+        )
+        site.confession_times = stated + dated
 
     # Stated before the sanitizer runs, so the replacement is validated and
     # deduplicated on the same path as anything the extractor produced.

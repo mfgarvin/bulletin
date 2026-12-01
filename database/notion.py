@@ -196,8 +196,13 @@ def _carry_dated_masses(
     new: list[dict],
     today: date,
     horizon_days: int = DATED_MASS_HORIZON_DAYS,
+    kind: str = "Masses",
 ) -> tuple[Optional[list[dict]], list[str], list[str]]:
     """Keep stored future dated Masses that this week's bulletin did not reprint.
+
+    Confessions use it too (`kind="confessions"`, v2.5.44): a penance service
+    announced on Nov 29 is still happening when the Dec 6 bulletin has moved on
+    to other news. Both kinds carry their date as `mass_date`.
 
     Until this, a dated Mass lived exactly as long as the bulletin kept
     printing it: `save_extraction` writes the new list wholesale, and the
@@ -251,7 +256,7 @@ def _carry_dated_masses(
             carried.append(e)
 
     warnings = [
-        f"Dated Masses on {d.isoformat()} went from {stored_by_date[d]} stored "
+        f"Dated {kind} on {d.isoformat()} went from {stored_by_date[d]} stored "
         f"to {restated[d]} in this bulletin. The newest bulletin wins per date, "
         f"so the others were not carried - check it is a revision and not a "
         f"partial reprint (restore any via utils.notion_fixes)."
@@ -262,9 +267,11 @@ def _carry_dated_masses(
         return None, [], warnings
 
     labels = sorted(f"{e['mass_date']} {_slot_label(e, 'day')}" for e in carried)
+    singular = {"Masses": "Mass", "confessions": "confession"}
+    noun = kind if len(carried) != 1 else singular.get(kind, kind)
     notes = [
-        f"carried {len(carried)} dated Mass{'es' if len(carried) != 1 else ''} "
-        f"this bulletin did not reprint: {labels}"
+        f"carried {len(carried)} dated {noun} this bulletin did not reprint: "
+        f"{labels}"
     ]
     return new + carried, notes, warnings
 
@@ -489,19 +496,30 @@ class NotionClient(DatabaseClient):
         if site and site.confession_times:
             stored = self._stored_schedule(row, "Confessions")
             entries = [c.model_dump(mode="json") for c in site.confession_times]
+            # Dated confessions (penance services, v2.5.44) are handled the
+            # way dated Masses are: the hold never splices them, a past one is
+            # never a "retraction", and a future one outlives the bulletin.
             spliced, notes = _splice_held_weekdays(
                 stored, entries, held_weekdays or {},
                 key_fields=("start_time", "end_time", "end_next_day"),
-                dated_key=None,
+                dated_key="mass_date",
             )
             for note in notes:
                 log.append(f"Holiday week (confessions): {note}")
             if spliced is not None:
                 entries, conf_json = spliced, json.dumps(spliced)
+            carried, notes, carry_warnings = _carry_dated_masses(
+                stored, entries, date.today(), kind="confessions"
+            )
+            for note in notes:
+                log.append(f"Dated confessions: {note}")
+            retractions.extend(carry_warnings)
+            if carried is not None:
+                entries, conf_json = carried, json.dumps(carried)
             warning = self._partial_retraction(
                 row, "Confessions", "confession slots",
-                self._recurring_keys(stored or [], None, "day", "start_time"),
-                self._recurring_keys(entries, None, "day", "start_time"),
+                self._recurring_keys(stored or [], "mass_date", "day", "start_time"),
+                self._recurring_keys(entries, "mass_date", "day", "start_time"),
             ) if stored else None
             if warning:
                 retractions.append(warning)

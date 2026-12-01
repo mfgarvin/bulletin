@@ -70,19 +70,23 @@ def implausible_dated_masses(
         return []
     found = []
     for site in sites:
-        for mass in site.mass_times:
+        # Dated confessions (penance services, v2.5.44) carry the same risk.
+        for mass in [*site.mass_times, *site.confession_times]:
             if mass.mass_date is None:
                 continue
             offset = (mass.mass_date - bulletin_date).days
             if -DATED_MASS_BACKSTOP_DAYS <= offset <= DATED_MASS_HORIZON_DAYS:
                 continue
+            is_mass = hasattr(mass, "time")
+            start = mass.time if is_mass else mass.start_time
             found.append((
                 mass,
-                f"dated Mass {mass.day.value} {mass.time:04d} on "
+                f"dated {'Mass' if is_mass else 'confession'} {mass.day.value} "
+                f"{start:04d} on "
                 f"{mass.mass_date.isoformat()} is {offset} days from this "
                 f"bulletin ({bulletin_date.isoformat()}), outside "
                 f"[-{DATED_MASS_BACKSTOP_DAYS}, +{DATED_MASS_HORIZON_DAYS}] - "
-                f"almost always a year typo, and a dated Mass publishes until "
+                f"almost always a year typo, and a dated entry publishes until "
                 f"its date passes. Dropped"
                 + (f" (note: {mass.notes})" if mass.notes else "")
             ))

@@ -786,6 +786,63 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.44 (2026-12-01) - A confession can have a date: penance services and Advent hours
+
+From the app's handoff (`docs/notes/HANDOFF-dated-confessions.md`, gitignored).
+The app's Christmas Schedule card has an "Advent confessions" section, and
+`ConfessionTime` had no way to say "on Dec 16 only". So a penance service
+existed only in `events_summary` prose. A seasonal schedule with dates was
+stored as a weekly slot with the dates in its note, and published every week of
+the year: the 11-28 run did that with **30 slots on 7 rows**.
+
+**`ConfessionTime.mass_date`.** The name is the export key the app already
+reads on every entry kind (installed 1.1.0 included), and it is also the name
+that code skipping dated entries looks up (`utils/cancellations.py`). One entry
+per date. Null is the standing schedule, as before. Everything dated Masses get,
+confessions now get too:
+
+| where | what |
+|---|---|
+| `extractor.py` | date one-off services, extra Christmas-week times, and a seasonal slot printed WITH dates; keep a dateless seasonal slot weekly with "Advent" in the note; a new weekly slot announced with a start date stays weekly; **a service held at another parish is omitted** (user decision 12-01: the host's bulletin carries it, and the app maps each entry to its own parish) |
+| `utils/sanitize.py` | the date is part of both dedupe keys; `day` is set to the date's weekday; a dated entry at a standing slot's day and START is dropped as a restatement unless its note names an event (the end is ignored: a calendar prints "3:00 PM - Confession" and the model supplies an end); no long-span flag on a dated entry; appointment notes fold onto standing slots only |
+| `database/notion.py` | the holiday hold never splices a dated entry, a past one is never a partial retraction, and `_carry_dated_masses(kind="confessions")` keeps a future service the next bulletin doesn't reprint |
+| `utils/verify_changes.py`, `utils/cancellations.py` | recurring confessions only; a restore never picks up a dated row |
+| `utils/bulletin_week.py`, `main.py` | the year-typo window covers dated confessions |
+| `utils/notion_to_app.py` | `mass_date` on every confession entry; past dropped; no ordinal on a dated entry; weekly first, then by date. Adoration's shape unchanged |
+| `utils/notion_to_json.py` | dated confessions left out of the mapboard's weekday lists |
+| `utils/notion_fixes.py` | a stated `confession_times` list now replaces the STANDING slots and keeps stored dated ones; `drop_confessions` removes a dated one |
+
+**Verified.** 28 unit cases. Live export, old code against new: `export.json`
+differs only by `mass_date: null` on all 272 confession entries, and
+`parish_data.json` is byte-identical. `notion_fixes` replay: 0 writes.
+
+**The prompt, on fixed bytes** (the 11-28 run's own bulletins, production
+collapse + sanitize, 30 parishes, about 130 extractions). The first draft also told the
+model that a standing slot printed under its date in a calendar is the weekly
+slot, "exactly as with the Mass intentions listing". That **moved Masses**:
+against an old-prompt control on the same bytes, `0691` lost its real
+Saturday 08:00 in 2 of 3 runs (control 0/3), and `olg-m` gained a weekly
+Saturday 08:00 from "Padre Pio, Rosary/Mass" in 3/3 (control 0/3). It also
+made `st-basil-the-g`'s Advent Monday weekly in 2/2. Removing that line fixed
+all three (3/3, 0/3, 2/2 dated), and the sanitizer's restatement rule took over
+its job. Shipped version:
+
+| | result |
+|---|---|
+| exact dated + standing schedule | `2492` 2/2 (8 dated Advent slots, 3 standing, no Dec 31), `st-basil-the-g` 2/2 (Nov 30, Dec 14, Dec 21 - no Dec 7), `0884` 2/2, `sc-p` 2/2, `13722` 2/2, `0875` 2/2, `0138` 2/2, `40500` 2/2, `1170` 2/2, `0241`, `1584`, `visitation` |
+| services held elsewhere omitted | `0077`, `0288`, Lourdes, `0691`, St. John the Baptist: all, every run |
+| standing schedules (hazard set) | `1259`, `immat-con-cle`, `1794`, `5493`, `0242`, `1687`, `22544`: unchanged against control |
+| **recall is the weak side** | `st-vincent-de-paul-elyria-oh`, `0242`, `37345` services caught 1/3 each (the first draft caught 2/2), `1236`'s four Advent Wednesdays 1/3 (1/3 partial, 1/3 weekly). A service is announced for several weeks and carry-forward keeps it once caught, so per-run recall compounds |
+| misread, not prompt | `holy-family-parma-oh`'s script-font insert (Dec 22 5-7 pm read as 6-7; a 9 pm slot invented); `olp-cle` is a 39 MB PDF, rasterised, and its Dec 21 service is never seen |
+| known residue | `0884`, first draft, 1 run: St. Noel's service emitted on Divine Word's row while its own notes said it was omitted |
+
+Precision was chosen over recall on purpose. A missed service is a miss for one
+week. A wrong weekly slot, or a lost Mass, publishes until someone fixes it.
+
+**After this ships,** today's hand-restated confession lists (the 11-28 triage)
+stop erasing services, because a stated list now keeps dated entries. The
+12-05 run is the first to write any.
+
 ### v2.5.43 (2026-12-01) - Midnight Mass belongs to the day it ends in
 
 Out of the 2026-11-28 triage (`docs/fixlog.md`). Three parishes (`0242`,

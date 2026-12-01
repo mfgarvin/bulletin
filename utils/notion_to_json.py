@@ -208,6 +208,11 @@ def _group_confessions(confessions: list[dict]) -> dict[str, list[dict[str, int]
     """
     grouped: dict[str, list[dict[str, int]]] = defaultdict(list)
     for conf in confessions:
+        # A dated confession (a penance service, v2.5.44) is not weekly, and
+        # the board reads every entry here as weekly. Left out, as dated
+        # Masses are from the Mass lists.
+        if conf.get("mass_date"):
+            continue
         day = conf.get("day")
         start = conf.get("start_time")
         end = conf.get("end_time")
@@ -349,6 +354,7 @@ def _schedule_rules(
             (it["day"], it["start_time"], _entry_rule(it, run))
             for it in items
             if it.get("day") and it.get("start_time") is not None
+            and not it.get("mass_date")
             and _has_end_time(
                 it["start_time"], it.get("end_time"), bool(it.get("end_next_day"))
             )

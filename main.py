@@ -483,8 +483,9 @@ async def process_parish(
             extraction.sites, result.bulletin_date
         ):
             for site in extraction.sites:
-                if mass in site.mass_times:
-                    site.mass_times.remove(mass)
+                for entries in (site.mass_times, site.confession_times):
+                    if mass in entries:
+                        entries.remove(mass)
             warn(reason)
 
         # The inverse of every other check here: a Holy Day of obligation in

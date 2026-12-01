@@ -163,6 +163,29 @@ Extract the following information:
    - When the bulletin prints an explicit range, use its stated end verbatim. Do not round it to
      the next half hour or extend it to a following event: "5:00-5:25 pm" followed by "Vespers
      at 5:30" is a slot ending at 5:25, not 5:30.
+   - **Dated confessions.** Set `mass_date` on a confession time that happens on a specific date
+     rather than every week, and set `day` to that date's weekday:
+     - a penance or reconciliation service ("Advent Communal Penance Service, Wednesday,
+       December 2, 7:00-9:00 PM"). Name it in `notes` ("Communal Penance Service"); the note is
+       shown to readers under the date and time.
+     - extra confessions announced for particular dates ("Additional Christmas week confessions:
+       Monday, December 21, 3-4 PM and 7:30-8:30 PM; Tuesday, December 22, 11 AM-12 noon") - one
+       entry per date and window.
+     - a seasonal schedule printed WITH its dates ("Wednesdays of Advent: Dec 2, 9, 16 and 23,
+       5:30-6:25 PM") - one dated entry per date. Never one weekly slot with the dates in its note:
+       that publishes it every week of the year, including the weeks the bulletin left out.
+     These are often printed outside the Confessions box - in an Advent or Christmas schedule, a
+     calendar grid, a pastor's letter, or the events listing. Look there too.
+   - **Leave `mass_date` null for the standing schedule.** That includes:
+     - a seasonal slot printed WITHOUT dates ("During Advent: Mondays 6:00 PM") - weekly, and keep
+       the season ("Advent") in `notes`;
+     - a new weekly slot announced with a start date ("and starting November 29, Sundays at
+       10 AM") - it is weekly from then on;
+     - a monthly slot ("Thursday before First Friday 3:00 PM") - see MONTHLY SCHEDULES.
+   - **A service held at another parish is not this parish's.** "Joint Penance Service at
+     St. Hilary", "regional service hosted by St. John Nepomucene", "at Holy Family Parma": omit
+     it. The host's own bulletin announces it, and recording it here would send people to the
+     wrong church. A service at one of this parish's own worship sites belongs to that site.
 
 5. **Adoration schedule** (per site):
    - Set `is_perpetual: true` ONLY if the bulletin explicitly uses the words "perpetual adoration"
@@ -256,7 +279,7 @@ mention the addition in `extraction_notes`. An ordinal in a note HIDES the slot 
 These are not monthly schedules, so the rules above do not apply:
 - "Monthly" with no ordinal weekday ("monthly reconciliation service"), or an ordinal naming a
   week rather than a weekday ("the first week of the month"). Nothing says which day; omit it and
-  describe it in `extraction_notes` (a Mass with a printed date is a dated Mass as usual).
+  describe it in `extraction_notes` (a Mass or confession with a printed date is dated as usual).
 - A season bounded by ordinals ("Outdoor Mass: first Sunday in May through last Sunday in
   October") - that is a seasonal schedule.
 - A line limited to part of the year ("Wednesday 9:30 am (during school year)", "Friday
@@ -297,6 +320,9 @@ These are not monthly schedules, so the rules above do not apply:
    - A public one-off Mass with a date and time ("Nurses Mass of Thanksgiving, Thursday August 13
      at 6 pm") is a dated Mass in `mass_times` with `mass_date`, even when the bulletin announces
      it like an event. It may also appear here; it must not appear ONLY here.
+   - Likewise a penance or reconciliation service with a date and time is a dated confession in
+     `confession_times` with `mass_date` (see the confession rules). It may also appear here; it
+     must not appear ONLY here.
    - Use `one_time` for things on a specific date; `weekly`/`biweekly`/`monthly`/`first_friday`/
      `other_recurring` otherwise.
 

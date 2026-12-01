@@ -85,7 +85,13 @@ def _mass_slots(site: SiteInfo) -> set[tuple[str, int]]:
 
 
 def _confession_slots(site: SiteInfo) -> set[tuple[str, int]]:
-    return {(c.day.value, c.start_time) for c in site.confession_times}
+    # Recurring only, as for Masses: a penance service is not a change to the
+    # standing schedule, and one that has passed is not a retraction.
+    return {
+        (c.day.value, c.start_time)
+        for c in site.confession_times
+        if c.mass_date is None
+    }
 
 
 def _stored_mass_slots(raw: list[dict]) -> set[tuple[str, int]]:
@@ -97,7 +103,11 @@ def _stored_mass_slots(raw: list[dict]) -> set[tuple[str, int]]:
 
 
 def _stored_confession_slots(raw: list[dict]) -> set[tuple[str, int]]:
-    return {(c.day.value, c.start_time) for c in (ConfessionTime(**d) for d in raw)}
+    return {
+        (c.day.value, c.start_time)
+        for c in (ConfessionTime(**d) for d in raw)
+        if c.mass_date is None
+    }
 
 
 def _time_in_text(time: int, text: str) -> bool:

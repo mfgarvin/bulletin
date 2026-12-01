@@ -159,8 +159,19 @@ def _structured_mass(
     return out
 
 
-def _structured_ranges(items: list[dict]) -> list[dict[str, Any]]:
+def _structured_ranges(
+    items: list[dict], today: str | None = None
+) -> list[dict[str, Any]]:
     """Shared shape for confessions and adoration time slots.
+
+    With `today` (confessions, v2.5.44) each entry also carries `mass_date`:
+    null for the standing schedule, "YYYY-MM-DD" for a one-off such as a
+    penance service. The key is `mass_date` because the app parses every entry
+    kind with one `ScheduleEntry.fromJson` that already reads it, so even
+    installed 1.1.0 shows a dated confession on its date only. Past dates are
+    dropped, a dated entry never carries an ordinal, and dated entries sort
+    after the weekly ones, by date. Adoration passes no `today` and its shape
+    is unchanged.
 
     `end_next_day` marks a slot that crosses midnight, so the app never has to
     infer it from `end < start`. Rows written before that field existed are
@@ -182,6 +193,13 @@ def _structured_ranges(items: list[dict]) -> list[dict[str, Any]]:
         end = item.get("end_time")
         if not day or start is None:
             continue
+        mass_date = item.get("mass_date") if today is not None else None
+        if mass_date and mass_date < today:
+            logger.info(
+                "filtered past-dated confession: %s %s - %s",
+                mass_date, day, item.get("notes"),
+            )
+            continue
         entry = {
             "day": day,
             "start": _hhmm(start),
@@ -192,10 +210,18 @@ def _structured_ranges(items: list[dict]) -> list[dict[str, Any]]:
             "notes": item.get("notes"),
             "cancelled": bool(item.get("cancelled", False)),
         }
-        # weeks_of_month / excluded_weeks, emitted only when derived.
-        entry.update(derive_ordinal(day, item.get("notes")) or {})
+        if today is not None:
+            entry["mass_date"] = mass_date  # null or "YYYY-MM-DD"
+        # weeks_of_month / excluded_weeks, emitted only when derived - and
+        # never on a dated entry, where "First Friday" in a note is not a rule.
+        if not mass_date:
+            entry.update(derive_ordinal(day, item.get("notes")) or {})
         out.append(entry)
-    out.sort(key=lambda e: (weekday_order.get(e["day"], 99), e["start"] or ""))
+    out.sort(key=lambda e: (
+        e.get("mass_date") or "",
+        weekday_order.get(e["day"], 99),
+        e["start"] or "",
+    ))
     return out
 
 
@@ -269,7 +295,7 @@ def format_parish_for_app(parish: FullParishData, today: str) -> dict[str, Any]:
         "invite_feedback": parish.issues in FEEDBACK_STATUSES,
         "schedules": {
             "mass": _structured_mass(parish.mass_times, today, parish.parish_id),
-            "confession": _structured_ranges(parish.confessions),
+            "confession": _structured_ranges(parish.confessions, today),
             "adoration": _structured_adoration(parish.adoration),
         },
         "events_summary": parish.events_summary,

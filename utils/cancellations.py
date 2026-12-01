@@ -652,7 +652,13 @@ def _restore(
 ) -> list[str]:
     """Put back each dropped slot the page shows as cancelled this week."""
     notes = []
-    by_slot = {(r.get(day_key), r.get(time_key)): r for r in stored_rows}
+    # Recurring rows only: a dated entry at the same day and time (a Christmas
+    # Mass, a penance service) is not the standing slot being suspended.
+    by_slot = {
+        (r.get(day_key), r.get(time_key)): r
+        for r in stored_rows
+        if r.get("mass_date") is None
+    }
     for day, time in sorted(dropped):
         row = by_slot.get((day, time))
         if row is None:
@@ -782,7 +788,9 @@ def mark_cancelled_slots(
                 )
         if stored_confessions:
             dropped = _stored_confession_slots(stored_confessions) - {
-                (c.day.value, c.start_time) for c in site.confession_times
+                (c.day.value, c.start_time)
+                for c in site.confession_times
+                if c.mass_date is None
             }
             if dropped:
                 notes += _restore(

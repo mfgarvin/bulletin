@@ -128,6 +128,39 @@ Slots with no stated time are omitted entirely rather than emitted as
 
 **`cancelled`** (bool) is on these too, with the same meaning as on a Mass.
 
+#### Dated confessions — `mass_date` on `schedules.confession`
+
+Added 2026-12-01 (scraper v2.5.44). Every `schedules.confession` entry now
+carries `mass_date`: `null` for the standing weekly schedule, exactly as
+before, or `"YYYY-MM-DD"` for a confession time on one date only, such as a
+penance service ("Communal Penance Service, Wed Dec 16, 7:00-9:00 PM"),
+extra confessions for Christmas week, or a seasonal slot the bulletin printed
+with its dates (one entry per date).
+
+```json
+{"day": "Wednesday", "start": "19:00", "end": "21:00", "end_next_day": false,
+ "mass_date": "2026-12-16", "notes": "Communal Penance Service", "cancelled": false}
+```
+
+- **The key is `mass_date` on purpose, and must not be renamed.** The app
+  parses Mass, confession and adoration entries with one
+  `ScheduleEntry.fromJson`, which already reads `mass_date` - including
+  Introibo 1.1.0, the version installed today. Under that key an old install
+  already shows a penance service only on its date. Under any new key it would
+  ignore the date and show the service every week.
+- `day` is always the weekday of `mass_date` (the scraper corrects a mismatch).
+- A dated entry never carries `weeks_of_month`, `excluded_weeks` or
+  `anchored_week`.
+- Past dates are dropped at export, as for Masses.
+- Weekly entries come first, then dated entries by date.
+- `notes` names the event, and is shown verbatim. A service is only recorded on
+  the parish that hosts it: one printed as "at St. Hilary" is left off the
+  announcing parish, because the app places every entry at its parish's address.
+- **Adoration is unchanged**: `schedules.adoration.times` entries do not carry
+  the key.
+- The mapboard export (`parish_data.json`) leaves dated confessions out of its
+  weekday lists, which the board reads as weekly.
+
 ### `cancelled` — a standing slot that is off this week
 
 Added 2026-09-12. Present on **every** `mass`, `confession` and
