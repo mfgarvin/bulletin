@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:50:01+00:00",
+  "generated_at": "2026-12-01T14:49:22+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
   "parish_count": 189,
   "parishes": [
@@ -434,7 +434,7 @@
     {
       "parish_id": "0069",
       "page_id": "2df29b8f-0e6e-8156-aefd-dad5993dc413",
-      "last_edited_time": "2026-11-28T18:25:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -506,7 +506,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -1397,7 +1397,7 @@
     {
       "parish_id": "0138",
       "page_id": "2df29b8f-0e6e-8196-b853-e1c72bc28a23",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -1421,7 +1421,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": 1845, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": \"(at Holy Spirit Parish)\"}, {\"day\": \"Wednesday\", \"start_time\": 845, \"end_time\": 930, \"end_next_day\": false, \"notes\": \"Wednesday before First Friday only\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"In the confessional\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Wednesday\", \"start_time\": 845, \"end_time\": 930, \"end_next_day\": false, \"notes\": \"Wednesday before First Friday only\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"In the confessional\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -2253,7 +2253,7 @@
     {
       "parish_id": "0241",
       "page_id": "2df29b8f-0e6e-8164-87b9-f65d2e7da474",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -2277,7 +2277,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the church; or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1830, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Advent confession schedule\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1530, \"end_next_day\": false, \"notes\": \"Advent confession schedule\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -2360,7 +2360,7 @@
     {
       "parish_id": "0242",
       "page_id": "2df29b8f-0e6e-81d8-a456-d847be4f7a45",
-      "last_edited_time": "2026-11-28T18:26:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -2384,7 +2384,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1600, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Saturdays of each month\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1600, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Saturday of each month\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -2432,7 +2432,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": \"Polish\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1215, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1215, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": \"Polish\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1700, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 0, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Midnight Mass (Christmas)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": \"Polish\", \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1130, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": \"Polish\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 645, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1215, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1215, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": \"Polish\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1700, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": \"Polish\", \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1130, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 0, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Midnight Mass\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -3965,7 +3965,7 @@
     {
       "parish_id": "0674",
       "page_id": "2df29b8f-0e6e-812c-9ce3-ffa40cb0f37e",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4037,7 +4037,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1700, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1900, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1700, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1900, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 845, \"mass_date\": null, \"language\": null, \"notes\": \"At VASJ Chapel\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -4393,7 +4393,7 @@
     {
       "parish_id": "0875",
       "page_id": "2df29b8f-0e6e-8176-abbc-e8fb7dcbb7ca",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4417,7 +4417,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 8:00 AM Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 8:00 AM Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 8:00 AM Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 8:00 AM Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 8:00 AM Mass; First Friday (additional)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 845, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1000, \"end_time\": 1045, \"end_next_day\": false, \"notes\": \"During Advent and Lent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 550, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Friday (additional)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 730, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Friday (additional)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 730, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Saturday (additional); December 19 (additional)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Saturday (additional)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"December 22 (additional)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1630, \"end_time\": null, \"end_next_day\": false, \"notes\": \"December 23 (additional)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 830, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 845, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1000, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -4500,7 +4500,7 @@
     {
       "parish_id": "0882",
       "page_id": "2df29b8f-0e6e-8134-b02d-d8dbbd8dd2a7",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4572,7 +4572,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": \"First Friday Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1900, \"mass_date\": \"2026-12-16\", \"language\": null, \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2100, \"mass_date\": \"2026-12-31\", \"language\": \"Swahili\", \"notes\": \"New Year's Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day Mass (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day Mass (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": \"First Friday Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1900, \"mass_date\": \"2026-12-16\", \"language\": null, \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2100, \"mass_date\": \"2026-12-31\", \"language\": \"Swahili\", \"notes\": \"New Year's Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day Mass (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day Mass (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": \"Except on First Fridays\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -4607,7 +4607,7 @@
     {
       "parish_id": "0884",
       "page_id": "2df29b8f-0e6e-81c8-bef3-de60123024dd",
-      "last_edited_time": "2026-11-28T18:42:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -4631,7 +4631,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"notes\": \"Additional Christmas week confessions (Dec 21)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Additional Christmas week confessions (Dec 21)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"notes\": \"Additional Christmas week confessions (Dec 22)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Additional Christmas week confessions (Dec 22)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"notes\": \"Additional Christmas week confessions (Dec 23)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Additional Christmas week confessions (Dec 23)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -4679,7 +4679,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass (in the church & Hanson Hall)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass (in the church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1630, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-29\", \"language\": null, \"notes\": \"Christmas Concert (in the church)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass (in the church & Hanson Hall)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass (in the church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1630, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-29\", \"language\": null, \"notes\": \"Christmas Concert (in the church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -5356,7 +5356,7 @@
     {
       "parish_id": "1088",
       "page_id": "2df29b8f-0e6e-81c3-b978-d3fb14d33a5d",
-      "last_edited_time": "2026-11-28T18:32:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -5380,7 +5380,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 1715, \"end_time\": 1800, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1715, \"end_time\": 1800, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -5428,7 +5428,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"time\": 1815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1145, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1815, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1830, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Solemnity of Mary, the Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Solemnity of Mary, the Mother of God\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"time\": 1815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1145, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1815, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1830, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Solemnity of Mary, the Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Solemnity of Mary, the Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -5570,7 +5570,7 @@
     {
       "parish_id": "1101",
       "page_id": "2df29b8f-0e6e-811b-bf73-dbbc5172747c",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -5642,7 +5642,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": \"First Saturday Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1300, \"mass_date\": null, \"language\": \"Spanish\", \"notes\": null, \"cancelled\": false, \"site_label\": \"@ St. Agnes in Orrville\"}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": \"First Saturday Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -6212,7 +6212,7 @@
     {
       "parish_id": "1170",
       "page_id": "2df29b8f-0e6e-8164-b56c-cc53b73b4a3b",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6236,7 +6236,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1930, \"end_time\": 2000, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 945, \"end_time\": 1045, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1200, \"end_time\": 1300, \"end_next_day\": false, \"notes\": \"Special Advent confession time\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 900, \"end_time\": 930, \"end_next_day\": false, \"notes\": \"Special Advent confession time\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1930, \"end_time\": 2000, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 945, \"end_time\": 1045, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -6284,7 +6284,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": \"1st Thursday (Nursing Home Mass)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"2nd Thursday (Nursing Home Mass)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1400, \"mass_date\": null, \"language\": null, \"notes\": \"3rd Thursday (Nursing Home Mass)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Holy Day of Obligation Vigil (Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Holy Day of Obligation (Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Holy Day of Obligation (Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -6319,7 +6319,7 @@
     {
       "parish_id": "1236",
       "page_id": "2df29b8f-0e6e-814b-9672-cd82002f2a82",
-      "last_edited_time": "2026-11-28T18:42:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6391,7 +6391,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": \"2026-12-02\", \"language\": null, \"notes\": \"Advent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": \"2026-12-09\", \"language\": null, \"notes\": \"Advent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": \"2026-12-16\", \"language\": null, \"notes\": \"Advent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": \"2026-12-23\", \"language\": null, \"notes\": \"Advent\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 0, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Midnight Mass)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Solemnity of Mary, Mother of God (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Solemnity of Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Solemnity of Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Solemnity of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Solemnity of Mary, Mother of God (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Solemnity of Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Solemnity of Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 0, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Eve (Midnight Mass)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -6426,7 +6426,7 @@
     {
       "parish_id": "1241",
       "page_id": "2df29b8f-0e6e-8165-be89-ffb1efbf4512",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6498,7 +6498,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1830, \"mass_date\": \"2026-12-11\", \"language\": null, \"notes\": \"Rorate Caeli Mass (Advent Candlelight Mass for Our Lady)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1830, \"mass_date\": \"2026-12-11\", \"language\": null, \"notes\": \"Rorate Caeli Mass (Advent Candlelight Mass for Our Lady)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Vigil Mass (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception of the Blessed Virgin Mary\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -6533,7 +6533,7 @@
     {
       "parish_id": "1259",
       "page_id": "2df29b8f-0e6e-81c6-9100-ce9b22c7f19d",
-      "last_edited_time": "2026-11-28T18:42:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6557,7 +6557,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"In the Chapel; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1700, \"end_time\": 1725, \"end_next_day\": false, \"notes\": \"In the Chapel\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1600, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1700, \"end_time\": 1725, \"end_next_day\": false, \"notes\": \"Confession in the Chapel\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 745, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -6605,7 +6605,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Sunday Vigil\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": \"2026-11-26\", \"language\": null, \"notes\": \"Thanksgiving Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Sunday Vigil\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": \"2026-11-26\", \"language\": null, \"notes\": \"Thanksgiving Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 715, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -6747,7 +6747,7 @@
     {
       "parish_id": "1286",
       "page_id": "2df29b8f-0e6e-812b-9c91-e557231363f9",
-      "last_edited_time": "2026-11-28T18:31:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -6771,7 +6771,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1545, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1545, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -6819,7 +6819,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Brady Hall & Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 2300, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Candlelight Caroling\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 0, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Midnight Mass\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Brady Hall & Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 2300, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Candlelight Caroling\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 0, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Midnight Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 730, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 930, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1130, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -7175,7 +7175,7 @@
     {
       "parish_id": "13722",
       "page_id": "2df29b8f-0e6e-8160-a0b6-e9792b401e99",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -7199,7 +7199,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"(Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1715, \"end_time\": 1815, \"end_next_day\": false, \"notes\": \"2026-12-02 (Church); 2026-12-09 (Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"2026-12-16 (Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 930, \"end_time\": 1030, \"end_next_day\": false, \"notes\": \"2026-12-18 (Chapel)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1600, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -7710,7 +7710,7 @@
     {
       "parish_id": "1485",
       "page_id": "2df29b8f-0e6e-8109-94f9-cdad8bfc117c",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -7734,7 +7734,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Thursday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Weekly Sacrament of Reconciliation\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1630, \"end_time\": 1800, \"end_next_day\": false, \"notes\": \"Many priests available; Monthly Sacrament of Reconciliation\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Thursday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Weekly Sacrament of Reconciliation (Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1630, \"end_time\": 1800, \"end_next_day\": false, \"notes\": \"First Wednesday of the month (Monthly Reconciliation, many priests available)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -7782,7 +7782,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Subject to change\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Prayer Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": \"Prayer Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": \"Prayer Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": \"Advent Prayer Service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Vigil Mass (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Holy Day of Obligation (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1730, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Holy Day of Obligation (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Holy Day of Obligation (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Subject to change\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Vigil Mass (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Holy Day of Obligation (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1730, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Holy Day of Obligation (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Holy Day of Obligation (Immaculate Conception)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 815, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -7817,7 +7817,7 @@
     {
       "parish_id": "1494",
       "page_id": "2df29b8f-0e6e-8117-8408-e811d348356e",
-      "last_edited_time": "2026-11-28T18:42:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -7841,7 +7841,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"And after 4:00pm Mass; other times by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1700, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 4:00pm Mass; and by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -8031,7 +8031,7 @@
     {
       "parish_id": "1548",
       "page_id": "2df29b8f-0e6e-812b-a725-f3055db88499",
-      "last_edited_time": "2026-11-28T18:25:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -8103,7 +8103,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -8673,7 +8673,7 @@
     {
       "parish_id": "1687",
       "page_id": "2df29b8f-0e6e-810c-b34f-e3b97c161ab3",
-      "last_edited_time": "2026-11-28T18:42:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -8745,7 +8745,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": \"2026-12-06\", \"language\": null, \"notes\": \"Centennial Year Closing Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 730, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception (All School Mass)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": \"School Mass (in the Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": \"2026-12-06\", \"language\": null, \"notes\": \"Centennial Year Closing Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception (All School Mass)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1200, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": \"Marian Chapel\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": \"Marian Chapel\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": \"Marian Chapel\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": \"Marian Chapel\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": \"Marian Chapel\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -8887,7 +8887,7 @@
     {
       "parish_id": "1714",
       "page_id": "2df29b8f-0e6e-8172-a3dc-d52223d14acb",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -8911,7 +8911,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -8959,7 +8959,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -8994,7 +8994,7 @@
     {
       "parish_id": "1733",
       "page_id": "2df29b8f-0e6e-8174-bee3-fdf989432d32",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -9018,7 +9018,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1600, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1830, \"end_time\": 1930, \"end_next_day\": false, \"notes\": \"Individual Confession (communals service listed separately)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1600, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Communal Penance Service\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1600, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -9066,7 +9066,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass; Feast of the Holy Family (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"Feast of the Holy Family\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"Feast of the Holy Family\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Christmas Eve; New Year's Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 2200, \"mass_date\": null, \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": \"Christmas Day; New Year's Day\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass; Feast of the Holy Family (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"Feast of the Holy Family\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"Feast of the Holy Family\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -9529,7 +9529,7 @@
     {
       "parish_id": "1776",
       "page_id": "2df29b8f-0e6e-81c1-9be5-c7d0bef03c29",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -9601,7 +9601,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception Vigil (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": \"@ St. Mark\"}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception Vigil (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": \"@ St. Mark\"}]"
         },
         "Name": {
           "type": "title",
@@ -9743,7 +9743,7 @@
     {
       "parish_id": "1794",
       "page_id": "2df29b8f-0e6e-8198-b44a-ecb8501e19c5",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -9815,7 +9815,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 628, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"First Friday\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -10278,7 +10278,7 @@
     {
       "parish_id": "1823",
       "page_id": "2df29b8f-0e6e-8139-a1fd-ebcf3dd284a9",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -10350,7 +10350,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": \"Spanish\", \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": \"Spanish\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": \"Spanish\", \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": \"English\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": \"Spanish\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -11134,7 +11134,7 @@
     {
       "parish_id": "1905",
       "page_id": "2df29b8f-0e6e-8105-9c27-e2f53d060f43",
-      "last_edited_time": "2026-11-28T18:27:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -11158,7 +11158,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 1650, \"end_time\": 1720, \"end_next_day\": false, \"notes\": \"By appointment also available\", \"cancelled\": false, \"site_label\": \"(STP, Church)\"}]"
+          "value": "[{\"day\": \"Monday\", \"start_time\": 1650, \"end_time\": 1720, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -11776,7 +11776,7 @@
     {
       "parish_id": "22544",
       "page_id": "2df29b8f-0e6e-81f7-9e37-de6b59669d8e",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -11800,7 +11800,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1810, \"end_time\": 1910, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Sunday of the month, before noon Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1300, \"end_time\": 1400, \"end_next_day\": false, \"notes\": \"First Sunday of the month, after noon Mass; Despu\\u00e9s de misa de 12 p.m. hasta las 2 p.m., dejando un domingo\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1100, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Every 1st Friday\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1810, \"end_time\": 1910, \"end_next_day\": false, \"notes\": \"And by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"And by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1130, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Sunday of the month, before noon Mass; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1300, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Sunday of the month, after noon Mass; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1100, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Every 1st Friday; and by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -11883,7 +11883,7 @@
     {
       "parish_id": "23926",
       "page_id": "2df29b8f-0e6e-81a5-905b-e5fea07f297e",
-      "last_edited_time": "2026-11-28T18:28:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -11907,7 +11907,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"Confessions also available with a priest by appointment.\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Last Wednesday of each month; confessions also available with a priest by appointment.\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"Confessions also available by appointment with a priest.\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Last Wednesday of each month; confessions also available by appointment with a priest.\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12097,7 +12097,7 @@
     {
       "parish_id": "2492",
       "page_id": "2df29b8f-0e6e-8111-8e9d-e44a2298f21e",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12121,7 +12121,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Advent Saturdays\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1700, \"end_time\": 1730, \"end_next_day\": false, \"notes\": \"Advent Saturdays\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Thursday before First Friday\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"notes\": \"Sunday, December 20\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"notes\": \"Sunday, December 20\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"Monday, December 21\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"notes\": \"Monday, December 21\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1100, \"end_time\": 1200, \"end_next_day\": false, \"notes\": \"Tuesday, December 22\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"notes\": \"Tuesday, December 22\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"Wednesday, December 23\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1930, \"end_time\": 2030, \"end_next_day\": false, \"notes\": \"Wednesday, December 23\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"notes\": \"Thursday, December 31\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1700, \"end_time\": 1730, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Thursday before First Friday\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12311,7 +12311,7 @@
     {
       "parish_id": "29182",
       "page_id": "2df29b8f-0e6e-8147-b4a8-cf4c3bd8d694",
-      "last_edited_time": "2026-11-28T18:29:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12335,7 +12335,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"start_time\": 1240, \"end_time\": 1300, \"end_next_day\": false, \"notes\": \"Call the Parish Office\", \"cancelled\": false, \"site_label\": \"At St. Mary\"}]"
+          "value": "[{\"day\": \"Sunday\", \"start_time\": 1240, \"end_time\": 1300, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12632,7 +12632,7 @@
     {
       "parish_id": "37345",
       "page_id": "2df29b8f-0e6e-8113-8e64-e38cb4218084",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12704,7 +12704,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": \"2026-11-26\", \"language\": null, \"notes\": \"Thanksgiving Day\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": \"2026-11-26\", \"language\": null, \"notes\": \"Thanksgiving Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": \"Sensory Mass (in the Chapel), second Sunday of each month\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -12739,7 +12739,7 @@
     {
       "parish_id": "40500",
       "page_id": "2df29b8f-0e6e-8178-b473-d98ff8e84300",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -12763,7 +12763,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"notes\": \"December 12, 2026; December 19, 2026\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Before each Mass by request\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1030, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Before each Mass by request\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1630, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Before each Mass by request\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"notes\": \"December 15, 2026 communal penance service\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1800, \"end_time\": 1830, \"end_next_day\": false, \"notes\": \"December 19, 2026 (or until finished)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 930, \"end_time\": null, \"end_next_day\": false, \"notes\": \"December 20, 2026 after all morning Masses\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"December 23, 2026 (or until finished)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1630, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -12953,7 +12953,7 @@
     {
       "parish_id": "5493",
       "page_id": "2df29b8f-0e6e-8179-a9a5-ea00e4206a69",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -13025,7 +13025,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": \"Saint Ann Shrine\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": \"Saint Ann Shrine\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": \"Saint Ann Shrine\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 400, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Vigil Mass)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Mass at Night)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Mass at Dawn)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Mass during the Day)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1630, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Eve (Vigil of the Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1830, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 630, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1215, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"In church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": \"Saint Ann Shrine\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": \"Saint Ann Shrine\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": \"Saint Ann Shrine\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 400, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Vigil Mass)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Mass at Night)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Mass at Dawn)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Mass during the Day)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1630, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Eve (Vigil of the Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day (Solemnity of Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1830, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 630, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1215, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -13060,7 +13060,7 @@
     {
       "parish_id": "amherst",
       "page_id": "2df29b8f-0e6e-811d-8d86-ede10ab44dd5",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -13132,7 +13132,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"Livestreamed\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception vigil (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": \"at St. Joseph Church\"}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": \"Mass at St. Joseph Parish\"}]"
+          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"Livestreamed\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception vigil (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": \"at St. Joseph Church\"}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": \"Mass at St. Joseph Parish\"}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"St. Joseph Parish\"}]"
         },
         "Name": {
           "type": "title",
@@ -13488,7 +13488,7 @@
     {
       "parish_id": "holy-family-parma-oh",
       "page_id": "2df29b8f-0e6e-8155-8723-ea9777416b47",
-      "last_edited_time": "2026-11-28T18:42:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -13512,7 +13512,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"notes\": \"Dec. 21 & 23\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 900, \"end_time\": 1000, \"end_next_day\": false, \"notes\": \"Dec. 21 & 23\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1800, \"end_time\": 1900, \"end_next_day\": false, \"notes\": \"Dec. 22\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -14130,7 +14130,7 @@
     {
       "parish_id": "olg-m",
       "page_id": "2df29b8f-0e6e-81e2-8106-f688484a67b3",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -14154,7 +14154,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Tuesday\", \"start_time\": 1830, \"end_time\": 1930, \"end_next_day\": false, \"notes\": \"1st Tuesday of each month; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": \"and by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 900, \"end_time\": null, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1830, \"end_time\": 1930, \"end_next_day\": false, \"notes\": \"1st Tuesday of each month; or by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -14237,7 +14237,7 @@
     {
       "parish_id": "olhc-lodi",
       "page_id": "2df29b8f-0e6e-81a4-8acc-ed916335ae59",
-      "last_edited_time": "2026-11-28T18:37:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -14261,7 +14261,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Monday of the month; after 6PM Daily Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1700, \"end_time\": 1900, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": \"Wednesday, Dec. 2, 2026 \\u2013 5pm \\u2013 7pm \\u2013 Lodi\"}]"
+          "value": "[{\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": null, \"end_next_day\": false, \"notes\": \"First Monday of the month; after 6PM Daily Mass\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -14344,7 +14344,7 @@
     {
       "parish_id": "olhc-nova",
       "page_id": "2df29b8f-0e6e-81b8-8326-fc3a0424e6c0",
-      "last_edited_time": "2026-11-28T18:37:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -14416,7 +14416,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"- Nova Worship Site\"}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"- Nova Worship Site\"}, {\"day\": \"Tuesday\", \"time\": 1800, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Feast of the Immaculate Conception\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -14772,7 +14772,7 @@
     {
       "parish_id": "our-lady-of-angels-cleveland-oh",
       "page_id": "2df29b8f-0e6e-81db-9839-fc6973d11f9a",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -14844,7 +14844,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": \"During school year\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": \"During summer\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": \"During school year\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -14986,7 +14986,7 @@
     {
       "parish_id": "our-lady-of-mount-carmel-wickliffe-oh",
       "page_id": "2df29b8f-0e6e-812e-b3d6-d7d0f282bcdd",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -15058,7 +15058,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass (Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": \"(Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": \"(Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1245, \"mass_date\": null, \"language\": null, \"notes\": \"School Mass\", \"cancelled\": false, \"site_label\": \"C\"}]"
+          "value": "[{\"day\": \"Monday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": \"(Chapel)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass (Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": \"(Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": \"(Church)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1245, \"mass_date\": null, \"language\": null, \"notes\": \"First Friday school Mass (Church)\", \"cancelled\": false, \"site_label\": \"C\"}]"
         },
         "Name": {
           "type": "title",
@@ -15093,7 +15093,7 @@
     {
       "parish_id": "our-lady-of-victory-tallmadge-oh",
       "page_id": "2df29b8f-0e6e-817c-981e-f5098c68820a",
-      "last_edited_time": "2026-11-28T18:36:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -15117,7 +15117,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 900, \"end_time\": 930, \"end_next_day\": false, \"notes\": \"2nd & 4th Saturdays\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 900, \"end_time\": 930, \"end_next_day\": false, \"notes\": \"At Our Lady of Victory on the second and fourth Saturdays.\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -16056,7 +16056,7 @@
     {
       "parish_id": "sc-c",
       "page_id": "2df29b8f-0e6e-8169-b8a1-ca63639d578d",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -16128,7 +16128,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": \"Bilingual (English-Polish)\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": \"Bilingual (English-Polish)\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -16270,7 +16270,7 @@
     {
       "parish_id": "sc-p",
       "page_id": "2df29b8f-0e6e-8104-8424-c7773b03b3a2",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -16294,7 +16294,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Thursday before the First Friday of each month; and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1300, \"end_time\": 1400, \"end_next_day\": false, \"notes\": \"Extra confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Extra confessions\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1300, \"end_time\": 1400, \"end_next_day\": false, \"notes\": \"Extra confessions\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1430, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"and by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Thursday before the First Friday of each month\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -16591,7 +16591,7 @@
     {
       "parish_id": "sem-c",
       "page_id": "2df29b8f-0e6e-8124-8205-ce587e7540f3",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -16663,7 +16663,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -16805,7 +16805,7 @@
     {
       "parish_id": "sfds-a",
       "page_id": "2df29b8f-0e6e-8151-ab18-e5ffb7ce8c25",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -16877,7 +16877,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 730, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1830, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Vigil Mass (Children\\u2019s Choir)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 0, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Midnight Mass (Choir prelude at 11:30 p.m.)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1700, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Vigil Mass (Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 730, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1830, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Vigil Mass (Children\\u2019s Choir)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1700, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Vigil Mass (Mary, Mother of God)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"School Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 0, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Midnight Mass (Choir Prelude at 11:30 p.m.)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -16912,7 +16912,7 @@
     {
       "parish_id": "shc",
       "page_id": "2df29b8f-0e6e-81fd-b187-d211df45fab2",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -16936,7 +16936,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Wednesday\", \"start_time\": 1730, \"end_time\": 1820, \"end_next_day\": false, \"notes\": \"Eucharistic Adoration & Confession\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 700, \"end_time\": 830, \"end_next_day\": false, \"notes\": \"Eucharistic Adoration & Confession\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Friday\", \"start_time\": 700, \"end_time\": 830, \"end_next_day\": false, \"notes\": \"Eucharistic Adoration & Confession\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -17233,7 +17233,7 @@
     {
       "parish_id": "ss-c",
       "page_id": "2df29b8f-0e6e-81e8-acd2-e84eb915b03c",
-      "last_edited_time": "2026-11-28T10:00:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -17305,7 +17305,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 645, \"mass_date\": null, \"language\": \"Latin\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1000, \"mass_date\": \"2026-11-26\", \"language\": \"English\", \"notes\": \"Thanksgiving Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": \"First Saturday\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": \"German\", \"notes\": \"1st Sunday of every month\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1830, \"mass_date\": null, \"language\": \"Latin\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1700, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 645, \"mass_date\": null, \"language\": \"Latin\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1000, \"mass_date\": \"2026-11-26\", \"language\": \"English\", \"notes\": \"Thanksgiving Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": \"First Saturday; First Saturday Mass & Lecture\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": \"German\", \"notes\": \"1st Sunday of every month; First Sunday of every month\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1830, \"mass_date\": null, \"language\": \"Latin\", \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -17768,7 +17768,7 @@
     {
       "parish_id": "st-bernadette-westlake-oh",
       "page_id": "2df29b8f-0e6e-8112-bdcd-c502ed4c9799",
-      "last_edited_time": "2026-11-28T18:41:00.000Z",
+      "last_edited_time": "2026-12-01T14:41:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -17792,7 +17792,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Also available by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 1600, \"end_time\": 1700, \"end_next_day\": false, \"notes\": \"Also available by appointment with a priest\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 930, \"end_time\": 1030, \"end_next_day\": false, \"notes\": \"Also available by appointment with a priest\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"start_time\": 2000, \"end_time\": 2100, \"end_next_day\": false, \"notes\": \"Also available by appointment with a priest\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1545, \"end_next_day\": false, \"notes\": \"Also available by appointment\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -17840,7 +17840,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve - Mass in Church; Christmas Eve - Mass in PAC\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve - Mass in the Church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2300, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve - Mass During the Night (music begins at 10:30 PM)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1130, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": true, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve - Mass in Church; Christmas Eve - Mass in PAC\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve - Mass in the Church\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2300, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve - Mass During the Night (music begins at 10:30 PM)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1130, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -18517,7 +18517,7 @@
     {
       "parish_id": "st-mary-hudson-oh",
       "page_id": "2df29b8f-0e6e-81a9-922c-ef58001e9be0",
-      "last_edited_time": "2026-11-28T18:29:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -18589,7 +18589,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Life Teen\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Life Teen\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 1900, \"mass_date\": \"2026-12-07\", \"language\": null, \"notes\": \"Immaculate Conception (Vigil)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 1900, \"mass_date\": \"2026-12-08\", \"language\": null, \"notes\": \"Immaculate Conception (Holy Day of Obligation)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1900, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -19266,7 +19266,7 @@
     {
       "parish_id": "st-paul-akron-oh",
       "page_id": "2df29b8f-0e6e-8102-b187-d8a5c5644752",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -19338,7 +19338,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": \"Latin\", \"notes\": \"Ordinary Form with Latin & incense\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Ordinary Form\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 900, \"mass_date\": \"2026-12-05\", \"language\": null, \"notes\": \"First Saturday Mass and Devotions\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1030, \"mass_date\": null, \"language\": \"Latin\", \"notes\": \"Ordinary Form with Latin & incense\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 700, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"Ordinary Form\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": \"First Saturday Mass and Devotions\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -19587,7 +19587,7 @@
     {
       "parish_id": "st-vincent-de-paul-elyria-oh",
       "page_id": "2df29b8f-0e6e-811b-bf41-e10339d73ac4",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -19611,7 +19611,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"start_time\": 900, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 8 AM Mass\", \"cancelled\": false, \"site_label\": \"SVDP\"}, {\"day\": \"Sunday\", \"start_time\": 1100, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 10 AM Mass\", \"cancelled\": false, \"site_label\": \"SVDP\"}, {\"day\": \"Tuesday\", \"start_time\": 1700, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Advent Confessions\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"start_time\": 900, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 8 AM Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1100, \"end_time\": null, \"end_next_day\": false, \"notes\": \"After the 10 AM Mass\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -19694,7 +19694,7 @@
     {
       "parish_id": "st-vincent-de-paul-elyria-oh-sfxc",
       "page_id": "2df29b8f-0e6e-81ea-b210-de635137d18a",
-      "last_edited_time": "2026-11-28T18:26:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -19718,7 +19718,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": \"SFXC\"}, {\"day\": \"Monday\", \"start_time\": 1800, \"end_time\": null, \"end_next_day\": false, \"notes\": \"Advent Confessions\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -19801,7 +19801,7 @@
     {
       "parish_id": "st-vitus-cleveland-oh",
       "page_id": "2df29b8f-0e6e-8176-be3b-f23042e45dd1",
-      "last_edited_time": "2026-11-28T18:25:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -19825,7 +19825,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1650, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1000, \"end_time\": 1030, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1550, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"start_time\": 1000, \"end_time\": 1030, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -20015,7 +20015,7 @@
     {
       "parish_id": "visitation-of-mary-parish-akron-oh",
       "page_id": "2df29b8f-0e6e-8142-84b5-e4049826988d",
-      "last_edited_time": "2026-11-28T18:40:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -20039,7 +20039,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"notes\": \"In Church; or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1530, \"end_next_day\": false, \"notes\": null, \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -20122,7 +20122,7 @@
     {
       "parish_id": "visitation-of-mary-parish-akron-oh-sjb",
       "page_id": "2e029b8f-0e6e-8040-96c2-cf5cf3f2491c",
-      "last_edited_time": "2026-11-28T18:25:00.000Z",
+      "last_edited_time": "2026-12-01T14:40:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -20194,7 +20194,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1400, \"mass_date\": null, \"language\": \"Vietnamese\", \"notes\": \"Vietnamese Sunday Mass (dates listed in bulletin)\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1400, \"mass_date\": \"2026-10-11\", \"language\": \"Vietnamese\", \"notes\": \"Vietnamese Sunday Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1400, \"mass_date\": \"2026-11-15\", \"language\": \"Vietnamese\", \"notes\": \"Vietnamese Sunday Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1400, \"mass_date\": \"2026-12-13\", \"language\": \"Vietnamese\", \"notes\": \"Vietnamese Sunday Mass\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
