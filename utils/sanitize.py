@@ -8,6 +8,7 @@ surfaces in the Notion `Issue Log` for manual triage.
 
 import re
 from dataclasses import dataclass, field
+from datetime import timedelta
 from typing import Iterable
 
 from definitions import VERIFIED_PERPETUAL_PARISHES
@@ -15,6 +16,7 @@ from schemas import (
     AdorationTime,
     BulletinExtraction,
     ConfessionTime,
+    DayOfWeek,
     MassTime,
     SiteInfo,
 )
@@ -455,6 +457,8 @@ def _clean_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassTi
             )
             continue
 
+        _move_midnight_mass(mass, report)
+
         # Backfill the structured language field from the note.
         if not mass.language and notes:
             for pattern, language in LANGUAGE_KEYWORDS:
@@ -478,6 +482,35 @@ def _clean_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassTi
         kept.append(mass)
 
     return _dedupe_masses(kept, report)
+
+
+# Eves whose night Mass a bulletin dates by the evening it begins: "Thursday,
+# December 24 ... Midnight". 00:00 on the 24th is the night of the 23rd, which
+# no parish means. Only these two: on any other date nothing says which night
+# a 00:00 belongs to.
+_MIDNIGHT_EVES = {(12, 24), (12, 31)}
+
+
+def _move_midnight_mass(mass: MassTime, report: "SanitizeReport") -> None:
+    """Move a Midnight Mass dated Dec 24 (or Dec 31) at 00:00 to the next day.
+
+    The 2026-11-28 run stored three Christmas Midnight Masses as 2026-12-24
+    00:00 (`0242`, `1236`, `sfds-a`): a day early, and outside the app's
+    Christmas window (`_is_christmas_mass`: Dec 24 from noon, or Dec 25), so
+    the one Mass people look for that night was not on the Christmas card.
+    `day` follows the date, since the app labels by `day` and matches on
+    the date.
+    """
+    d = mass.mass_date
+    if d is None or mass.time != 0 or (d.month, d.day) not in _MIDNIGHT_EVES:
+        return
+    moved = d + timedelta(days=1)
+    report.repair(
+        f"mass: Midnight Mass dated {d} 00:00 (the night before) -> {moved} "
+        "00:00"
+    )
+    mass.mass_date = moved
+    mass.day = DayOfWeek(moved.strftime("%A"))
 
 
 def _is_christmas_mass(mass: MassTime) -> bool:

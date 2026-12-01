@@ -52,6 +52,52 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-11-28 (Advent I; triaged 2026-11-30, applied 2026-12-01)
+
+155 parishes, 0 failed, 63 warned. Fired 18:23 UTC (+7h46). Covered week
+11-29..12-05. **Ran without v2.5.42**: it was committed 11-24 and never
+pushed, so there was no dated-Mass carry-forward and no Christmas dedupe guard.
+Pushed 12-01 (`0629a5f`). 55 rows written by `notion_fixes`; second pass a
+no-op.
+
+| parish | field | change applied | category | cause | resolution |
+|---|---|---|---|---|---|
+| `1170`, `1241`, `olhc-nova` | Mass | restored dated Masses: 1170 Dec 24 16:00/20:00, Dec 25 09:00/11:00, Dec 31 16:00, Jan 1 09:00/11:00; 1241 Dec 7 19:00 vigil + Dec 8 19:00; olhc-nova Dec 8 18:00 | — | **v2.5.42 not deployed**: a dated Mass lived only as long as the bulletin kept printing it | manual (RETIRE after 12-05) |
+| `1286`, `1088`, `0884`, `st-bernadette-westlake-oh`, `st-mary-hudson-oh` | Mass | restored Christmas Day Masses (1286 07:30/09:30/11:30; others one each) | — | **v2.5.42 not deployed**: dropped as restatements of the weekly Friday (Dec 25 is a Friday) | manual (RETIRE after 12-05) |
+| `sc-c`, `1485` | Mass | weekly Tue 19:00 / Tue 08:15 -> dated 12-08 | dated-as-recurring | Immaculate Conception Masses published weekly | manual |
+| `0242`, `1236`, `sfds-a` | Mass | Midnight Mass 12-24 00:00 -> 12-25 00:00 | — | dated by the evening it begins: a day early, and outside the app's Christmas window | structural (v2.5.43) |
+| `2492`, `0884`, `40500`, `holy-family-parma-oh`, `st-bernadette-westlake-oh`, `sc-p`, `1170`, `1733`, `st-vincent-de-paul-elyria-oh`, `-sfxc`, `olhc-lodi` | Conf | restated to the standing schedule (2492 12 -> 3 slots, 40500 8 -> 1, 0884 7 -> 1) | dated-as-recurring | **Advent / Christmas-week confessions printed with their dates, stored as weekly slots** - `ConfessionTime` has no date. 30 dated slots on 7 rows, plus seasonal ones | treadmill (until dated confessions: `docs/notes/HANDOFF-dated-confessions.md`) |
+| `1733` | Mass | dropped Wed 17:00/18:00/22:00, Thu 10:00 | dated-as-recurring | Christmas Eve / Christmas Day / New Year's published as a weekly schedule, on the wrong weekdays | manual |
+| `1170` | Mass | dropped Thu 10:00/11:00/14:00 | dated-as-recurring | 1st/2nd/3rd-Thursday nursing-home Masses, said at the homes | manual |
+| `1687` | Mass | restored Mon-Fri 07:30 | noise-drop | all five lost on one draw (LIKELY WRONG WRITE; 5 of 12 is under the retraction ratio) | manual |
+| `1714` | Mass, Conf | dropped Sat 16:30, Sun 08:30, Thu 08:30; conf Sat 15:30-16:30 | cluster-bleed | Divine Word's schedule | manual |
+| `1485` | Mass | dropped Sun 19:00, Mon 17:30, Tue/Thu 08:15 | non-mass-as-mass | prayer services | manual |
+| `1101` | Mass | dropped Sun 13:00 | cluster-bleed | sa-o's Spanish Mass "@ St. Agnes in Orrville", back again (also 09-19) | treadmill |
+| `1236` | Mass | Wed 06:30 -> 18:30 | — | AM/PM flip | manual |
+| `amherst`, `sem-c`, `1823` | Mass | restored Fri 09:00; Sun 11:00; Fri 09:30 | noise-drop | one-draw drops; 1823's Thu/Fri 18:00 Novena Guadalupana (to Dec 12) left alone | manual |
+| `1776` | Mass | dropped Wed 08:30 | — | a cancelled Wednesday Mass invented from "Wednesday, December 2 / No Mass"; St. Mark has no Wednesday Mass | manual |
+| `5493` | Mass | uncancel Thu/Fri 11:30 | wrong-week | the run took the 11-22 edition (11-29 went up Mon 11-30); its Thanksgiving-week "NO MASS" applied to Advent I | manual (one week) |
+| `1259` | Mass | uncancel Fri 07:15 | wrong-week | the partial-retraction hold kept a stale `cancelled` flag - v2.5.41 cleared it for the holiday hold only | manual |
+| `1794`, OLMC | Mass | 11-21 Friday drops -> First Friday adds (monthly) | monthly-dropped | **our 11-21 drops were wrong**: Dec 4 prints both again; they are First Friday school Masses | manual |
+| `0875` | Conf | standing entry + Sun 10:00 | — | a real new weekly slot ("starting Today, November 29 Sundays at 10am"); the standing restatement would have wiped it. Its other six new slots are dated | manual |
+| `0069`, `1548`, `37345`, `0674`, `0882`, `st-paul-akron-oh`, OLA, OLV, `0138`, `0241`, `13722`, `shc`, `22544`, `olg-m`, `st-vitus`, `1494`, `ss-c`, `1905`, `23926`, `29182`, visitation x2, `1259` conf | various | standing entries re-applied | treadmill | most were broken again by this run; the confession ones also strip dated Advent slots | treadmill |
+| `20822` (11-21 Thu drop), `1831`, `1855-clem`, `st-mary-berea-oh`, `sp-l` Mass parts, dated Thanksgiving keys | — | **retired** | — | 20822's drop was WRONG (Spanish masthead "Miércoles, Jueves - 6:30pm"); sp-l now takes `11-28-26.pdf` (v2.5.41 verified live) | — |
+| `1101`, `1772`, `1608`, `22544`, `0083` (Thu Dec 3), `immat-con-cle`, `1137` Thu | — | — | one-week-cancellation | right for THIS week (time shifts, novena week, site move); self-heal | deferred |
+
+**What this run says:**
+1. **A commit is not a deploy.** v2.5.42's whole purpose was this week, and
+   it sat unpushed for four days. 20 dated Masses on 10 rows were lost or
+   dropped. Nothing in the run can tell that it is executing old code.
+2. **Dated confessions are now the largest single class**, and they grow every
+   week until Christmas. This repair is a stopgap: the next run re-adds them,
+   because they ARE printed, just with dates the schema cannot hold.
+3. **Real changes:** a diocesan initiative (Bp. Malesic) adds weekday evening
+   Masses and confessions from Advent. `0042`, `21865`, `sfds-a` and `0886`
+   changed correctly.
+4. Checklist: the Thanksgiving export rule lapsed (no holiday cancellations in
+   the export); `1831`, `sfds-a`, `immat-con-cle` self-healed; six rows got
+   the 11-22 edition because they uploaded late, not because of a scraper bug.
+
 ## 2026-11-21 (Thanksgiving week; triaged 2026-11-23)
 
 155 parishes, 1 failed (OLHC: Discover Mass "Request error", and DM was still

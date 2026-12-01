@@ -786,6 +786,28 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.43 (2026-12-01) - Midnight Mass belongs to the day it ends in
+
+Out of the 2026-11-28 triage (`docs/fixlog.md`). Three parishes (`0242`,
+`1236`, `sfds-a`) stored Christmas Midnight Mass as **2026-12-24 00:00**, the
+way the bulletin dates it ("Thursday, December 24 ... Midnight"). Read
+literally that is the night of the 23rd: a day early, and outside the app's
+Christmas window (`_is_christmas_mass`: Dec 24 from noon, or Dec 25), so the
+Mass did not appear on the parish's Christmas card.
+
+`_move_midnight_mass` (`utils/sanitize.py`, inside `_clean_masses`) moves a
+dated 00:00 Mass on **Dec 24 or Dec 31** to the next day and sets `day` to
+match. It only sees 00:00 Masses that already passed the existing "midnight
+evidence" check. Other dates are left alone: on those, nothing says which
+night a 00:00 belongs to. 7 unit cases; replayed over every row as the 11-28
+run stored it, it moves exactly those three and nothing else, and it touches
+nothing in the 11-21 snapshot.
+
+**Not done here, and next:** dated confessions
+(`docs/notes/HANDOFF-dated-confessions.md`). The 11-28 run stored 30 dated
+Advent and Christmas-week confession slots as weekly ones on 7 rows. They were
+restated by hand, and the next run will bring them back.
+
 ### v2.5.42 (2026-11-24) - A dated Mass outlives the bulletin that announced it; Christmas is never a restatement
 
 For the app's Christmas card (Introibo, `lib/utils/christmas.dart`), which
