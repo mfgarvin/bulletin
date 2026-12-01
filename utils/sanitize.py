@@ -1035,12 +1035,19 @@ def _fold_appointment_only(items: list, label: str, report: SanitizeReport) -> l
     Deliberately narrow: only a slot whose note *opens* with appointment
     language, that states no end, and that is not the only slot left. A real
     window annotated "or by appointment" keeps its stated end and is untouched.
+
+    Standing slots only (v2.5.44). A dated penance service is neither a
+    candidate nor a survivor, and does not count toward "not the only slot
+    left": `0241`'s one standing slot is "Saturday 3:00 PM, or by appointment"
+    with no end, and the first cut, counting its two dated Advent services,
+    folded that real Saturday confession away into them.
     """
-    if len(items) < 2:
+    standing = [i for i in items if getattr(i, "mass_date", None) is None]
+    if len(standing) < 2:
         return items
 
     keep, folded = [], []
-    for item in items:
+    for item in standing:
         if (
             item.end_time is None
             and item.notes
@@ -1053,17 +1060,15 @@ def _fold_appointment_only(items: list, label: str, report: SanitizeReport) -> l
     if not keep:  # every slot looked like an addendum; trust the extraction
         return items
 
-    # "Also by appointment" describes the standing schedule, not a dated
-    # penance service, so it is not merged onto one unless nothing else is left.
-    standing = [k for k in keep if getattr(k, "mass_date", None) is None] or keep
     for item in folded:
-        for survivor in standing:
+        for survivor in keep:
             survivor.notes = _merge_notes(survivor.notes, item.notes)
         report.repair(
             f"{label}: dropped {item.day.value} {item.start_time:04d} slot that was "
             f"only an appointment note - folded into the scheduled slots"
         )
-    return keep
+    # Original order, so a no-op pass rewrites nothing.
+    return [i for i in items if not any(i is f for f in folded)]
 
 
 def _align_dated_days(items: list[ConfessionTime], report: SanitizeReport) -> None:

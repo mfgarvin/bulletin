@@ -52,6 +52,27 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-12-01 (out of band - dated-confession backfill, v2.5.44)
+
+Each enabled parish's current bulletin (the 11-29 editions) was run through the
+production path read-only, and only the dated confessions it gave were appended
+to `Confessions`. Standing slots and `GPT Timestamp` were not touched.
+**88 dated confessions on 34 rows.** Exported the same day.
+
+| parish | field | change applied | category | cause | resolution |
+|---|---|---|---|---|---|
+| 33 rows (`2492`, `0884`, `0875`, `0138`, `0920`/`1608`, `sc-p`, `holy-family-parma-oh`, `40500`, `13722`, `st-mary-hudson-oh`, ...) | Conf | appended 84 dated entries: penance services, Christmas-week extra confessions, Advent series | dated-as-recurring | the backlog v2.5.44 exists for, which would otherwise have waited for the 12-05 run | structural |
+| `1236` | Conf | weekly "Wednesdays of Advent (Dec 2, 9, 16 & 23)" -> four dated Wednesdays | dated-as-recurring | the weekly copy blocked the backfill as a "restatement" | structural |
+| `holy-family-parma-oh` | Conf | Dec 22 18:00-19:00 -> 17:00-19:00 | — | script-font insert misread, on every run | manual |
+| `0884`, `immat-con-cle`, `1485`, `1639` | — | excluded | cluster-bleed / fabrication | St. Noel's service; Christmas confessions derived from a rule rather than printed, one on the wrong night; services found nowhere in text-rich bulletins | deferred |
+
+**Shape worth knowing:** when the model makes a dated series weekly AND also
+emits the dated copies, the restatement rule keeps the weekly slot and drops
+the right answer (`1236`). It is right when the weekly slot is real
+(`st-mary-hudson-oh`, whose masthead prints "Monday 6:30-7:30pm" and whose
+Advent list repeats it on Nov 30 and Dec 21). Only the masthead can tell the
+two apart.
+
 ## 2026-11-28 (Advent I; triaged 2026-11-30, applied 2026-12-01)
 
 155 parishes, 0 failed, 63 warned. Fired 18:23 UTC (+7h46). Covered week

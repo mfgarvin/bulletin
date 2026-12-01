@@ -840,8 +840,30 @@ Precision was chosen over recall on purpose. A missed service is a miss for one
 week. A wrong weekly slot, or a lost Mass, publishes until someone fixes it.
 
 **After this ships,** today's hand-restated confession lists (the 11-28 triage)
-stop erasing services, because a stated list now keeps dated entries. The
-12-05 run is the first to write any.
+stop erasing services, because a stated list now keeps dated entries.
+
+**Backfilled the same day, without waiting for the 12-05 run.** Every enabled
+parish's current bulletin went through the production download, extraction,
+collapse, sanitize and pairing path, read-only (158 parishes, 0 failures after
+3 retried downloads). That gave 96 dated confessions on 36 rows. After review
+against the bulletins, **84 went in on 33 rows, plus `1236`'s four Advent
+Wednesdays**, which replaced its weekly slot. Only the dated entries were
+appended: standing slots, `GPT Timestamp` and every other field were left
+alone, so Saturday's run still picks these rows up. Excluded: St. Noel's service
+on `0884` again (the host-only rule, missed on 1 run of 3); `immat-con-cle`'s
+four Christmas confessions, which were derived from "30 minutes prior to Latin
+Masses" rather than printed, one of them on the wrong night; `1485`'s and
+`1639`'s services, which appear nowhere in text-rich bulletins. Corrected:
+`holy-family-parma-oh` Dec 22, which the script font misreads as 18:00 against
+the printed 5:00-7:00 pm. Record: `docs/fixlog.md`, 2026-12-01.
+
+**One bug, found by that backfill and fixed before any run hit it.**
+`_fold_appointment_only` counted dated entries toward its "not the only slot
+left" guard. `0241`'s one standing slot is an open-ended "Saturday 3:00 PM, or
+by appointment", so the first `notion_fixes` pass after two dated services
+landed would have folded the real Saturday confession away into them, and
+the 12-05 extraction would have done the same. The pass now looks at standing
+slots only (unit case added; 29 in all).
 
 ### v2.5.43 (2026-12-01) - Midnight Mass belongs to the day it ends in
 
