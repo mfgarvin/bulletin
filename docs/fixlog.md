@@ -52,6 +52,12 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-12-02 (app feedback #33)
+
+| parish | field | change applied | category | cause | resolution |
+|---|---|---|---|---|---|
+| `st-bernadette-westlake-oh` | Ador | added Tue 16:30-21:30 "1st, 2nd, 3rd & 4th Tuesdays" (`weeks_of_month [1,2,3,4]`); First Friday note lost its stale "(May 1, 2026)" | missing / monthly-as-weekly | new from Dec 1 and never stored (`UPDATE_ADORATION = False`). The parish wrote in: "1st-4th Tuesday ... not every Tuesday". Its bulletin says "every Tuesday" but staffs it "four times per month", so `events_summary` still says weekly | manual (durable: adoration is never rewritten by a run) |
+
 ## 2026-12-01 (out of band - dated-confession backfill, v2.5.44)
 
 Each enabled parish's current bulletin (the 11-29 editions) was run through the

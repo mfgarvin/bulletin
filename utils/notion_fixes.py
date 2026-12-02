@@ -1787,6 +1787,18 @@ MANUAL_FIXES: dict[str, ManualFix] = {
         # 09:00 - v2.5.42's case. RETIRE the add after the 12-05 run.
         add_masses=[MassTime(day=DayOfWeek.FRIDAY, time=900,
                              mass_date="2026-12-25", notes="Christmas Day")],
+        # App feedback #33, 2026-12-02, from the parish: "we have adoration the
+        # 1st-4th Tuesday of the month from 4:30 PM - 9:30 PM. not every
+        # Tuesday." New from Dec 1; the 11-29 bulletin says "every Tuesday
+        # evening" but staffs it "four times per month" with First-Fourth
+        # Tuesday intentions. UPDATE_ADORATION = False kept it out of the row
+        # entirely. The First Friday note drops its stale "(May 1, 2026)".
+        adoration_times=[
+            AdorationTime(day="Tuesday", start_time=1630, end_time=2130,
+                          notes="1st, 2nd, 3rd & 4th Tuesdays of the month"),
+            AdorationTime(day="Friday", start_time=1000, end_time=1700,
+                          notes="First Friday; Benediction at 5:00 PM"),
+        ],
     ),
 
     # --- 2026-09-12: the one-week cancellation class, DELIBERATELY not here --
