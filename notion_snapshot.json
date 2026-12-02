@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:58:45+00:00",
+  "generated_at": "2026-12-02T12:12:53+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
   "parish_count": 189,
   "parishes": [
@@ -17768,11 +17768,11 @@
     {
       "parish_id": "st-bernadette-westlake-oh",
       "page_id": "2df29b8f-0e6e-8112-bdcd-c502ed4c9799",
-      "last_edited_time": "2026-12-01T18:56:00.000Z",
+      "last_edited_time": "2026-12-02T12:05:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
-          "value": "{\"is_perpetual\": false, \"times\": [{\"day\": \"Friday\", \"start_time\": 1000, \"end_time\": 1700, \"notes\": \"First Friday Adoration (May 1, 2026); Benediction at 17:00\"}]}"
+          "value": "{\"is_perpetual\": false, \"times\": [{\"day\": \"Tuesday\", \"start_time\": 1630, \"end_time\": 2130, \"end_next_day\": false, \"notes\": \"1st, 2nd, 3rd & 4th Tuesdays of the month\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"start_time\": 1000, \"end_time\": 1700, \"end_next_day\": false, \"notes\": \"First Friday; Benediction at 5:00 PM\", \"cancelled\": false, \"site_label\": null}]}"
         },
         "Bulletin Group ID": {
           "type": "rich_text",
