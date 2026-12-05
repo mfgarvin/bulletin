@@ -786,6 +786,25 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.45 (2026-12-05) - A dated Mass's weekday is its date's
+
+From the 12-05 triage (`docs/fixlog.md`). 40 dated Masses carried another
+year's weekday ("Saturday" for Dec 24, which is 2022's). The app labels the
+Christmas card by `day`. `_clean_masses` now sets `day` from `mass_date`, as
+`_align_dated_days` already does for confessions. It runs before dedupe, so it
+can only merge entries, and the replay merged fewer than before (46 v 51).
+Applied to the rows by `notion_fixes`.
+
+Also: `sp-l` joins `SINGLE_SITE_PARISHES` (its cluster box came out as three
+extra sites), and `0036` gains a `SITE_EXCLUSIONS` note rule for St. Joseph's
+inline Masses.
+
+**Open, and due before the 12-26 run:** on a Holy Day the restatement rule
+drops the dated Mass at a weekly twin's slot *before* the holiday hold rules
+on that twin, and the eve's weekday is not held. Together these lost 5 rows'
+IC Masses and published 8 eves as weekly Masses. Christmas is exempt;
+Dec 31 / Jan 1 (a Friday) is not.
+
 ### v2.5.44 (2026-12-01) - A confession can have a date: penance services and Advent hours
 
 From the app's handoff (`docs/notes/HANDOFF-dated-confessions.md`, gitignored).

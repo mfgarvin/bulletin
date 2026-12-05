@@ -47,6 +47,10 @@ SINGLE_SITE_PARISHES: set[str] = {
     # Both rows of the Holy Redeemer / St. Jerome pair. The name filter cannot
     # separate them on its own - see the "0342" SITE_EXCLUSIONS rule below.
     "st-jerome-cleveland-oh",
+    # 2026-12-05: the bulletin's cluster box (St. Edward Ashland, St. Stephen
+    # West Salem, the Ashland Newman Center) came out as three extra sites and
+    # the blind-merge branch folded 11 of their Masses onto this row.
+    "sp-l",
 }
 
 # Sites to drop from a parish's extraction before any collapse happens.
@@ -67,6 +71,22 @@ SINGLE_SITE_PARISHES: set[str] = {
 # same way twice — see studies/noise/signature_recurring.py. Always check a
 # new rule against the site names a real bulletin actually produces.
 SITE_EXCLUSIONS: dict[str, list[dict]] = {
+    # Holy Spirit Avon Lake and St. Joseph Avon Lake (0138) are one
+    # multi-campus parish with separate rows. The masthead prints "8:30 a.m.
+    # (Chapel) / 8:00 a.m. (at St. Joseph)", and on 2026-12-05 the model copied
+    # St. Joseph's Mon/Wed 8:00 inline onto Holy Spirit, noted "Mass at St.
+    # Joseph Church" - 0036 is already in SINGLE_SITE_PARISHES, which only sees
+    # sites. Dated Masses are never touched, so a Holy Day vigil held at St.
+    # Joseph still publishes here.
+    "0036": [
+        {
+            # "joseph", not "st. joseph": the model writes St / St. / Saint.
+            "match": "joseph",
+            "unless": ("holy spirit",),
+            "note_match": "joseph",
+            "note_unless": (),
+        },
+    ],
     # The Cathedral bulletin lists the Oratory of the Immaculate Conception
     # with its own address and Saturday vigil. IC is its own parish with its
     # own ICKSP bulletin (immat-con-cle), which already publishes that Mass -

@@ -462,6 +462,21 @@ def _clean_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassTi
 
         _move_midnight_mass(mass, report)
 
+        # A dated Mass's `day` is its date's weekday, as for confessions
+        # (`_align_dated_days`). The 12-05 run labelled 41 Christmas / New
+        # Year entries with another year's weekdays ("Saturday" Dec 24 is
+        # 2022's), and the app labels the Christmas card by `day`. Before
+        # dedupe, whose key includes the day.
+        if mass.mass_date is not None:
+            weekday = DayOfWeek(mass.mass_date.strftime("%A"))
+            if mass.day != weekday:
+                report.repair(
+                    f"mass: {mass.mass_date} {mass.time:04d} was labelled "
+                    f"{mass.day.value} - set to {weekday.value}, the date's "
+                    "weekday"
+                )
+                mass.day = weekday
+
         # Backfill the structured language field from the note.
         if not mass.language and notes:
             for pattern, language in LANGUAGE_KEYWORDS:

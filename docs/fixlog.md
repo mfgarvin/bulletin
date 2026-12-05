@@ -52,6 +52,68 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-12-05 (Advent II; Immaculate Conception week)
+
+154 parishes, 1 failed (`sc-l`: its bulletin page answers 403), 74 warned.
+Fired 18:54 UTC (+8h17). Covered week 12-06..12-12, with the holiday hold on
+Tuesday Dec 8 for 23 rows. 70 rows written by `notion_fixes`, 40 of them only
+for the day-label repair below; second pass a no-op.
+
+| parish | field | change applied | category | cause | resolution |
+|---|---|---|---|---|---|
+| `0134`, `1776`, `29676`, `st-mary-cleveland-oh`, `our-lady-of-mount-carmel-wickliffe-oh`, `0512-peace`, `1806`, `0571` | Mass | dropped the weekly Mon 19:00 (1806 Mon 18:30, 0571 Thu 16:30); dated 12-07 vigil added where missing; `29676` Mon 17:30 restored (the vigil **replaced** it) | dated-as-recurring | **the Dec 7 IC vigil published as a weekly Monday Mass.** Monday is not the held weekday, so nothing stopped it | manual (dated adds inert after 12-08) |
+| `st-mary-cleveland-oh`, `saint-john-bosco-parma-heights-oh`, `our-lady-of-mount-carmel-wickliffe-oh`, `0054`, `1806` | Mass | dated Dec 8 Masses added (st-mary 08:00/19:30, john-bosco 12:00/19:00, OLMC 19:00, 0054 17:30, 1806 11:30) | — | **IC Masses lost**: the model emitted a weekly Tuesday twin, the dated copy was dropped as its restatement, then the hold declined the weekly one | manual (inert after 12-08) |
+| `1259`, `1687` | Mass | `1259` + dated 12-07 19:00 vigil; `1687` + Christmas Eve 16:00/18:30/22:30 and Christmas Day 10:00/11:30 | — | the partial-retraction hold was right (1687's 12-06 edition is a centennial packet with no schedule; 1259's listing prints all 14) but it holds the dated Masses with the recurring ones | manual |
+| 58 rows (`0164`, `0242`, `0678`, `1286`, `1639`, `30803`, `37345`, `ss-c`, `sfxc`, ...) | Mass | 40 dated Masses relabelled to their date's weekday (e.g. "Saturday" Dec 24 -> Thursday, which is 2022's weekday) | — | the model labels Christmas / New Year by another year's calendar; the app labels the card by `day` | structural (sanitizer, below) |
+| `0036` | Mass | dropped Mon/Wed 08:00 | cluster-bleed | St. Joseph's (`0138`), copied inline "Mass at St. Joseph Church" | structural (`SITE_EXCLUSIONS` note rule) |
+| `sp-l` | Mass, Conf | dropped 11 Masses, conf restated to Sat 16:00-16:30 | cluster-bleed | the St. Edward / St. Stephen / Newman Center box came out as three sites, folded in by the blind merge | structural (`SINGLE_SITE_PARISHES`) |
+| `22544` | Mass | dropped Sun 09:00/13:00, Mon 18:15, Thu 12:10; restored Mon 12:10, Thu 09:30 | cluster-bleed | St. Mary's (`29182`) intentions; an invented IC Mass; Thursday not reproduced, image masthead | manual |
+| `1855` | Mass | dropped Wed/Thu 18:30 | dated-as-recurring | the Dec 7/8 6:30 pm Masses spread to other weekdays (LIKELY WRONG WRITE) | manual |
+| `1241` | Mass, Conf | weekly Fri 06:30 -> dated 12-11 18:30 Rorate Mass; Mon/Tue/Wed Advent confessions -> dated 12-14/15/16 | dated-as-recurring | rasterised PDF, read off rendered pages | manual |
+| `20812`, `saint-john-bosco-parma-heights-oh`, `1236`, `st-jerome-cleveland-oh` | Conf | Advent / holy-hour one-offs, stored weekly, made dated; standing slots restated | dated-as-recurring | v2.5.44 dates them only when the model does; here it did not | treadmill |
+| `0288` | Mass | dropped Fri 16:00/22:00, Sat 09:30, dated 12-12 04:00 | fabrication | none in the image masthead; the 04:00 is the 4:00 pm vigil AM-flipped | manual |
+| `5493`, `13722`, `1286`, `saint-agnes-elyria-oh-ola` | Mass | restored weekday Masses (5493 Mon/Wed/Thu/Fri 11:30; 13722 Mon/Thu/Fri 09:00; 1286 Wed 07:00; OLA Thu 09:00) | noise-drop | NOT reproduced or budget-held, all printed | manual |
+| `1101`, `our-lady-help-of-christians-litchfield-oh` | Mass | restored First Saturday 08:30 / First Friday 19:00 | monthly-dropped | dropped in a week they do not fall in | manual |
+| `sfxc`, `st-mary-painesville-oh`, `our-lady-of-angels-cleveland-oh` | Mass | dropped Wed 18:00 (altar server training), Sat 19:00 (Guadalupe novena), Sat 07:00 | non-mass-as-mass | | manual |
+| `1445` | Mass | added dated 12-15 17:30 | monthly-dropped | the 2nd-Sunday Mass "moved to 12/15 @5:30pm"; the weekly-ordinal slot was correctly absent for Dec 13 | deferred (restore Sun 17:00 at the 12-12 triage) |
+| `shc-pat` | Conf | Wed 17:30-06:15 -> 17:30-18:20 | publisher-broken | `shc` read its stale `CurrentBulletin.pdf` | manual |
+| standing entries (`0875`, `1485`, `1494`, `1794`, `olg-m`, `st-paul-akron-oh`, `visitation-*-sjb`, `1130`, ...) | | re-applied | | the treadmill as usual | treadmill |
+| `immat-con-cle` | Mass | — | wrong-week | Wed 07:30 is a one-week substitution (Dec 9) | deferred (self-heals) |
+| `sc-l` | — | — | publisher-broken | 403 on the bulletin page | deferred |
+
+**Retired:** the Christmas Day adds on `1088`, `1286`, `0884`,
+`st-bernadette-westlake-oh` and `st-mary-hudson-oh`, the `sfds-a` Midnight add,
+and the `1259` and `5493` uncancels. All of these Masses are stored, and v2.5.42
+carries them. The 11-28 IC adds (`1241`, `olhc-nova`) stay until after 12-08.
+
+### What this run says
+
+1. **A Holy Day near a standing weekday Mass is the new main source of
+   damage**, and it shows up in two forms. (a) The eve gets published as a
+   weekly Mass (8 rows). The hold freezes only the holiday's own weekday, not
+   the day before. (b) The holiday's own Masses are lost (5 rows). The
+   restatement rule in `_dedupe_masses` drops a dated Mass at a weekly twin's
+   (day, time) *before* the hold decides that twin. 74 Dec 7/8 Masses were
+   dropped that way. Most of those drops were harmless, because the twin was
+   real. They caused the 29 "no Mass extracted for IC" warnings. **Christmas
+   is already exempt (v2.5.42). Dec 31 / Jan 1 is not**, and Jan 1 is a
+   Friday. The fix is to exempt obligation dates and their eves from the
+   restatement drop, as Christmas already is, and to hold the eve's weekday as
+   well. It needs to be in before the 12-26 run.
+2. **The weekday of a dated Mass is not trustworthy.** 40 of the 12-05 run's
+   Christmas and New Year Masses had another year's weekday. The sanitizer now
+   sets `day` from `mass_date`, the same as v2.5.44 does for confessions. It
+   runs before dedupe, so it can only merge, never split, and the replay merged
+   less than before (46 v 51).
+3. **Stale editions again:** 11-29 for `20822`, `40500`, `sc-c`, `sa-o`,
+   `saint-albert`, `15918` and `20812`, and 11-22 for `2452`, which at 13 days
+   is under the 14-day threshold. `20812`'s URL carries "-11-29" and was still
+   logged "undated URL", which is a parser gap.
+4. **The replay drops dated IC Masses whose weekly twin came back through the
+   hold** (`1286`, `0131`, `13722`, `immat-con-cle`, ...; 8 before any of
+   today's entries). This is harmless through Dec 8, because the same time
+   shows either way. It is the same rule as item 1.
+
 ## 2026-12-02 (app feedback #33)
 
 | parish | field | change applied | category | cause | resolution |
