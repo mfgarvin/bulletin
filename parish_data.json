@@ -325,6 +325,9 @@
       ],
       "Friday": [
         900
+      ],
+      "Thursday": [
+        900
       ]
     },
     "Confessions": {
@@ -355,8 +358,7 @@
     "Name": "Saint John the Baptist Parish",
     "Mass Times": {
       "Sunday": [
-        1000,
-        1400
+        1000
       ],
       "Thursday": [
         1730
@@ -432,19 +434,18 @@
         1800
       ],
       "Monday": [
-        1130,
-        1830
+        1130
       ],
       "Wednesday": [
         1130
-      ],
-      "Thursday": [
-        900
       ],
       "Friday": [
         1130
       ],
       "Tuesday": [
+        830
+      ],
+      "Thursday": [
         830
       ]
     },
@@ -457,7 +458,14 @@
     },
     "Adoration": {},
     "Rules": {},
-    "Dated Masses": {}
+    "Dated Masses": {
+      "2026-12-07": [
+        1830
+      ],
+      "2026-12-08": [
+        1130
+      ]
+    }
   },
   "2df29b8f-0e6e-8142-84b5-e4049826988d": {
     "ID": 13,
@@ -709,15 +717,6 @@
     },
     "Adoration": {},
     "Rules": {
-      "Mass Times": {
-        "Friday": {
-          "830": {
-            "cancelled_on": [
-              "2026-12-11"
-            ]
-          }
-        }
-      },
       "Confessions": {
         "Thursday": {
           "1700": {
@@ -979,7 +978,8 @@
         628
       ],
       "Friday": [
-        628
+        628,
+        900
       ]
     },
     "Confessions": {
@@ -1002,6 +1002,15 @@
       ]
     },
     "Rules": {
+      "Mass Times": {
+        "Friday": {
+          "900": {
+            "weeks_of_month": [
+              1
+            ]
+          }
+        }
+      },
       "Confessions": {
         "Thursday": {
           "1530": {
@@ -1034,14 +1043,13 @@
         845,
         1130
       ],
-      "Monday": [
-        730,
-        1900
-      ],
       "Tuesday": [
         730
       ],
       "Friday": [
+        730
+      ],
+      "Monday": [
         730
       ]
     },
@@ -1219,24 +1227,7 @@
         }
       ]
     },
-    "Rules": {
-      "Mass Times": {
-        "Monday": {
-          "1830": {
-            "cancelled_on": [
-              "2026-12-07"
-            ]
-          }
-        },
-        "Thursday": {
-          "830": {
-            "cancelled_on": [
-              "2026-12-10"
-            ]
-          }
-        }
-      }
-    },
+    "Rules": {},
     "Dated Masses": {
       "2026-12-08": [
         1200
@@ -1267,11 +1258,6 @@
       "Saturday": [
         {
           "1500": 45
-        }
-      ],
-      "Wednesday": [
-        {
-          "1630": 150
         }
       ]
     },
@@ -1311,7 +1297,6 @@
       ],
       "Sunday": [
         800,
-        930,
         1100,
         1100
       ],
@@ -1761,48 +1746,20 @@
     "Name": "Saint Peter Catholic Church",
     "Mass Times": {
       "Saturday": [
-        1600,
-        1630,
         1700
       ],
       "Sunday": [
-        830,
-        900,
-        1030,
-        1100,
-        1630
+        900
       ],
       "Tuesday": [
         800
       ],
       "Friday": [
-        800,
         1200
-      ],
-      "Monday": [
-        800
-      ],
-      "Thursday": [
-        800
-      ],
-      "Wednesday": [
-        1115,
-        1600
       ]
     },
     "Confessions": {
       "Saturday": [
-        {
-          "1600": 30
-        },
-        {
-          "1500": 60
-        },
-        {
-          "1530": 15
-        }
-      ],
-      "Sunday": [
         {
           "1600": 30
         }
@@ -1854,13 +1811,16 @@
         1600
       ],
       "Monday": [
-        1900
+        1730
       ]
     },
     "Confessions": {},
     "Adoration": {},
     "Rules": {},
     "Dated Masses": {
+      "2026-12-07": [
+        1900
+      ],
       "2026-12-08": [
         900,
         1900
@@ -1950,6 +1910,7 @@
     "Name": "Saint Paul Catholic Parish",
     "Mass Times": {
       "Saturday": [
+        900,
         1630
       ],
       "Sunday": [
@@ -1997,7 +1958,17 @@
         }
       ]
     },
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Saturday": {
+          "900": {
+            "weeks_of_month": [
+              1
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-07": [
         1800
@@ -2037,7 +2008,7 @@
     "Confessions": {
       "Wednesday": [
         {
-          "1730": 765
+          "1730": 50
         }
       ]
     },
@@ -2192,16 +2163,20 @@
         1830
       ],
       "Monday": [
-        900
+        900,
+        1130
       ],
       "Wednesday": [
-        900
+        900,
+        1130
       ],
       "Thursday": [
-        900
+        900,
+        1130
       ],
       "Friday": [
-        900
+        900,
+        1130
       ],
       "Tuesday": [
         900,
@@ -2598,6 +2573,7 @@
         700
       ],
       "Saturday": [
+        830,
         1700
       ],
       "Tuesday": [
@@ -2612,13 +2588,22 @@
         }
       ]
     },
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Saturday": {
+          "830": {
+            "weeks_of_month": [
+              1
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-07": [
         1730
       ],
       "2026-12-08": [
-        700,
         930,
         1900
       ]
@@ -2871,8 +2856,7 @@
     "Name": "Saint Mary Catholic Church",
     "Mass Times": {
       "Saturday": [
-        1600,
-        1900
+        1600
       ],
       "Sunday": [
         800,
@@ -3050,8 +3034,7 @@
     "Name": "Church of Saint Mary of the Assumption",
     "Mass Times": {
       "Monday": [
-        745,
-        1900
+        745
       ],
       "Wednesday": [
         745
@@ -3083,7 +3066,15 @@
     },
     "Adoration": {},
     "Rules": {},
-    "Dated Masses": {}
+    "Dated Masses": {
+      "2026-12-07": [
+        1900
+      ],
+      "2026-12-08": [
+        800,
+        1930
+      ]
+    }
   },
   "2df29b8f-0e6e-81a5-905b-e5fea07f297e": {
     "ID": 61,
@@ -3398,8 +3389,7 @@
     "Name": "Saint Mark Parish",
     "Mass Times": {
       "Monday": [
-        830,
-        1900
+        830
       ],
       "Tuesday": [
         830
@@ -3501,8 +3491,7 @@
         815
       ],
       "Wednesday": [
-        815,
-        1830
+        815
       ],
       "Saturday": [
         815,
@@ -3511,9 +3500,6 @@
       "Sunday": [
         900,
         1100
-      ],
-      "Thursday": [
-        1830
       ]
     },
     "Confessions": {
@@ -3660,6 +3646,9 @@
     "Dated Masses": {
       "2026-12-08": [
         1900
+      ],
+      "2026-12-15": [
+        1730
       ],
       "2026-12-24": [
         1600
@@ -4322,17 +4311,9 @@
       ]
     },
     "Confessions": {
-      "Thursday": [
-        {
-          "1800": 45
-        }
-      ],
       "Saturday": [
         {
           "1500": 45
-        },
-        {
-          "1300": 155
         }
       ]
     },
@@ -4374,7 +4355,12 @@
       ]
     },
     "Rules": {},
-    "Dated Masses": {}
+    "Dated Masses": {
+      "2026-12-08": [
+        1200,
+        1900
+      ]
+    }
   },
   "2df29b8f-0e6e-81c3-9376-c42b78bffd7f": {
     "ID": 82,
@@ -4416,7 +4402,6 @@
         1130
       ],
       "Monday": [
-        1730,
         1800
       ],
       "Wednesday": [
@@ -4774,6 +4759,7 @@
         700
       ],
       "Wednesday": [
+        700,
         1000
       ],
       "Tuesday": [
@@ -4805,8 +4791,7 @@
       ],
       "2026-12-08": [
         700,
-        1000,
-        1900
+        1000
       ],
       "2026-12-24": [
         1600,
@@ -4876,9 +4861,6 @@
       ],
       "Sunday": [
         1130
-      ],
-      "Wednesday": [
-        1800
       ]
     },
     "Confessions": {
@@ -4932,7 +4914,6 @@
         730
       ],
       "Friday": [
-        630,
         730
       ],
       "Saturday": [
@@ -5069,7 +5050,8 @@
         815
       ],
       "Wednesday": [
-        815
+        815,
+        900
       ],
       "Thursday": [
         815
@@ -5625,6 +5607,11 @@
     "Rules": {
       "Mass Times": {
         "Friday": {
+          "800": {
+            "excluded_weeks": [
+              1
+            ]
+          },
           "1830": {
             "weeks_of_month": [
               1
@@ -5691,14 +5678,14 @@
       ]
     },
     "Confessions": {
-      "Monday": [
-        {
-          "1715": 45
-        }
-      ],
       "Saturday": [
         {
           "1500": 30
+        }
+      ],
+      "Monday": [
+        {
+          "1715": 45
         }
       ]
     },
@@ -6229,14 +6216,9 @@
         1630
       ],
       "Sunday": [
-        900,
         1000,
         1200,
-        1300,
         2000
-      ],
-      "Monday": [
-        1815
       ],
       "Tuesday": [
         1210
@@ -6244,11 +6226,14 @@
       "Wednesday": [
         1210
       ],
-      "Thursday": [
-        1210
-      ],
       "Friday": [
         1210
+      ],
+      "Monday": [
+        1210
+      ],
+      "Thursday": [
+        930
       ]
     },
     "Confessions": {
@@ -6536,16 +6521,11 @@
       ],
       "Saturday": [
         830,
-        930,
         1600
       ],
       "Sunday": [
         830,
         1100
-      ],
-      "Friday": [
-        1600,
-        2200
       ]
     },
     "Confessions": {},
@@ -6554,9 +6534,6 @@
     "Dated Masses": {
       "2026-12-08": [
         1900
-      ],
-      "2026-12-12": [
-        400
       ],
       "2026-12-19": [
         715
@@ -6769,6 +6746,9 @@
     "Rules": {},
     "Dated Masses": {
       "2026-12-07": [
+        1730
+      ],
+      "2026-12-08": [
         1730
       ]
     }
@@ -7126,7 +7106,13 @@
         1630
       ]
     },
-    "Confessions": {},
+    "Confessions": {
+      "Wednesday": [
+        {
+          "1630": 90
+        }
+      ]
+    },
     "Adoration": {
       "Monday": [
         {
@@ -7134,7 +7120,17 @@
         }
       ]
     },
-    "Rules": {},
+    "Rules": {
+      "Confessions": {
+        "Wednesday": {
+          "1630": {
+            "weeks_of_month": [
+              1
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-07": [
         1900
@@ -7570,8 +7566,7 @@
     "Rules": {},
     "Dated Masses": {
       "2026-12-08": [
-        1200,
-        1830
+        1200
       ]
     }
   },
@@ -7747,7 +7742,7 @@
     "Confessions": {
       "Friday": [
         {
-          "700": 80
+          "700": 90
         }
       ]
     },
@@ -7815,8 +7810,7 @@
         830
       ],
       "Monday": [
-        800,
-        1900
+        800
       ],
       "Tuesday": [
         800
@@ -7861,6 +7855,9 @@
     },
     "Rules": {},
     "Dated Masses": {
+      "2026-12-07": [
+        1900
+      ],
       "2026-12-24": [
         1600,
         2200
@@ -7885,6 +7882,15 @@
         1830
       ],
       "Tuesday": [
+        900
+      ],
+      "Monday": [
+        900
+      ],
+      "Thursday": [
+        900
+      ],
+      "Friday": [
         900
       ]
     },
@@ -7915,7 +7921,6 @@
     },
     "Dated Masses": {
       "2026-12-08": [
-        900,
         1900
       ]
     }
@@ -7957,11 +7962,7 @@
         }
       }
     },
-    "Dated Masses": {
-      "2026-12-08": [
-        830
-      ]
-    }
+    "Dated Masses": {}
   },
   "2df29b8f-0e6e-812c-9ce3-ffa40cb0f37e": {
     "ID": 149,
@@ -8085,8 +8086,7 @@
     "Name": "Our Lady of Mt. Carmel Church",
     "Mass Times": {
       "Monday": [
-        700,
-        1900
+        700
       ],
       "Wednesday": [
         700
@@ -8126,6 +8126,15 @@
       "Is24Hour": true
     },
     "Rules": {
+      "Mass Times": {
+        "Friday": {
+          "1245": {
+            "weeks_of_month": [
+              1
+            ]
+          }
+        }
+      },
       "Confessions": {
         "Friday": {
           "1500": {
@@ -8137,6 +8146,12 @@
       }
     },
     "Dated Masses": {
+      "2026-12-07": [
+        1900
+      ],
+      "2026-12-08": [
+        1900
+      ],
       "2026-12-24": [
         1600,
         2200
@@ -8285,14 +8300,14 @@
       ]
     },
     "Confessions": {
-      "Tuesday": [
-        {
-          "1830": 60
-        }
-      ],
       "Saturday": [
         {
           "1530": 45
+        }
+      ],
+      "Tuesday": [
+        {
+          "1830": 60
         }
       ]
     },
@@ -8401,7 +8416,6 @@
     "Name": "Our Lady of Angels",
     "Mass Times": {
       "Saturday": [
-        700,
         1600
       ],
       "Sunday": [
@@ -8418,8 +8432,7 @@
         1800
       ],
       "Wednesday": [
-        930,
-        1800
+        930
       ]
     },
     "Confessions": {
@@ -8528,24 +8541,11 @@
     "Mass Times": {
       "Sunday": [
         1100
-      ],
-      "Saturday": [
-        900
       ]
     },
     "Confessions": {},
     "Adoration": {},
-    "Rules": {
-      "Mass Times": {
-        "Saturday": {
-          "900": {
-            "weeks_of_month": [
-              1
-            ]
-          }
-        }
-      }
-    },
+    "Rules": {},
     "Dated Masses": {
       "2026-12-08": [
         1800
@@ -8590,6 +8590,9 @@
       ],
       "Wednesday": [
         900
+      ],
+      "Friday": [
+        1900
       ]
     },
     "Confessions": {},
@@ -8601,6 +8604,15 @@
       ]
     },
     "Rules": {
+      "Mass Times": {
+        "Friday": {
+          "1900": {
+            "weeks_of_month": [
+              1
+            ]
+          }
+        }
+      },
       "Adoration": {
         "Friday": {
           "1800": {
@@ -8848,41 +8860,7 @@
         800
       ]
     },
-    "Confessions": {
-      "Monday": [
-        {
-          "830": 30
-        }
-      ],
-      "Wednesday": [
-        {
-          "830": 30
-        }
-      ],
-      "Thursday": [
-        {
-          "830": 30
-        }
-      ],
-      "Friday": [
-        {
-          "830": 30
-        }
-      ],
-      "Saturday": [
-        {
-          "830": 30
-        },
-        {
-          "1500": 60
-        }
-      ],
-      "Sunday": [
-        {
-          "1000": 45
-        }
-      ]
-    },
+    "Confessions": {},
     "Adoration": {
       "Friday": [
         {
@@ -8931,8 +8909,7 @@
         800
       ],
       "Thursday": [
-        800,
-        1630
+        800
       ],
       "Friday": [
         800
@@ -9325,8 +9302,7 @@
     "Dated Masses": {
       "2026-12-08": [
         730,
-        1000,
-        1830
+        1000
       ],
       "2026-12-24": [
         730
@@ -9447,12 +9423,6 @@
       ],
       "Friday": [
         830
-      ],
-      "Wednesday": [
-        800
-      ],
-      "Monday": [
-        800
       ]
     },
     "Confessions": {
@@ -9625,6 +9595,7 @@
     "Name": "Holy Name Church",
     "Mass Times": {
       "Saturday": [
+        800,
         1600
       ],
       "Sunday": [
@@ -9754,11 +9725,6 @@
       "Saturday": [
         {
           "1500": 60
-        }
-      ],
-      "Wednesday": [
-        {
-          "1730": 55
         }
       ]
     },
@@ -10016,6 +9982,15 @@
         830,
         1200,
         1900
+      ],
+      "2026-12-24": [
+        1600,
+        1830,
+        2230
+      ],
+      "2026-12-25": [
+        1000,
+        1130
       ]
     }
   },
@@ -10182,7 +10157,11 @@
       ]
     },
     "Rules": {},
-    "Dated Masses": {}
+    "Dated Masses": {
+      "2026-12-07": [
+        1900
+      ]
+    }
   },
   "2df29b8f-0e6e-8115-8863-fb38d7a1ac58": {
     "ID": 187,

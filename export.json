@@ -772,6 +772,14 @@
           "cancelled": false
         },
         {
+          "day": "Thursday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
           "day": "Friday",
           "start": "09:00",
           "mass_date": null,
@@ -868,14 +876,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
-          "start": "14:00",
-          "mass_date": null,
-          "language": "Vietnamese",
-          "notes": "Vietnamese Sunday Mass Schedule 2026 (specific dates listed in bulletin)",
           "cancelled": false
         },
         {
@@ -1069,14 +1069,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "18:30",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Tuesday",
           "start": "08:30",
           "mass_date": null,
@@ -1094,7 +1086,7 @@
         },
         {
           "day": "Thursday",
-          "start": "09:00",
+          "start": "08:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -1122,6 +1114,22 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Monday",
+          "start": "18:30",
+          "mass_date": "2026-12-07",
+          "language": null,
+          "notes": "Vigil of the Immaculate Conception",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:30",
+          "mass_date": "2026-12-08",
+          "language": null,
+          "notes": "Immaculate Conception",
           "cancelled": false
         }
       ],
@@ -1239,7 +1247,7 @@
           "start": "15:00",
           "end": "15:30",
           "end_next_day": false,
-          "notes": "(in Church) or by appointment",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -1710,7 +1718,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": true
+          "cancelled": false
         },
         {
           "day": "Saturday",
@@ -1856,7 +1864,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "22:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -1864,7 +1872,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "10:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -2240,7 +2248,7 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -2248,7 +2256,7 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
+          "day": "Thursday",
           "start": "19:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -2389,6 +2397,17 @@
           "cancelled": false
         },
         {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Friday",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
+        },
+        {
           "day": "Saturday",
           "start": "17:00",
           "mass_date": null,
@@ -2494,14 +2513,6 @@
           "language": null,
           "notes": null,
           "cancelled": true
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
         },
         {
           "day": "Tuesday",
@@ -2915,7 +2926,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": true
+          "cancelled": false
         },
         {
           "day": "Thursday",
@@ -2923,7 +2934,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": true
+          "cancelled": false
         },
         {
           "day": "Saturday",
@@ -3067,15 +3078,6 @@
       ],
       "confession": [
         {
-          "day": "Wednesday",
-          "start": "16:30",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "15:00",
           "end": "15:45",
@@ -3083,6 +3085,24 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
+        },
+        {
+          "day": "Wednesday",
+          "start": "16:30",
+          "end": "19:00",
+          "end_next_day": false,
+          "notes": "Advent Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-16"
+        },
+        {
+          "day": "Saturday",
+          "start": "14:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -3126,14 +3146,6 @@
         },
         {
           "day": "Sunday",
-          "start": "09:30",
-          "mass_date": null,
-          "language": "Latin",
-          "notes": "Latin",
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
           "start": "11:00",
           "mass_date": null,
           "language": null,
@@ -3145,7 +3157,7 @@
           "start": "11:00",
           "mass_date": null,
           "language": "German",
-          "notes": "1st Sunday of every month (except Easter Sunday)",
+          "notes": "1st Sunday of every month (except Easter Sunday); First Sunday of every month",
           "cancelled": false,
           "weeks_of_month": [
             1
@@ -3204,11 +3216,8 @@
           "start": "18:30",
           "mass_date": null,
           "language": "Latin",
-          "notes": "First Friday",
-          "cancelled": false,
-          "weeks_of_month": [
-            1
-          ]
+          "notes": null,
+          "cancelled": false
         },
         {
           "day": "Saturday",
@@ -3230,7 +3239,7 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
+          "day": "Wednesday",
           "start": "07:00",
           "mass_date": "2026-12-09",
           "language": "Latin",
@@ -3491,11 +3500,11 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "00:00",
           "mass_date": "2026-12-25",
           "language": null,
-          "notes": "Midnight Mass (Christmas)",
+          "notes": "Midnight Mass (Christmas); Midnight Mass",
           "cancelled": false
         },
         {
@@ -3529,7 +3538,7 @@
           "start": "08:30",
           "end": null,
           "end_next_day": false,
-          "notes": "First Saturdays of each month",
+          "notes": "First Saturday of each month",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -4459,47 +4468,7 @@
       "mass": [
         {
           "day": "Sunday",
-          "start": "08:30",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
           "start": "09:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
-          "start": "10:30",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
-          "start": "11:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
-          "start": "16:30",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Monday",
-          "start": "08:00",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -4514,59 +4483,11 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
-          "start": "11:15",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
-          "start": "16:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Thursday",
-          "start": "08:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Friday",
-          "start": "08:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Friday",
           "start": "12:00",
           "mass_date": null,
           "language": null,
           "notes": "Noon",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "16:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "16:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Vigil Mass",
           "cancelled": false
         },
         {
@@ -4595,33 +4516,6 @@
         }
       ],
       "confession": [
-        {
-          "day": "Sunday",
-          "start": "16:00",
-          "end": "16:30",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "15:00",
-          "end": "16:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "15:30",
-          "end": "15:45",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
         {
           "day": "Saturday",
           "start": "16:00",
@@ -4684,7 +4578,7 @@
         },
         {
           "day": "Monday",
-          "start": "19:00",
+          "start": "17:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -4720,6 +4614,14 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Monday",
+          "start": "19:00",
+          "mass_date": "2026-12-07",
+          "language": null,
+          "notes": "Vigil of the Immaculate Conception",
           "cancelled": false
         },
         {
@@ -5091,6 +4993,17 @@
         },
         {
           "day": "Saturday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Saturday Mass and Devotions",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
+        },
+        {
+          "day": "Saturday",
           "start": "16:30",
           "mass_date": null,
           "language": null,
@@ -5268,8 +5181,8 @@
         {
           "day": "Wednesday",
           "start": "17:30",
-          "end": "06:15",
-          "end_next_day": true,
+          "end": "18:20",
+          "end_next_day": false,
           "notes": "During Eucharistic Adoration",
           "cancelled": false,
           "mass_date": null
@@ -5616,6 +5529,14 @@
           "cancelled": false
         },
         {
+          "day": "Monday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
+          "cancelled": false
+        },
+        {
           "day": "Tuesday",
           "start": "09:00",
           "mass_date": null,
@@ -5640,6 +5561,14 @@
           "cancelled": false
         },
         {
+          "day": "Wednesday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
+          "cancelled": false
+        },
+        {
           "day": "Thursday",
           "start": "09:00",
           "mass_date": null,
@@ -5648,11 +5577,27 @@
           "cancelled": false
         },
         {
+          "day": "Thursday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
+          "cancelled": false
+        },
+        {
           "day": "Friday",
           "start": "09:00",
           "mass_date": null,
           "language": null,
           "notes": "in church",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
           "cancelled": false
         },
         {
@@ -6406,7 +6351,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -6414,7 +6359,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "18:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -6422,7 +6367,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "22:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -6430,7 +6375,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "08:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -6438,7 +6383,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "10:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -6759,6 +6704,17 @@
         },
         {
           "day": "Saturday",
+          "start": "08:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Saturday Mass",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
+        },
+        {
+          "day": "Saturday",
           "start": "17:00",
           "mass_date": null,
           "language": null,
@@ -6771,14 +6727,6 @@
           "mass_date": "2026-12-07",
           "language": null,
           "notes": "Vigil Mass (Immaculate Conception)",
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "07:00",
-          "mass_date": "2026-12-08",
-          "language": null,
-          "notes": "Immaculate Conception of the Blessed Virgin Mary",
           "cancelled": false
         },
         {
@@ -7576,14 +7524,6 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
-          "start": "19:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Our Lady of Guadalupe Mass",
-          "cancelled": false
-        },
-        {
           "day": "Monday",
           "start": "18:00",
           "mass_date": "2026-12-07",
@@ -7998,14 +7938,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "19:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Tuesday",
           "start": "07:45",
           "mass_date": null,
@@ -8051,6 +7983,30 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Monday",
+          "start": "19:00",
+          "mass_date": "2026-12-07",
+          "language": null,
+          "notes": "Vigil of the Immaculate Conception",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "08:00",
+          "mass_date": "2026-12-08",
+          "language": null,
+          "notes": "Immaculate Conception",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "19:30",
+          "mass_date": "2026-12-08",
+          "language": null,
+          "notes": "Immaculate Conception",
           "cancelled": false
         }
       ],
@@ -8201,7 +8157,7 @@
           "start": "18:00",
           "end": null,
           "end_next_day": false,
-          "notes": "Last Wednesday of each month; confessions also available with a priest by appointment.",
+          "notes": "Last Wednesday of each month; confessions also available by appointment with a priest.",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -8213,7 +8169,7 @@
           "start": "15:00",
           "end": "16:00",
           "end_next_day": false,
-          "notes": "Confessions also available with a priest by appointment.",
+          "notes": "Confessions also available by appointment with a priest.",
           "cancelled": false,
           "mass_date": null
         }
@@ -8904,14 +8860,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "19:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Tuesday",
           "start": "08:30",
           "mass_date": null,
@@ -9106,22 +9054,6 @@
         {
           "day": "Wednesday",
           "start": "08:15",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
-          "start": "18:30",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Thursday",
-          "start": "18:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -9343,6 +9275,14 @@
           "mass_date": "2026-12-08",
           "language": null,
           "notes": "Immaculate Conception (Holy Day of Obligation)",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "17:30",
+          "mass_date": "2026-12-15",
+          "language": null,
+          "notes": "Second Sunday Mass, moved from Dec 13",
           "cancelled": false
         },
         {
@@ -9616,7 +9556,7 @@
           "start": "12:00",
           "mass_date": null,
           "language": null,
-          "notes": "Sensory Mass (2nd Sunday of every month)",
+          "notes": "Sensory Mass (in the Chapel), second Sunday of each month",
           "cancelled": false,
           "weeks_of_month": [
             2
@@ -9703,7 +9643,7 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -9711,7 +9651,7 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "21:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -9719,7 +9659,7 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
+          "day": "Friday",
           "start": "08:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -9727,7 +9667,7 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
+          "day": "Friday",
           "start": "10:30",
           "mass_date": "2026-12-25",
           "language": null,
@@ -10618,7 +10558,7 @@
           "start": "19:30",
           "end": "20:30",
           "end_next_day": false,
-          "notes": "Individual Reconciliation; To follow the 7:00 p.m. Mass",
+          "notes": "Individual Reconciliation",
           "cancelled": false,
           "mass_date": null
         },
@@ -10934,7 +10874,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "16:30",
           "mass_date": "2026-12-24",
           "language": null,
@@ -10942,7 +10882,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "22:30",
           "mass_date": "2026-12-24",
           "language": null,
@@ -10950,7 +10890,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "10:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -11097,15 +11037,40 @@
           "language": null,
           "notes": "Vigil Mass",
           "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "12:00",
+          "mass_date": "2026-12-08",
+          "language": null,
+          "notes": "Immaculate Conception",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "19:00",
+          "mass_date": "2026-12-08",
+          "language": null,
+          "notes": "Immaculate Conception",
+          "cancelled": false
         }
       ],
       "confession": [
         {
           "day": "Thursday",
           "start": "18:00",
-          "end": "18:45",
+          "end": null,
           "end_next_day": false,
-          "notes": "Advent confession schedule",
+          "notes": null,
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Saturday",
+          "start": "15:00",
+          "end": "15:45",
+          "end_next_day": false,
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -11116,16 +11081,7 @@
           "end_next_day": false,
           "notes": "Advent confession schedule",
           "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "15:00",
-          "end": "15:45",
-          "end_next_day": false,
-          "notes": "Advent confession schedule",
-          "cancelled": false,
-          "mass_date": null
+          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -11296,14 +11252,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Monday",
-          "start": "17:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Exposition",
           "cancelled": false
         },
         {
@@ -11743,15 +11691,6 @@
       ],
       "confession": [
         {
-          "day": "Wednesday",
-          "start": "18:30",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "15:00",
           "end": "15:30",
@@ -11759,6 +11698,15 @@
           "notes": "Before Mass",
           "cancelled": false,
           "mass_date": null
+        },
+        {
+          "day": "Wednesday",
+          "start": "18:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Confessions before the Holy Hour",
+          "cancelled": false,
+          "mass_date": "2026-12-09"
         }
       ],
       "adoration": {
@@ -12337,6 +12285,14 @@
         },
         {
           "day": "Wednesday",
+          "start": "07:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
+          "day": "Wednesday",
           "start": "10:00",
           "mass_date": null,
           "language": null,
@@ -12400,15 +12356,7 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
-          "start": "19:00",
-          "mass_date": "2026-12-08",
-          "language": null,
-          "notes": "Feast of the Immaculate Conception",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -12416,7 +12364,7 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "20:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -12424,7 +12372,7 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "23:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -12432,7 +12380,7 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
+          "day": "Friday",
           "start": "00:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -12466,20 +12414,11 @@
       ],
       "confession": [
         {
-          "day": "Sunday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "15:45",
           "end": "16:30",
           "end_next_day": false,
-          "notes": "Or by appointment",
+          "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
         }
@@ -12667,14 +12606,6 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
-          "start": "18:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "PSR Family Night Mass",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "09:00",
           "mass_date": null,
@@ -12707,7 +12638,7 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -12839,14 +12770,6 @@
         },
         {
           "day": "Friday",
-          "start": "06:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Candlelight Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Friday",
           "start": "07:30",
           "mass_date": null,
           "language": null,
@@ -12882,7 +12805,7 @@
           "start": "18:30",
           "mass_date": "2026-12-11",
           "language": null,
-          "notes": "Rorate Caeli Mass (Advent Candlelight Mass for Our Lady)",
+          "notes": "Rorate Caeli Mass (Advent Candlelight Mass for Our Lady); Advent \"Rorate\" Candlelight Mass for Our Lady",
           "cancelled": false
         },
         {
@@ -12944,33 +12867,6 @@
       ],
       "confession": [
         {
-          "day": "Monday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Reconciliation",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "11:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Reconciliation",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Wednesday",
-          "start": "15:30",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Reconciliation",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "15:30",
           "end": null,
@@ -12978,6 +12874,33 @@
           "notes": "Reconciliation",
           "cancelled": false,
           "mass_date": null
+        },
+        {
+          "day": "Monday",
+          "start": "19:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Advent Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-14"
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Advent Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-15"
+        },
+        {
+          "day": "Wednesday",
+          "start": "15:30",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Advent Reconciliation",
+          "cancelled": false,
+          "mass_date": "2026-12-16"
         }
       ],
       "adoration": {
@@ -13195,6 +13118,14 @@
           "mass_date": null,
           "language": null,
           "notes": null,
+          "cancelled": false
+        },
+        {
+          "day": "Wednesday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "School Mass",
           "cancelled": false
         },
         {
@@ -14432,7 +14363,7 @@
           "start": "19:00",
           "end": "20:00",
           "end_next_day": false,
-          "notes": "Thursday before First Friday of each month; and by appointment",
+          "notes": "Thursday before the First Friday of each month",
           "cancelled": false,
           "mass_date": null,
           "anchored_week": {
@@ -14555,8 +14486,11 @@
           "start": "08:00",
           "mass_date": null,
           "language": null,
-          "notes": null,
-          "cancelled": false
+          "notes": "Except on First Fridays",
+          "cancelled": false,
+          "excluded_weeks": [
+            1
+          ]
         },
         {
           "day": "Friday",
@@ -14835,24 +14769,6 @@
       ],
       "confession": [
         {
-          "day": "Sunday",
-          "start": "09:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "After the 8:00am Mass (Advent)",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "11:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "After the 10:00am Mass (Advent)",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Monday",
           "start": "17:15",
           "end": "18:00",
@@ -14975,7 +14891,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "16:30",
           "mass_date": "2026-12-24",
           "language": null,
@@ -14983,7 +14899,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "21:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -14991,7 +14907,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "08:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -14999,7 +14915,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "10:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -15498,7 +15414,7 @@
           "start": "15:00",
           "end": "15:45",
           "end_next_day": false,
-          "notes": "Thursday before First Friday. Also by appointment.",
+          "notes": "Thursday before First Friday",
           "cancelled": false,
           "mass_date": null,
           "anchored_week": {
@@ -15514,7 +15430,7 @@
           "start": "15:00",
           "end": "15:45",
           "end_next_day": false,
-          "notes": "Also by appointment.",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -15523,7 +15439,7 @@
           "start": "17:00",
           "end": "17:30",
           "end_next_day": false,
-          "notes": "Also by appointment.",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -15756,7 +15672,7 @@
           "start": "19:00",
           "mass_date": "2026-12-08",
           "language": null,
-          "notes": "Immaculate Conception (Holy Day of Obligation)",
+          "notes": "Immaculate Conception (Holy Day of Obligation); Immaculate Conception (Holy Day)",
           "cancelled": false
         }
       ],
@@ -15961,7 +15877,7 @@
           "start": "15:00",
           "end": null,
           "end_next_day": false,
-          "notes": "In the church; or by appointment",
+          "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -16244,14 +16160,6 @@
       "mass": [
         {
           "day": "Sunday",
-          "start": "09:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
           "start": "10:00",
           "mass_date": null,
           "language": null,
@@ -16268,14 +16176,6 @@
         },
         {
           "day": "Sunday",
-          "start": "13:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
           "start": "20:00",
           "mass_date": null,
           "language": null,
@@ -16284,10 +16184,10 @@
         },
         {
           "day": "Monday",
-          "start": "18:15",
+          "start": "12:10",
           "mass_date": null,
           "language": null,
-          "notes": "Immaculate Conception (Obligatory)",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -16308,7 +16208,7 @@
         },
         {
           "day": "Thursday",
-          "start": "12:10",
+          "start": "09:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -17151,35 +17051,11 @@
           "cancelled": false
         },
         {
-          "day": "Friday",
-          "start": "16:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Christmas Eve",
-          "cancelled": false
-        },
-        {
-          "day": "Friday",
-          "start": "22:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Christmas Eve",
-          "cancelled": false
-        },
-        {
           "day": "Saturday",
           "start": "08:30",
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "09:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Christmas Day",
           "cancelled": false
         },
         {
@@ -17196,14 +17072,6 @@
           "mass_date": "2026-12-08",
           "language": null,
           "notes": "The Immaculate Conception of the Blessed Virgin Mary (Holy Day of Obligation)",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "04:00",
-          "mass_date": "2026-12-12",
-          "language": null,
-          "notes": "Vigil Mass (Our Lady of Guadalupe)",
           "cancelled": false
         },
         {
@@ -17714,6 +17582,14 @@
           "mass_date": "2026-12-07",
           "language": null,
           "notes": "Solemnity of the Immaculate Conception (Vigil)",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "17:30",
+          "mass_date": "2026-12-08",
+          "language": null,
+          "notes": "Immaculate Conception",
           "cancelled": false
         }
       ],
@@ -18536,7 +18412,7 @@
           "start": "15:00",
           "end": null,
           "end_next_day": false,
-          "notes": "or by appointment",
+          "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -18730,7 +18606,7 @@
           "start": "08:15",
           "mass_date": "2026-12-08",
           "language": null,
-          "notes": "Immaculate Conception (Holy Day of Obligation)",
+          "notes": "Immaculate Conception (Holy Day of Obligation); Immaculate Conception (Holy Day)",
           "cancelled": false
         },
         {
@@ -18752,11 +18628,23 @@
       ],
       "confession": [
         {
+          "day": "Wednesday",
+          "start": "16:30",
+          "end": "18:00",
+          "end_next_day": false,
+          "notes": "First Wednesday of the month (Monthly Reconciliation, many priests available)",
+          "cancelled": false,
+          "mass_date": null,
+          "weeks_of_month": [
+            1
+          ]
+        },
+        {
           "day": "Thursday",
           "start": "18:00",
           "end": null,
           "end_next_day": false,
-          "notes": "Weekly Sacrament of Reconciliation",
+          "notes": "Weekly Sacrament of Reconciliation (Church)",
           "cancelled": false,
           "mass_date": null
         },
@@ -19733,14 +19621,6 @@
           "language": null,
           "notes": "Immaculate Conception (Holy Day of Obligation)",
           "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:30",
-          "mass_date": "2026-12-08",
-          "language": null,
-          "notes": "Immaculate Conception (Holy Day of Obligation)",
-          "cancelled": false
         }
       ],
       "confession": [
@@ -20262,9 +20142,9 @@
         {
           "day": "Friday",
           "start": "07:00",
-          "end": "08:20",
+          "end": "08:30",
           "end_next_day": false,
-          "notes": "During Eucharistic Adoration",
+          "notes": "Eucharistic Adoration & Confession",
           "cancelled": false,
           "mass_date": null
         },
@@ -20442,14 +20322,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "19:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Tuesday",
           "start": "08:00",
           "mass_date": null,
@@ -20474,6 +20346,14 @@
           "cancelled": false
         },
         {
+          "day": "Monday",
+          "start": "19:00",
+          "mass_date": "2026-12-07",
+          "language": null,
+          "notes": "Vigil of the Immaculate Conception",
+          "cancelled": false
+        },
+        {
           "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
@@ -20482,7 +20362,7 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "22:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -20589,6 +20469,14 @@
           "cancelled": false
         },
         {
+          "day": "Monday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "(Chapel)",
+          "cancelled": false
+        },
+        {
           "day": "Tuesday",
           "start": "09:00",
           "mass_date": null,
@@ -20608,19 +20496,27 @@
           ]
         },
         {
+          "day": "Thursday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "(Chapel)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "(Chapel)",
+          "cancelled": false
+        },
+        {
           "day": "Saturday",
           "start": "16:30",
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "09:00",
-          "mass_date": "2026-12-08",
-          "language": null,
-          "notes": "Immaculate Conception (Holy Day of Obligation)",
           "cancelled": false
         },
         {
@@ -20732,14 +20628,6 @@
           "language": null,
           "notes": "Vigil Mass",
           "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "08:30",
-          "mass_date": "2026-12-08",
-          "language": null,
-          "notes": "Immaculate Conception of Mary (Holy Day of Obligation)",
-          "cancelled": false
         }
       ],
       "confession": [
@@ -20748,7 +20636,7 @@
           "start": "09:00",
           "end": "09:30",
           "end_next_day": false,
-          "notes": "2nd & 4th Saturdays",
+          "notes": "At Our Lady of Victory on the second and fourth Saturdays.",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -21101,14 +20989,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "19:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Tuesday",
           "start": "07:00",
           "mass_date": null,
@@ -21145,8 +21025,11 @@
           "start": "12:45",
           "mass_date": null,
           "language": null,
-          "notes": "School Mass",
-          "cancelled": false
+          "notes": "First Friday school Mass (Church)",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
         },
         {
           "day": "Saturday",
@@ -21165,7 +21048,23 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Monday",
+          "start": "19:00",
+          "mass_date": "2026-12-07",
+          "language": null,
+          "notes": "Vigil of the Immaculate Conception",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "19:00",
+          "mass_date": "2026-12-08",
+          "language": null,
+          "notes": "Immaculate Conception (Holy Day of Obligation)",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -21173,7 +21072,7 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
+          "day": "Thursday",
           "start": "22:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -21181,7 +21080,7 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
+          "day": "Friday",
           "start": "08:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -21189,7 +21088,7 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
+          "day": "Friday",
           "start": "10:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -21197,7 +21096,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-31",
           "language": null,
@@ -21205,7 +21104,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "08:00",
           "mass_date": "2027-01-01",
           "language": null,
@@ -21213,7 +21112,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "10:00",
           "mass_date": "2027-01-01",
           "language": null,
@@ -21632,10 +21531,19 @@
         },
         {
           "day": "Saturday",
+          "start": "09:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": null,
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Saturday",
           "start": "15:30",
           "end": "16:15",
           "end_next_day": false,
-          "notes": "or by appointment",
+          "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -21769,7 +21677,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -21777,7 +21685,7 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
+          "day": "Thursday",
           "start": "22:00",
           "mass_date": "2026-12-24",
           "language": null,
@@ -21785,7 +21693,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "08:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -21793,7 +21701,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "11:00",
           "mass_date": "2026-12-25",
           "language": null,
@@ -21801,7 +21709,7 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
+          "day": "Friday",
           "start": "09:00",
           "mass_date": "2027-01-01",
           "language": null,
@@ -21902,14 +21810,6 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
-          "start": "18:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "During summer",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "18:00",
           "mass_date": null,
@@ -21923,14 +21823,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "07:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Rorate Caeli Candlelight Mass (December 20)",
           "cancelled": false
         },
         {
@@ -22169,17 +22061,6 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
-          "start": "09:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "First Saturday of the Month (Rosary)",
-          "cancelled": false,
-          "weeks_of_month": [
-            1
-          ]
-        },
-        {
           "day": "Tuesday",
           "start": "18:00",
           "mass_date": "2026-12-08",
@@ -22258,7 +22139,7 @@
           "start": "19:00",
           "end": null,
           "end_next_day": false,
-          "notes": "First Monday of the Month; after 6PM Daily Mass; by appointment (call parish office); seasonally in Advent & Lent",
+          "notes": "First Monday of the month; after 6PM Daily Mass",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -22305,6 +22186,17 @@
           "cancelled": false
         },
         {
+          "day": "Friday",
+          "start": "19:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Friday of the month",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
+        },
+        {
           "day": "Saturday",
           "start": "18:00",
           "mass_date": null,
@@ -22345,20 +22237,7 @@
           "cancelled": false
         }
       ],
-      "confession": [
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "First Monday of the Month; after 6PM Daily Mass; by appointment (call parish office); seasonally in Advent & Lent",
-          "cancelled": false,
-          "mass_date": null,
-          "weeks_of_month": [
-            1
-          ]
-        }
-      ],
+      "confession": [],
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -22989,7 +22868,7 @@
         {
           "day": "Sunday",
           "start": "10:00",
-          "end": "10:45",
+          "end": null,
           "end_next_day": false,
           "notes": null,
           "cancelled": false,
@@ -22998,9 +22877,9 @@
         {
           "day": "Monday",
           "start": "08:30",
-          "end": "09:00",
+          "end": null,
           "end_next_day": false,
-          "notes": "After the 8:00 AM Mass",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -23016,43 +22895,43 @@
         {
           "day": "Wednesday",
           "start": "08:30",
-          "end": "09:00",
+          "end": null,
           "end_next_day": false,
-          "notes": "After the 8:00 AM Mass",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
         {
           "day": "Thursday",
           "start": "08:30",
-          "end": "09:00",
+          "end": null,
           "end_next_day": false,
-          "notes": "After the 8:00 AM Mass",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
         {
           "day": "Friday",
           "start": "08:30",
-          "end": "09:00",
+          "end": null,
           "end_next_day": false,
-          "notes": "After the 8:00 AM Mass",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
         {
           "day": "Saturday",
-          "start": "08:30",
-          "end": "09:00",
+          "start": "08:45",
+          "end": null,
           "end_next_day": false,
-          "notes": "After the 8:00 AM Mass",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
         {
           "day": "Saturday",
           "start": "15:00",
-          "end": "16:00",
+          "end": null,
           "end_next_day": false,
           "notes": null,
           "cancelled": false,
@@ -23179,14 +23058,6 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
-          "start": "16:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Thursday Vigil (Solemnity of Mary, Mother of God)",
-          "cancelled": false
-        },
-        {
           "day": "Friday",
           "start": "08:00",
           "mass_date": null,
@@ -23207,7 +23078,7 @@
           "start": "16:30",
           "mass_date": "2026-12-07",
           "language": null,
-          "notes": "Vigil for The Immaculate Conception of the Blessed Virgin Mary",
+          "notes": "Vigil for The Immaculate Conception of the Blessed Virgin Mary; Vigil of the Immaculate Conception",
           "cancelled": false
         },
         {
@@ -24091,14 +23962,6 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
-          "start": "18:30",
-          "mass_date": "2026-12-08",
-          "language": null,
-          "notes": "Immaculate Conception (Holy Day of Obligation)",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "07:30",
           "mass_date": "2026-12-24",
@@ -24467,27 +24330,11 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "08:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Mass at St. Joseph Church",
-          "cancelled": false
-        },
-        {
           "day": "Tuesday",
           "start": "08:30",
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
-          "start": "08:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Mass at St. Joseph Church",
           "cancelled": false
         },
         {
@@ -24959,6 +24806,14 @@
         },
         {
           "day": "Saturday",
+          "start": "08:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
+          "day": "Saturday",
           "start": "16:00",
           "mass_date": null,
           "language": null,
@@ -25305,7 +25160,7 @@
           "start": "00:00",
           "mass_date": "2026-12-25",
           "language": null,
-          "notes": "Christmas Day (Midnight Mass)",
+          "notes": "Christmas Day (Midnight Mass); Christmas Eve (Midnight Mass)",
           "cancelled": false
         },
         {
@@ -25350,15 +25205,6 @@
         }
       ],
       "confession": [
-        {
-          "day": "Wednesday",
-          "start": "17:30",
-          "end": "18:25",
-          "end_next_day": false,
-          "notes": "Wednesdays of Advent",
-          "cancelled": false,
-          "mass_date": null
-        },
         {
           "day": "Wednesday",
           "start": "18:00",
@@ -26005,6 +25851,46 @@
           "language": null,
           "notes": "Feast of the Immaculate Conception",
           "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "18:30",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "22:30",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "11:30",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day",
+          "cancelled": false
         }
       ],
       "confession": [
@@ -26528,6 +26414,14 @@
           "mass_date": null,
           "language": null,
           "notes": "Sunday Vigil",
+          "cancelled": false
+        },
+        {
+          "day": "Monday",
+          "start": "19:00",
+          "mass_date": "2026-12-07",
+          "language": null,
+          "notes": "Vigil Mass: Immaculate Conception (in the Cathedral)",
           "cancelled": false
         }
       ],
@@ -27148,7 +27042,16 @@
           "start": "15:00",
           "end": "15:45",
           "end_next_day": false,
-          "notes": "and after 4:00pm Mass; by appointment",
+          "notes": null,
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Saturday",
+          "start": "17:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "After the 4:00pm Mass; and by appointment",
           "cancelled": false,
           "mass_date": null
         },
