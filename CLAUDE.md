@@ -786,6 +786,36 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.46 (2026-12-07) - Holy Day Masses survive the restatement rule; the eve is held too
+
+The fix the 12-05 triage asked for before the 12-26 run (Dec 31 / Jan 1, a
+Friday). Immaculate Conception week went wrong two ways, and both were the
+pipeline's own rules interacting, not the model:
+
+1. **Lost Holy Day Masses (5 rows).** The model emitted the Dec 8 Masses
+   twice, weekly Tuesday and dated. `_dedupe_masses` dropped each dated copy
+   as a restatement of its weekly twin, and then the holiday hold rightly
+   declined the weekly Tuesday change, so the Masses were in neither list.
+   The 12-05 logs show the rule fired 91 times on Dec 7/8.
+   **`holy_day_of_dated_mass`** (`utils/holidays.py`) now exempts a dated
+   Mass on a Holy Day of obligation (as `obligations_in` counts them), or on
+   its eve from noon. A Sunday eve is excluded, because a Sunday evening Mass
+   belongs to Sunday. Christmas was already exempt (v2.5.42).
+   Cost: a daily Mass that is also a Holy Day Mass is listed again, as a dated
+   entry in the app's Upcoming section. That is true, and the app keeps dated
+   entries out of its weekly lists.
+2. **The vigil published weekly (8 rows).** Only Tuesday was held, so the
+   Dec 7 vigil came through as a weekly Monday Mass. `observances()` now adds
+   "Vigil of X" for each Holy Day of obligation that is not on a Sunday.
+   Names that already exist win: Dec 24 stays "Christmas Eve" and Dec 31
+   stays "New Year's Eve". The 12-26 run was already holding Thursday Dec 31
+   as a civil holiday. The new days are Dec 7, and Aug 14 / Oct 31 when
+   their feasts are not abrogated.
+
+Verified with 21 cases, including the 12-05 failure run end to end through
+dedupe and `_splice_held_weekdays`: the dated Masses survive, and the
+invented weekly vigil is held out. `notion_fixes` replay: 0 writes.
+
 ### v2.5.45 (2026-12-05) - A dated Mass's weekday is its date's
 
 From the 12-05 triage (`docs/fixlog.md`). 40 dated Masses carried another
@@ -799,11 +829,8 @@ Also: `sp-l` joins `SINGLE_SITE_PARISHES` (its cluster box came out as three
 extra sites), and `0036` gains a `SITE_EXCLUSIONS` note rule for St. Joseph's
 inline Masses.
 
-**Open, and due before the 12-26 run:** on a Holy Day the restatement rule
-drops the dated Mass at a weekly twin's slot *before* the holiday hold rules
-on that twin, and the eve's weekday is not held. Together these lost 5 rows'
-IC Masses and published 8 eves as weekly Masses. Christmas is exempt;
-Dec 31 / Jan 1 (a Friday) is not.
+**Fixed in v2.5.46:** on a Holy Day, the restatement rule dropped the dated Mass
+before the hold ruled on its weekly twin, and the eve was not held.
 
 ### v2.5.44 (2026-12-01) - A confession can have a date: penance services and Advent hours
 

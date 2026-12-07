@@ -12,6 +12,7 @@ from datetime import timedelta
 from typing import Iterable
 
 from definitions import VERIFIED_PERPETUAL_PARISHES
+from utils.holidays import holy_day_of_dated_mass
 from schemas import (
     AdorationTime,
     BulletinExtraction,
@@ -602,6 +603,16 @@ def _dedupe_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassT
     # card and lets them displace its weekly Masses on Dec 25, so a Christmas
     # Day 08:30 dropped here for matching the weekly Friday 08:30 would vanish
     # from the app entirely rather than appear twice.
+    #
+    # So are Holy Days of obligation and their vigils (`holy_day_of_dated_mass`),
+    # for a reason that only shows in a holiday week. 2026-12-05 (Immaculate
+    # Conception): the model also emitted the Dec 8 Masses as weekly Tuesday
+    # ones, this rule dropped each dated copy as their restatement, and then
+    # the holiday hold rightly declined the weekly Tuesday change - so on five
+    # rows the Holy Day Masses vanished from both lists. The dated copy is the
+    # only one the hold lets through, so it has to survive here. Cost: a parish
+    # whose daily 08:00 is also a Holy Day Mass lists it once more, as a dated
+    # Mass in the app's Upcoming section - which is true.
     kept: list[MassTime] = []
     for mass in result:
         if (
@@ -609,6 +620,7 @@ def _dedupe_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassT
             and (mass.day, mass.time) in recurring
             and not _DISTINCT_MASS_RE.search(mass.notes or "")
             and not _is_christmas_mass(mass)
+            and not holy_day_of_dated_mass(mass.mass_date, mass.time)
         ):
             report.repair(
                 f"mass: dropped dated Mass {mass.mass_date} {mass.day.value} "

@@ -175,6 +175,19 @@ def observances(year: int) -> dict[date, Observance]:
             # and displaces the daily Mass as reliably as the day itself.
             add(when + timedelta(days=1), "Day after Thanksgiving")
 
+    # --- Eves of Holy Days of obligation ------------------------------------
+    # The vigil Mass is on the evening before, and the eve's weekday is as
+    # unreliable as the day itself. 2026-12-05: 8 rows published the Dec 7
+    # Immaculate Conception vigil as a weekly MONDAY Mass, because only
+    # Tuesday was held. Added last so an existing name keeps the date (Dec 24
+    # stays "Christmas Eve", Dec 31 "New Year's Eve"). A Holy Day on a Sunday
+    # is skipped: its eve is the ordinary Saturday vigil, and holding Saturday
+    # would freeze every parish's vigil schedule for nothing. The eve of Jan 1
+    # falls in the previous year; callers filter by date, so that is fine.
+    for when, observance in list(out.items()):
+        if observance.obligation and when.weekday() != 6:
+            add(when - timedelta(days=1), f"Vigil of {observance.name}")
+
     return out
 
 
@@ -222,6 +235,28 @@ def obligations_in(start: date, end: date) -> dict[date, str]:
     }
 
 
+def holy_day_of_dated_mass(when: date, time: int) -> str | None:
+    """The Holy Day a dated Mass belongs to, or None.
+
+    A Mass on a Holy Day of obligation (as `obligations_in` counts them), or
+    on its eve from noon - the vigil. An eve that is a Sunday is not counted:
+    a Sunday evening Mass is Sunday's, and keeping it would list the ordinary
+    Sunday Mass again as a special one.
+
+    For the sanitizer's restatement rule, which must not drop these - see
+    `_dedupe_masses`.
+    """
+    feast = obligations_in(when, when).get(when)
+    if feast:
+        return feast
+    if time >= 1200 and when.weekday() != 6:
+        nxt = when + timedelta(days=1)
+        feast = obligations_in(nxt, nxt).get(nxt)
+        if feast:
+            return f"Vigil of {feast}"
+    return None
+
+
 # Observances on which a parish's dated Mass REPLACES that weekday's ordinary
 # Masses instead of adding to them. Measured on Thanksgiving 2026: 73 rows
 # published their standing Thursday Mass, uncancelled, beside a dated
@@ -233,9 +268,11 @@ def obligations_in(start: date, end: date) -> dict[date, str]:
 # doesn't finds a locked church.
 #
 # Deliberately NOT the Holy Days. On Dec 8 or Jan 1 a parish often keeps its
-# daily Mass and adds more, and when it lists the daily time among the Holy Day
-# Masses the sanitizer drops that dated copy as a restatement - so the rule
-# would see a dated Mass at another time and cancel a Mass that is happening.
+# daily Mass and adds more without reprinting the daily time among the Holy
+# Day Masses - so the rule would see a dated Mass at another time and cancel a
+# Mass that is happening. (Until v2.5.46 the sanitizer also dropped a dated
+# copy at the daily time as a restatement; Holy Days are now exempt, which
+# narrows this objection but does not remove it.)
 # The other civil holidays (Labor Day, Memorial Day, July 4) are the same shape
 # as Thanksgiving and are candidates once a run has been measured.
 REPLACING_HOLIDAYS: frozenset[str] = frozenset({"Thanksgiving"})
