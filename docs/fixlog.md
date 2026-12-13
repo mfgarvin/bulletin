@@ -52,6 +52,45 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-12-12 (Advent III) - the scheduled run never fired
+
+**No scheduled run on 12-12.** The processor, the freshness watcher and the
+export cron were all dropped by GitHub's dispatcher: no run records at all and
+no GitHub incident. So the watcher that exists to catch this was dropped too.
+The delay had been climbing (+6h04, +7h07, +7h46, +8h17 over the previous four
+Saturdays). Dispatched by hand on 12-13 01:37 UTC. Runner date 12-13, so all
+173 stamps were moved back to 12-12 afterwards; otherwise the 12-19 run would
+have skipped every row (cutoff 12-13, strict `<`). 154 parishes, 2 failed
+(`sc-l` 403; `st-basil-the-g` 409 from Actions, and the worker did not refresh
+it either), 51 warned. 72 rows written by `notion_fixes`, then a second pass
+was a no-op. Repairs are in one `_TRIAGE_2026_12_12` block, merged into
+`MANUAL_FIXES`. Retire it at the 12-19 triage.
+
+| parish | field | change applied | category | cause | resolution |
+|---|---|---|---|---|---|
+| `ss-c` | Mass | dropped Wed 07:00 Latin; restored Wed 18:30 + First Saturday 09:30 | dated-as-recurring | **the 05:00 worker always reads last week's issue**: St. Stephen uploads Sat ~16:50 UTC (12-05 16:52, 12-12 16:46). The 12-06 listing's Dec 9 Candlelight Mass replaced the weekly Wednesday | manual |
+| `ss-c` | Mass | the replay kept the dated Dec 26 09:30 St. Stephen feast Mass | — | the restatement rule dropped it against the First Saturday 09:30 | structural (sanitizer, below) |
+| `1259` | Mass | restored Mon/Wed/Thu/Fri 12:00 | noise-drop | LIKELY WRONG WRITE; masthead and listing print all five | manual |
+| `5493`, `13722`, `1776`, `1286` | Mass | restored weekday Masses (5493 all five Shrine 11:30s; 13722 Mon/Tue/Thu/Fri 09:00; 1776 Tue 08:30; 1286 Sat 08:30) | noise-drop | 5493 and 13722 again (third week running) | treadmill |
+| `0090` | Mass | restored First Saturday 09:00 | monthly-dropped | not its week | manual |
+| `1101` | Mass | dropped Mon 09:30, Fri 10:00 | cluster-bleed | nursing-home Masses ("Mass at The Avenue nursing home", "Wayne County Care Center") | manual |
+| `0886` | Mass | dropped Thu 08:15, Wed 07:00; restored Wed 19:00 | dated-as-recurring | "Beginning in 2027 our Tuesday weekday Mass will move to Thursdays"; Wednesday 7 pm AM-flipped | manual (revisit in January) |
+| `37345` | Mass | dropped Tue 18:30; cleared "Starting January 2" notes on Mon/Thu/Fri 08:30 | dated-as-recurring | the Jan 2 schedule published now | manual (retire 12-26) |
+| `0674` | Mass | standing Tue 08:45 add SUSPENDED; the run's Tue 09:00 kept | — | "TUESDAY MASSES ARE AT 9AM AT OLL UNTIL JANUARY 12" (the run was right) | deferred (restore after Jan 12) |
+| `0164`, `1639`, `0216`, `2452`, `1855-clem`, `0131` | Mass | dropped Tue 18:30, Tue 09:15, Sat 14:00, Fri 09:00, Thu 09:00, Mon 18:30 | dated-as-recurring | a one-week listing entry (0164's is the Holy Day grid column carried over) or a time the masthead lacks | manual |
+| `21865`, `0882`, `1608` | Mass | weekly Sat 18:30 Korean / Sun 13:00 / Thu 10:00 made dated (12-19, 12-20, 12-17) | dated-as-recurring | each in one week's listing only; 0882's "Swahili" appears nowhere | manual |
+| `sfds-a`, `saint-agnes-elyria-oh-ola` | Mass | Mon 05:30 -> 17:30; Sat 04:30 -> 16:30 | layout-slip | AM/PM flips | manual |
+| `visitation-of-mary-parish-akron-oh` | Mass | Sun 16:00 -> 12:00 | layout-slip | "Swahili Mass: 12:00 Noon Last Sunday of the Month only" | manual |
+| `shc-pat` | Mass | Mon 18:30 / Tue 08:45 -> Mon 08:45 / Wed 18:30 | publisher-broken | `CurrentBulletin.pdf` still the Dec 6 (Holy Day week) edition | manual |
+| `1130` | Mass | Sun 09:30 language Polish; + dated 12-24 16:00 | — | image-only; the run dropped one of three Christmas Eve Masses (read off p.2) | manual |
+| `15918` | Mass | dropped Wed 18:30 | non-mass-as-mass | "Teaching Mass (not sacramental; no Eucharist)" | manual |
+| `5493`, `saint-albert-the-great-north-royalton-oh`, `13722`, `0242` | Conf | 5493 Mon 18:00 restored; saint-albert's unprinted Sat 13:30-15:30 dropped; 13722 Wed and 0242 Wed (communal penance) made dated 12-16 | dated-as-recurring | | manual |
+| `immat-con-cle`, `1823`, `21865` Wed 11:30, `our-lady-of-angels` Dec 24, `st-paul-akron-oh` Sun conf, `saint-agnes-elyria-oh` Sat conf | | left as written | — | **the run was right**: IC is "Monday-Thursday: 7:30am" (the stored 18:30s were wrong); 1823's masthead changed; "The 11:30 a.m. Wednesday Mass ... has been discontinued"; Christmas Eve is 4 and 8 pm | — |
+
+Also: `sem-c` held correctly (6 of 7 dropped; its webpage is the Dec 6 post).
+`1445`'s 2nd-Sunday 17:00 came back by itself, so the deferred restore is not
+needed.
+
 ## 2026-12-05 (Advent II; Immaculate Conception week)
 
 154 parishes, 1 failed (`sc-l`: its bulletin page answers 403), 74 warned.

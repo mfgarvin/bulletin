@@ -13,6 +13,8 @@ from typing import Iterable
 
 from definitions import VERIFIED_PERPETUAL_PARISHES
 from utils.holidays import holy_day_of_dated_mass
+from utils.monthly_recurrence import derive_ordinal
+from utils.schedule_rules import occurs_on
 from schemas import (
     AdorationTime,
     BulletinExtraction,
@@ -591,7 +593,16 @@ def _dedupe_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassT
         )
 
     result = list(by_key.values())
-    recurring = {(m.day, m.time) for m in result if m.mass_date is None}
+    # Each recurring slot with its monthly rule, if its note states one: a
+    # dated Mass restates a slot only on a date the slot actually occurs.
+    # 2026-12-12: `ss-c`'s First Saturday 09:30 dropped its St. Stephen feast
+    # Mass, Saturday Dec 26 09:30, which is the fourth Saturday.
+    recurring: dict[tuple, list] = {}
+    for m in result:
+        if m.mass_date is None:
+            recurring.setdefault((m.day, m.time), []).append(
+                derive_ordinal(m.day.value, m.notes)
+            )
 
     # A dated Mass at the same day/time as a recurring one is only a real
     # one-off if something about it differs — a different venue, an outdoor
@@ -617,7 +628,10 @@ def _dedupe_masses(masses: list[MassTime], report: SanitizeReport) -> list[MassT
     for mass in result:
         if (
             mass.mass_date is not None
-            and (mass.day, mass.time) in recurring
+            and any(
+                occurs_on(rule, mass.mass_date)
+                for rule in recurring.get((mass.day, mass.time), ())
+            )
             and not _DISTINCT_MASS_RE.search(mass.notes or "")
             and not _is_christmas_mass(mass)
             and not holy_day_of_dated_mass(mass.mass_date, mass.time)

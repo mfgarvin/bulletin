@@ -786,6 +786,33 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.47 (2026-12-12) - A monthly slot restates only its own week; dated adds expire
+
+From the 12-12 triage (`docs/fixlog.md`). **That Saturday the dispatcher
+dropped all three schedules**: the processor, the freshness watcher and the
+export cron. That is the coincidence the watcher was supposed to make
+unlikely. The run was dispatched by hand on 12-13 UTC, and the stamps were
+moved back to 12-12 so the 12-19 run is not skipped.
+
+**`_dedupe_masses` asks whether the recurring slot occurs on the date.** A
+dated Mass was dropped as a "restatement" whenever any recurring Mass shared
+its weekday and time, monthly or not. `ss-c`'s First Saturday 09:30 dropped its
+St. Stephen feast Mass on Saturday Dec 26 (the fourth Saturday). It now drops
+only when `occurs_on(derive_ordinal(...), mass_date)` holds for some
+recurring entry at that slot. That is the same rule the export publishes, so
+the two cannot disagree. Replayed over all 189 rows: exactly that one entry
+changes.
+
+**`notion_fixes` skips a dated `add_masses` whose date has passed.** The
+export drops past dated Masses anyway, so the entry is inert. Until now it
+still re-added the Mass on every apply until a triage deleted it, which was
+seven rows of pure churn after IC week. Such entries now retire themselves.
+
+**`_merge_fixes`**: a run's repairs go in one dict that is merged into
+`MANUAL_FIXES`, instead of being edited into existing entries. A second
+literal key for a parish would silently replace its standing entry. Sets are
+unioned, lists extended, and a stated confession list is appended to.
+
 ### v2.5.46 (2026-12-07) - Holy Day Masses survive the restatement rule; the eve is held too
 
 The fix the 12-05 triage asked for before the 12-26 run (Dec 31 / Jan 1, a
