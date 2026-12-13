@@ -215,7 +215,7 @@
     "latitude": 41.526055,
     "longitude": -81.586407,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0414/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -271,7 +271,7 @@
     "latitude": 41.003444,
     "longitude": -81.667031,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0512/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -309,18 +309,18 @@
         },
         {
           "day": "Saturday",
-          "start": "05:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
           "start": "08:00",
           "mass_date": null,
           "language": null,
           "notes": null,
+          "cancelled": false
+        },
+        {
+          "day": "Saturday",
+          "start": "17:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Vigil Mass",
           "cancelled": false
         },
         {
@@ -426,7 +426,7 @@
     "latitude": 41.4857435,
     "longitude": -81.8172097,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -494,7 +494,7 @@
     "latitude": 41.4767585,
     "longitude": -81.7955084,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -509,14 +509,6 @@
         {
           "day": "Thursday",
           "start": "08:15",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Thursday",
-          "start": "09:00",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -585,7 +577,7 @@
     "latitude": 41.457458,
     "longitude": -81.7840849,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1137/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -660,7 +652,7 @@
     "latitude": 41.4922845,
     "longitude": -81.7074602,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1905/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -727,7 +719,7 @@
     "latitude": 41.3645301,
     "longitude": -82.1068211,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=bMHDE7FOjVH7Rc%2FjHDh02LP4Sb6rpybLu%2BM2CnfkWaLKZPyPYQ8VoipIZsa3er1EWVTW5z7UvVhWyi4XP9p9YBiUmfcSH74%2BcR847oWOYRg%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -765,7 +757,7 @@
         },
         {
           "day": "Saturday",
-          "start": "04:30",
+          "start": "09:00",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -773,10 +765,10 @@
         },
         {
           "day": "Saturday",
-          "start": "09:00",
+          "start": "16:30",
           "mass_date": null,
           "language": null,
-          "notes": null,
+          "notes": "Vigil Mass",
           "cancelled": false
         },
         {
@@ -883,7 +875,7 @@
     "latitude": 41.053475,
     "longitude": -81.51056,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=puLIVmhmAJviTuNws7bcB6ambZKPJ%2FazRP5N7CEr6Zj3PdQlCLf1V3YG%2B1xt5YllgYCiZsRkSAdk2MwKmgmdh3%2FTit%2Fth05IKzysMndizMU%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -893,14 +885,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
-          "start": "14:00",
-          "mass_date": null,
-          "language": "Vietnamese",
-          "notes": "Vietnamese Sunday Mass Schedule 2026 (specific dates listed in bulletin)",
           "cancelled": false
         },
         {
@@ -958,7 +942,7 @@
     "latitude": 41.4101136,
     "longitude": -81.9926809,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0141/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -1049,7 +1033,7 @@
     "latitude": 41.617024,
     "longitude": -81.50243,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1806/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -1181,7 +1165,7 @@
     "latitude": 41.0728219,
     "longitude": -81.4882493,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=puLIVmhmAJviTuNws7bcB6ambZKPJ%2FazRP5N7CEr6Zj3PdQlCLf1V3YG%2B1xt5YllgYCiZsRkSAdk2MwKmgmdh3%2FTit%2Fth05IKzysMndizMU%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -1195,7 +1179,7 @@
         },
         {
           "day": "Sunday",
-          "start": "16:00",
+          "start": "12:00",
           "mass_date": null,
           "language": null,
           "notes": "Last Sunday of the month only (Swahili Mass)",
@@ -1259,7 +1243,7 @@
           "start": "15:00",
           "end": "15:30",
           "end_next_day": false,
-          "notes": "(in Church) or by appointment",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -1300,7 +1284,7 @@
     "latitude": 40.9468231,
     "longitude": -81.469451,
     "bulletin_url": "https://files.ecatholic.com/21865/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -1387,9 +1371,9 @@
         {
           "day": "Saturday",
           "start": "18:30",
-          "mass_date": null,
+          "mass_date": "2026-12-19",
           "language": "Korean",
-          "notes": null,
+          "notes": "Korean Mass",
           "cancelled": false
         },
         {
@@ -1504,7 +1488,7 @@
     "latitude": 41.4771636,
     "longitude": -81.7767796,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0240/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -1605,7 +1589,7 @@
     "latitude": 41.5836648,
     "longitude": -81.5002318,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1806/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -1704,7 +1688,7 @@
     "latitude": 41.4305067,
     "longitude": -81.6168576,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0069/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -1730,7 +1714,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": true
+          "cancelled": false
         },
         {
           "day": "Saturday",
@@ -1791,7 +1775,7 @@
     "latitude": 41.3255699,
     "longitude": -81.4572877,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=VKVhVz5eK9naSMXf2hFxtFEOzjVdwBH8bXI%2BmnJgS6p810QnVEKQdQ2roUyFsbriHxJ9VOhqJ2S4%2Bl1bwGw3OA%2B7IPnOU70NkpJ4%2FYw3ptg%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2004,7 +1988,7 @@
     "latitude": 41.481842,
     "longitude": -81.6997389,
     "bulletin_url": "https://www.stwendelincleveland.org/",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2092,7 +2076,7 @@
     "latitude": 41.5227521,
     "longitude": -81.6489348,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=s%2Fs%2B5b6tJWrGiigTr1ZV33ZG9QWsKrzlzDY6Xz36KbDm2UwnwtKhxoRBE7Z7H1qKbWhpCx7TFpZ7sQNCp0l0MVVBcyjAHySREdKnZTbNWFU%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2208,7 +2192,7 @@
     "latitude": 41.4171552,
     "longitude": -82.1213772,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=vGBwQarmME5PvxTBuVo4FDBpDl6s0djKymtFt7vF7PHRE5ERqdVtKP%2FnarXdZsYPReQNeGK6FfLXN%2Bmx8felHjVRsZyx%2BbgwGdJ4FUWXYQE%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2333,7 +2317,7 @@
     "latitude": 41.087309,
     "longitude": -81.522865,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1794/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2392,6 +2376,17 @@
           "language": null,
           "notes": null,
           "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Friday",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
         },
         {
           "day": "Saturday",
@@ -2456,7 +2451,7 @@
     "latitude": 41.2035073,
     "longitude": -81.6174307,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0134/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2568,7 +2563,7 @@
     "latitude": 41.442811,
     "longitude": -81.739775,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0670/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2771,7 +2766,7 @@
     "latitude": 41.466168,
     "longitude": -82.076171,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0147/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2902,7 +2897,7 @@
     "latitude": 41.4175754,
     "longitude": -81.6115923,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1548/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -2920,7 +2915,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": true
+          "cancelled": false
         },
         {
           "day": "Thursday",
@@ -2928,7 +2923,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": true
+          "cancelled": false
         },
         {
           "day": "Saturday",
@@ -2977,7 +2972,7 @@
     "latitude": 40.9733311,
     "longitude": -82.1053785,
     "bulletin_url": "https://account-media.s3.amazonaws.com/36521/uploaded/s/0e21702664_1796652367_stephen-west-salem-12-6.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -3076,9 +3071,9 @@
         {
           "day": "Saturday",
           "start": "14:30",
-          "end": "15:45",
+          "end": null,
           "end_next_day": false,
-          "notes": "Extra Confession Times",
+          "notes": "Reconciliation",
           "cancelled": false,
           "mass_date": "2026-12-19"
         }
@@ -3312,7 +3307,7 @@
     "latitude": 41.4591025,
     "longitude": -81.6446127,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0242/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -3479,20 +3474,11 @@
       ],
       "confession": [
         {
-          "day": "Wednesday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Confessions/spowiedzi",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "08:30",
           "end": null,
           "end_next_day": false,
-          "notes": "First Saturdays of each month",
+          "notes": "First Saturday of each month",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -3507,6 +3493,15 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
+        },
+        {
+          "day": "Wednesday",
+          "start": "19:00",
+          "end": null,
+          "end_next_day": false,
+          "notes": "Communal Penance Service",
+          "cancelled": false,
+          "mass_date": "2026-12-16"
         }
       ],
       "adoration": {
@@ -3527,7 +3522,7 @@
     "latitude": 41.466824,
     "longitude": -81.706753,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1841/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -3809,7 +3804,7 @@
     "latitude": 41.3843959,
     "longitude": -81.4450675,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1772/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -3981,7 +3976,7 @@
     "latitude": 41.417086,
     "longitude": -81.918826,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0080/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -4128,7 +4123,7 @@
     "latitude": 41.4805755,
     "longitude": -81.9195342,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1814/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -4347,7 +4342,7 @@
     "latitude": 41.3906503,
     "longitude": -82.0157912,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0141/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -4480,7 +4475,7 @@
     "latitude": 40.6366145,
     "longitude": -82.2308743,
     "bulletin_url": "https://s3.amazonaws.com/media.cloversites.com/0d/0d6bd6e3-1576-4167-a49f-e74e8a3d534e/documents/12-13-26.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -4543,24 +4538,6 @@
       ],
       "confession": [
         {
-          "day": "Tuesday",
-          "start": "17:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "During Advent",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "15:30",
-          "end": "16:30",
-          "end_next_day": false,
-          "notes": "During Advent",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "16:00",
           "end": "16:30",
@@ -4600,7 +4577,7 @@
     "latitude": 41.4373726,
     "longitude": -82.185384,
     "bulletin_url": "https://files.ecatholic.com/29676/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -4762,7 +4739,7 @@
     "latitude": 41.5160302,
     "longitude": -81.6633672,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0085/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -4959,7 +4936,7 @@
     "latitude": 41.0383724,
     "longitude": -81.5108867,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=WWY31eEIqv1b6cC8rImzu3NRtVWxtzskFxZ82l78Twdr7m4DS2jHOGmNOb57kb9KxdP0CHrEG8KWnZt6IvlT4iKVUKTCrHGvuPMZ%2BwC50yY%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5026,6 +5003,17 @@
           "language": null,
           "notes": "Ordinary Form",
           "cancelled": false
+        },
+        {
+          "day": "Saturday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Saturday Mass and Devotions",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
         },
         {
           "day": "Saturday",
@@ -5124,7 +5112,7 @@
     "latitude": 41.175007,
     "longitude": -82.2167846,
     "bulletin_url": "https://shoj.cc/PDFs/Bulletins/CurrentBulletin.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5138,15 +5126,15 @@
         },
         {
           "day": "Monday",
-          "start": "18:30",
+          "start": "08:45",
           "mass_date": null,
           "language": null,
           "notes": null,
           "cancelled": false
         },
         {
-          "day": "Tuesday",
-          "start": "08:45",
+          "day": "Wednesday",
+          "start": "18:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -5189,7 +5177,7 @@
         {
           "day": "Wednesday",
           "start": "17:30",
-          "end": "18:15",
+          "end": "18:20",
           "end_next_day": false,
           "notes": "During Eucharistic Adoration",
           "cancelled": false,
@@ -5232,7 +5220,7 @@
     "latitude": 41.6648573,
     "longitude": -81.0529447,
     "bulletin_url": "https://files.ecatholic.com/26778/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5307,7 +5295,7 @@
     "latitude": 41.434398,
     "longitude": -81.8217189,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1137/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5390,7 +5378,7 @@
     "latitude": 41.4831958,
     "longitude": -81.711556,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1905/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5460,7 +5448,7 @@
           "start": "16:50",
           "end": "17:20",
           "end_next_day": false,
-          "notes": "Church",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         }
@@ -5492,7 +5480,7 @@
     "latitude": 41.5380938,
     "longitude": -81.4854892,
     "bulletin_url": "https://files.ecatholic.com/5493/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5529,11 +5517,27 @@
           "cancelled": false
         },
         {
+          "day": "Monday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
+          "cancelled": false
+        },
+        {
           "day": "Tuesday",
           "start": "09:00",
           "mass_date": null,
           "language": null,
           "notes": "in church",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
           "cancelled": false
         },
         {
@@ -5545,6 +5549,14 @@
           "cancelled": false
         },
         {
+          "day": "Wednesday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
+          "cancelled": false
+        },
+        {
           "day": "Thursday",
           "start": "09:00",
           "mass_date": null,
@@ -5553,11 +5565,27 @@
           "cancelled": false
         },
         {
+          "day": "Thursday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
+          "cancelled": false
+        },
+        {
           "day": "Friday",
           "start": "09:00",
           "mass_date": null,
           "language": null,
           "notes": "in church",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "11:30",
+          "mass_date": null,
+          "language": null,
+          "notes": "Saint Ann Shrine",
           "cancelled": false
         },
         {
@@ -5635,6 +5663,15 @@
       ],
       "confession": [
         {
+          "day": "Monday",
+          "start": "18:00",
+          "end": "18:30",
+          "end_next_day": false,
+          "notes": null,
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
           "day": "Saturday",
           "start": "15:30",
           "end": "16:15",
@@ -5680,7 +5717,7 @@
     "latitude": 41.5861896,
     "longitude": -81.4353346,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1714/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5819,7 +5856,7 @@
     "latitude": 41.403715,
     "longitude": -81.586485,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1572/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -5998,7 +6035,7 @@
     "latitude": 41.4697367,
     "longitude": -81.6974633,
     "bulletin_url": "https://files.ecatholic.com/20822/bulletins/20261206.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -6133,7 +6170,7 @@
     "latitude": 41.3846655,
     "longitude": -81.6419084,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1639/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -6172,14 +6209,6 @@
         {
           "day": "Tuesday",
           "start": "08:30",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "09:15",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -6331,7 +6360,7 @@
     "latitude": 41.4614558,
     "longitude": -81.7954471,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=2WvvPXnM%2BfapEPHynnmiyXrmubiR6WqqeD0xRgfRKmzvjnrk7id%2Fw5fF3VOyJvHgmJnPsYMkGdf4ub7r%2FqnAfmHkmwH1QoVvfSo1pK5b2iQ%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -6387,7 +6416,7 @@
     "latitude": 41.3514044,
     "longitude": -81.6879478,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=ZuYRelctQbTDJKDLVF2IpTKuvFoAX9oYHooqzc%2B5kqKcPJHOecVBd6m5A6Gi7JZchLihOFu7cjzwrgZKGv0eXLkxCuwKpguLQGVk%2FzDeVRw%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -6519,7 +6548,7 @@
     "latitude": 40.8047701,
     "longitude": -81.933746,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1101/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -6550,14 +6579,6 @@
         {
           "day": "Monday",
           "start": "07:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Monday",
-          "start": "09:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -6612,12 +6633,15 @@
           "cancelled": false
         },
         {
-          "day": "Friday",
-          "start": "10:00",
+          "day": "Saturday",
+          "start": "08:30",
           "mass_date": null,
           "language": null,
-          "notes": null,
-          "cancelled": false
+          "notes": "First Saturday Mass",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
         },
         {
           "day": "Saturday",
@@ -6675,7 +6699,7 @@
     "latitude": 41.4525818,
     "longitude": -81.9896477,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1071/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -6830,7 +6854,7 @@
     "latitude": 41.3724257,
     "longitude": -81.9032495,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=ovHOaOl%2Fps2PKscdGZ2grZxr5vOcA666tgtgcUzOuI%2BcjfRJ0hOaQEKWANDv6rUACAeT%2Fxv7HRgzEgE%2Bo4DFryD2BDVBIPv6Mpb18HSb6mg%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -6977,7 +7001,7 @@
     "latitude": 41.6681396,
     "longitude": -81.3343183,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0886/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -7023,14 +7047,6 @@
         },
         {
           "day": "Wednesday",
-          "start": "07:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
           "start": "08:00",
           "mass_date": null,
           "language": null,
@@ -7038,11 +7054,11 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
-          "start": "08:15",
+          "day": "Wednesday",
+          "start": "19:00",
           "mass_date": null,
           "language": null,
-          "notes": "Beginning in 2027 (no Tuesday Mass)",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -7156,7 +7172,7 @@
     "latitude": 41.6420066,
     "longitude": -81.4602894,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1532/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -7198,14 +7214,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Thursday",
-          "start": "09:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Morning Prayer",
           "cancelled": false
         },
         {
@@ -7393,7 +7401,7 @@
     "latitude": 41.7301553,
     "longitude": -81.2436449,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=Yn%2BCxkRAwqQzN%2FWbzXP6Q9PhbAbHajD65WYjYvnY6ok2OYzHrAvLG%2FCzZ6p1ZqNKrj9CMndOXkU%2BXcK6%2Fo0o85Ch5wogn2gGCI0I9liEZdg%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -7706,7 +7714,7 @@
     "latitude": 41.2470795,
     "longitude": -81.441468,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=9Q7cwWvVDP6mDiJoSQsTIwmzInho8AHBTq1s14PQ606hZzjGmc7It92Gd3pZ2%2B8eur2euJXjP1s9WBQgKaif69jBU7L5BuEdQlGZDgyy%2Bxk%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -7920,7 +7928,7 @@
     "latitude": 41.560673,
     "longitude": -81.573232,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=x59T0iMqynJ9fYhm%2FXPULCGDTATMmZ%2B4Opx8Q%2FcIl%2BGTjYGn8815ue3mmA80%2BDAMOgFlGkgyTBUmRAlr3zaEwHkN8IEPiAAiFBvOTRPA4C8%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8026,7 +8034,7 @@
     "latitude": 41.5893886,
     "longitude": -81.2057072,
     "bulletin_url": "https://files.ecatholic.com/23926/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8120,7 +8128,7 @@
           "start": "18:00",
           "end": null,
           "end_next_day": false,
-          "notes": "Last Wednesday of each month",
+          "notes": "Last Wednesday of each month; confessions also available by appointment with a priest.",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -8132,7 +8140,7 @@
           "start": "15:00",
           "end": "16:00",
           "end_next_day": false,
-          "notes": "Confessions must end promptly at 4:15 p.m.; also available by appointment.",
+          "notes": "Confessions also available by appointment with a priest.",
           "cancelled": false,
           "mass_date": null
         },
@@ -8173,7 +8181,7 @@
     "latitude": 41.3662518,
     "longitude": -81.8654315,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=gIOqn2QN3Fk3yWJUlA2YZnoCmvPBB9gqQIhnwhYbVzmyihA3yCwJkYVlx3NVfqsAJ7PIcDhw3LvkW6aro1mc2I7ug0Uv%2BVEmfptKKtG%2BzjY%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8247,7 +8255,7 @@
     "latitude": 41.3803166,
     "longitude": -81.5250791,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1136/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8321,7 +8329,7 @@
     "latitude": 41.0662748,
     "longitude": -81.5274569,
     "bulletin_url": "https://files.ecatholic.com/29182/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8364,7 +8372,7 @@
           "start": "12:40",
           "end": "13:00",
           "end_next_day": false,
-          "notes": "Call the Parish Office",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         }
@@ -8387,7 +8395,7 @@
     "latitude": 41.225069,
     "longitude": -81.9549139,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1584/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8534,7 +8542,7 @@
     "latitude": 41.3930011,
     "longitude": -81.5810146,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=yORzVfdocQQDQIQh9LWdTnZXJZF0lEixIn9kX%2B5KuZo0pFz1WCCebtMs%2BJJJOTu9Ci2%2FP%2F4yDFgcJMff7tSXUvZ%2B7mPJMJJmFHiIlbqtq6A%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8746,7 +8754,7 @@
     "latitude": 41.4677509,
     "longitude": -81.8070814,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1776/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8760,6 +8768,14 @@
         },
         {
           "day": "Monday",
+          "start": "08:30",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
           "start": "08:30",
           "mass_date": null,
           "language": null,
@@ -8824,7 +8840,7 @@
     "latitude": 41.053233,
     "longitude": -81.436211,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=xfD6ibS09IcTV3HdoayTGrER7r9ubHzWYO8ySNN1U1t9zRk1w%2F7Lx%2BHL2RH4H3PZeqJf6FQTJplau7MwnPCIxyQBNKsYGPAcLtt4OHvYmoQ%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8926,7 +8942,7 @@
     "latitude": 41.490786,
     "longitude": -81.7897163,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -8969,6 +8985,17 @@
           "language": null,
           "notes": null,
           "cancelled": false
+        },
+        {
+          "day": "Saturday",
+          "start": "08:15",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Saturday",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
         },
         {
           "day": "Saturday",
@@ -9044,7 +9071,7 @@
     "latitude": 41.4625924,
     "longitude": -81.0612541,
     "bulletin_url": "https://www.ssedwardlucy.com/uploads/1/3/2/1/132124471/december_13_2026.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -9093,7 +9120,7 @@
     "latitude": 41.4220489,
     "longitude": -81.6967444,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1445/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -9267,7 +9294,7 @@
     "latitude": 41.4545923,
     "longitude": -81.9448835,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1704/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -9426,7 +9453,7 @@
     "latitude": 41.6483142,
     "longitude": -81.4338551,
     "bulletin_url": "https://files.ecatholic.com/37345/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -9451,7 +9478,7 @@
           "start": "12:00",
           "mass_date": null,
           "language": null,
-          "notes": "2nd Sunday of every month at 12:00 noon.",
+          "notes": "Sensory Mass (in the Chapel), second Sunday of each month",
           "cancelled": false,
           "weeks_of_month": [
             2
@@ -9462,7 +9489,7 @@
           "start": "08:30",
           "mass_date": null,
           "language": null,
-          "notes": "Starting January 2 (schedule change announcement)",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -9471,14 +9498,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Starting January 2 (schedule change announcement)",
           "cancelled": false
         },
         {
@@ -9494,7 +9513,7 @@
           "start": "08:30",
           "mass_date": null,
           "language": null,
-          "notes": "Starting January 2 (schedule change announcement)",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -9502,7 +9521,7 @@
           "start": "08:30",
           "mass_date": null,
           "language": null,
-          "notes": "Starting January 2 (schedule change announcement)",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -9659,7 +9678,7 @@
     "latitude": 41.3826554,
     "longitude": -82.0857794,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1352/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -9823,7 +9842,7 @@
     "latitude": 41.1295978,
     "longitude": -81.4852502,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1414/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -9945,7 +9964,7 @@
     "latitude": 41.3205974,
     "longitude": -81.837302,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0116/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -10210,7 +10229,7 @@
     "latitude": 41.5104968,
     "longitude": -82.026321,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0138/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -10317,9 +10336,16 @@
           "start": "08:45",
           "end": "09:30",
           "end_next_day": false,
-          "notes": "before First Friday only",
+          "notes": "Wednesday before First Friday only",
           "cancelled": false,
-          "mass_date": null
+          "mass_date": null,
+          "anchored_week": {
+            "weekday": "Friday",
+            "weeks_of_month": [
+              1
+            ],
+            "offset_days": -2
+          }
         },
         {
           "day": "Saturday",
@@ -10405,7 +10431,7 @@
     "latitude": 41.4046332,
     "longitude": -82.2185184,
     "bulletin_url": "https://stjosephamherst.com/wp-content/uploads/2026/12/Joseph-Nativity-Amherst-12-13.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -10520,7 +10546,7 @@
           "start": "19:30",
           "end": "20:30",
           "end_next_day": false,
-          "notes": null,
+          "notes": "Individual Reconciliation",
           "cancelled": false,
           "mass_date": null
         },
@@ -10529,7 +10555,7 @@
           "start": "11:00",
           "end": "12:00",
           "end_next_day": false,
-          "notes": null,
+          "notes": "Individual Reconciliation",
           "cancelled": false,
           "mass_date": null
         }
@@ -10552,7 +10578,7 @@
     "latitude": 41.6871975,
     "longitude": -81.3699303,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1142/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -10726,7 +10752,7 @@
     "latitude": 41.2986221,
     "longitude": -81.8336826,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0164/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -10765,14 +10791,6 @@
         {
           "day": "Tuesday",
           "start": "09:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -10907,7 +10925,7 @@
     "latitude": 41.3868894,
     "longitude": -81.7720796,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=pIyUz79an3FvnMhUdS2VzexXZ8eM8C5Pmg5VI7GUqiJDG2HW7F7ac5q9HGr6ep1336%2Btgm5MN%2BpbajZ%2FXa6%2BckURAIlK3wai%2BuNFxH6m8As%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -11040,7 +11058,7 @@
           "start": "13:00",
           "end": "15:35",
           "end_next_day": false,
-          "notes": "Advent Confession Schedule",
+          "notes": "Advent confession schedule",
           "cancelled": false,
           "mass_date": "2026-12-19"
         }
@@ -11120,7 +11138,7 @@
     "latitude": 41.4555258,
     "longitude": -81.655689,
     "bulletin_url": "https://files.ecatholic.com/2452/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -11142,14 +11160,6 @@
         },
         {
           "day": "Thursday",
-          "start": "09:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Friday",
           "start": "09:00",
           "mass_date": null,
           "language": null,
@@ -11227,7 +11237,7 @@
     "latitude": 41.4804836,
     "longitude": -81.6861672,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1130/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -11235,7 +11245,7 @@
           "day": "Sunday",
           "start": "09:30",
           "mass_date": null,
-          "language": null,
+          "language": "Polish",
           "notes": null,
           "cancelled": false
         },
@@ -11245,14 +11255,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Monday",
-          "start": "17:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Exposition",
           "cancelled": false
         },
         {
@@ -11293,6 +11295,14 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
           "cancelled": false
         },
         {
@@ -11390,7 +11400,7 @@
     "latitude": 41.4266635,
     "longitude": -81.375196,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0216/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -11445,14 +11455,6 @@
         {
           "day": "Friday",
           "start": "12:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "14:00",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -11589,7 +11591,7 @@
     "latitude": 41.573047,
     "longitude": -81.576606,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=mxy5FAXaVc8ucNvDJ2SQPZYy2tZkxH%2Bf51EBeheWzQ8TC6ZlxP218H8p%2F0Hn%2FnbXSOrhy%2FDfUyeKHMFFLvvLK%2BNwA9HZQ1tMdimMGLGMTbk%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -11656,7 +11658,7 @@
           "start": "15:00",
           "end": "15:30",
           "end_next_day": false,
-          "notes": "Saturday before Mass",
+          "notes": "Before Mass",
           "cancelled": false,
           "mass_date": null
         }
@@ -11688,7 +11690,7 @@
     "latitude": 41.4656844,
     "longitude": -81.7553296,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1311/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -11771,7 +11773,7 @@
     "latitude": 41.1242136,
     "longitude": -81.6029067,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0599/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -11918,7 +11920,7 @@
     "latitude": 41.4664957,
     "longitude": -81.2068015,
     "bulletin_url": "https://files.ecatholic.com/40500/bulletins/20261206.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -12072,15 +12074,6 @@
       ],
       "confession": [
         {
-          "day": "Sunday",
-          "start": "00:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Before each Mass by request",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "15:30",
           "end": "16:30",
@@ -12144,7 +12137,7 @@
     "latitude": 41.67754,
     "longitude": -81.2837006,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1286/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -12169,7 +12162,7 @@
           "start": "11:30",
           "mass_date": null,
           "language": null,
-          "notes": "Installation Mass (this week’s Sunday Mass mentioned in bulletin)",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -12215,6 +12208,14 @@
         {
           "day": "Friday",
           "start": "07:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
+          "day": "Saturday",
+          "start": "08:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -12291,7 +12292,7 @@
           "start": "15:45",
           "end": "16:30",
           "end_next_day": false,
-          "notes": "and by appointment",
+          "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
         }
@@ -12466,7 +12467,7 @@
     "latitude": 41.4364931,
     "longitude": -82.1204263,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=vGBwQarmME5PvxTBuVo4FDBpDl6s0djKymtFt7vF7PHRE5ERqdVtKP%2FnarXdZsYPReQNeGK6FfLXN%2Bmx8felHjVRsZyx%2BbgwGdJ4FUWXYQE%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -12565,7 +12566,7 @@
     "latitude": 41.1374315,
     "longitude": -81.8546504,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1241/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -12708,38 +12709,11 @@
       ],
       "confession": [
         {
-          "day": "Monday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "11:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Wednesday",
+          "day": "Saturday",
           "start": "15:30",
           "end": null,
           "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "15:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
+          "notes": "Reconciliation",
           "cancelled": false,
           "mass_date": null
         },
@@ -12812,7 +12786,7 @@
     "latitude": 41.404652,
     "longitude": -81.7098919,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0523/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -12936,7 +12910,7 @@
     "latitude": 40.9928459,
     "longitude": -81.5564463,
     "bulletin_url": "https://stfparish.com/wp-content/uploads/2026/12/Francis-Akron-12-13-compressed.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -12966,7 +12940,7 @@
         },
         {
           "day": "Monday",
-          "start": "05:30",
+          "start": "08:15",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -12974,7 +12948,7 @@
         },
         {
           "day": "Monday",
-          "start": "08:15",
+          "start": "17:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -13188,7 +13162,7 @@
     "latitude": 41.141567,
     "longitude": -81.45799,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1734/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -13325,7 +13299,7 @@
     "latitude": 41.311413,
     "longitude": -81.931575,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1759/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -13464,7 +13438,7 @@
     "latitude": 41.486465,
     "longitude": -81.7022332,
     "bulletin_url": "https://stemeric.com/second-sunday-of-advent-b-december-6-2026/",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -13544,7 +13518,7 @@
     "latitude": 41.3725416,
     "longitude": -81.0656905,
     "bulletin_url": "https://www.ssedwardlucy.com/uploads/1/3/2/1/132124471/december_13_2026.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -13643,7 +13617,7 @@
     "latitude": 40.8722811,
     "longitude": -82.3179253,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1285/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -13812,7 +13786,7 @@
     "latitude": 41.4660837,
     "longitude": -81.5454586,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1831/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -13964,7 +13938,7 @@
     "latitude": 41.7782328,
     "longitude": -81.1354655,
     "bulletin_url": "https://www.stcypriansparish.com/upcoming-events",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -14071,7 +14045,7 @@
     "latitude": 41.3823748,
     "longitude": -81.6862782,
     "bulletin_url": "https://irp.cdn-website.com/b80bca3b/files/uploaded/12-13.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -14202,7 +14176,7 @@
           "start": "19:00",
           "end": "20:00",
           "end_next_day": false,
-          "notes": "Thursday before the First Friday of each month; and by appointment",
+          "notes": "Thursday before the First Friday of each month",
           "cancelled": false,
           "mass_date": null,
           "anchored_week": {
@@ -14268,7 +14242,7 @@
     "latitude": 41.4760301,
     "longitude": -81.7296719,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0882/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -14285,14 +14259,6 @@
           "start": "11:00",
           "mass_date": null,
           "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
-          "start": "13:00",
-          "mass_date": null,
-          "language": "Swahili",
           "notes": null,
           "cancelled": false
         },
@@ -14364,6 +14330,14 @@
           "mass_date": "2026-12-16",
           "language": null,
           "notes": "Communal Penance Service",
+          "cancelled": false
+        },
+        {
+          "day": "Sunday",
+          "start": "13:00",
+          "mass_date": "2026-12-20",
+          "language": null,
+          "notes": null,
           "cancelled": false
         },
         {
@@ -14465,7 +14439,7 @@
     "latitude": 41.266793,
     "longitude": -81.78616,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1088/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -14653,7 +14627,7 @@
     "latitude": 41.4018799,
     "longitude": -81.9540447,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0678/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -14900,7 +14874,7 @@
     "latitude": 41.4773769,
     "longitude": -81.8443926,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0083/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -15074,7 +15048,7 @@
     "latitude": 41.4027562,
     "longitude": -81.7339547,
     "bulletin_url": "https://files.ecatholic.com/2492/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -15237,7 +15211,7 @@
           "start": "15:00",
           "end": "15:45",
           "end_next_day": false,
-          "notes": "Thursday before First Friday; also by appointment",
+          "notes": "Thursday before First Friday",
           "cancelled": false,
           "mass_date": null,
           "anchored_week": {
@@ -15253,7 +15227,7 @@
           "start": "15:00",
           "end": "15:45",
           "end_next_day": false,
-          "notes": "Also by appointment",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -15262,7 +15236,7 @@
           "start": "17:00",
           "end": "17:30",
           "end_next_day": false,
-          "notes": "Also by appointment",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -15357,7 +15331,7 @@
     "latitude": 41.584164,
     "longitude": -81.553839,
     "bulletin_url": "http://www.saintcasimirparish.org/main-en/masses-en.html",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -15470,7 +15444,7 @@
     "latitude": 41.5242804,
     "longitude": -81.6303169,
     "bulletin_url": "https://www.stcasimir.com/s/Bulletin-English-2026-12-13-mszc.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -15544,7 +15518,7 @@
     "latitude": 41.4083669,
     "longitude": -81.7595526,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0241/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -15683,7 +15657,7 @@
           "start": "15:00",
           "end": null,
           "end_next_day": false,
-          "notes": "In the church; or by appointment",
+          "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -15733,7 +15707,7 @@
     "latitude": 41.42692,
     "longitude": -81.882623,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0290/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -15798,7 +15772,7 @@
           "start": "17:00",
           "mass_date": null,
           "language": null,
-          "notes": "Vigil",
+          "notes": "Vigil; Vigil Mass",
           "cancelled": false
         },
         {
@@ -15976,7 +15950,7 @@
     "latitude": 41.0781069,
     "longitude": -81.5182503,
     "bulletin_url": "https://files.ecatholic.com/22544/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -16030,7 +16004,7 @@
         },
         {
           "day": "Thursday",
-          "start": "12:10",
+          "start": "09:30",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -16059,7 +16033,7 @@
           "start": "11:30",
           "end": null,
           "end_next_day": false,
-          "notes": "First Sunday of the month, before noon Mass",
+          "notes": "First Sunday of the month, before noon Mass; and by appointment",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -16068,19 +16042,10 @@
         },
         {
           "day": "Sunday",
-          "start": "12:00",
-          "end": "14:00",
-          "end_next_day": false,
-          "notes": "Después de misa de 12 p.m. hasta las 2 p.m., dejando un domingo (1st Friday)",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Sunday",
           "start": "13:00",
           "end": null,
           "end_next_day": false,
-          "notes": "First Sunday of the month, after noon Mass",
+          "notes": "First Sunday of the month, after noon Mass; and by appointment",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -16092,7 +16057,7 @@
           "start": "18:10",
           "end": "19:10",
           "end_next_day": false,
-          "notes": null,
+          "notes": "And by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -16101,7 +16066,7 @@
           "start": "11:00",
           "end": null,
           "end_next_day": false,
-          "notes": "Every 1st Friday",
+          "notes": "Every 1st Friday; and by appointment",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -16113,7 +16078,7 @@
           "start": "15:00",
           "end": "16:00",
           "end_next_day": false,
-          "notes": null,
+          "notes": "And by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -16163,7 +16128,7 @@
     "latitude": 41.4543426,
     "longitude": -81.886538,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=Qp9WVo1qZ7Zlo1rTGkgsrwyT%2FKGLJ7%2BxUZND8G8NW%2B4vTFgfp%2BaVKf8rCRGdNzGHQoBmdWh%2BER2kA0snmHURtg7A%2FgMI3ddy3e40%2BawFPA0%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -16310,7 +16275,7 @@
           "start": "15:00",
           "end": "15:45",
           "end_next_day": false,
-          "notes": "Confessions also available by appointment",
+          "notes": "Also available by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -16386,7 +16351,7 @@
     "latitude": 41.7205215,
     "longitude": -81.3118303,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1094/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -16741,7 +16706,7 @@
     "latitude": 41.366718,
     "longitude": -81.8023561,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0288/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -16927,7 +16892,7 @@
     "latitude": 41.4513158,
     "longitude": -81.6913123,
     "bulletin_url": "https://www.stbarbarachurch.com/",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -17057,7 +17022,7 @@
     "latitude": 41.478706,
     "longitude": -81.691869,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1900/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -17299,7 +17264,7 @@
     "latitude": 41.3814376,
     "longitude": -81.7129776,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0054/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -17471,7 +17436,7 @@
     "latitude": 41.475318,
     "longitude": -82.160151,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0147/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -17610,7 +17575,7 @@
     "latitude": 41.751859,
     "longitude": -81.274452,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0199/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -17733,7 +17698,7 @@
     "latitude": 41.0989521,
     "longitude": -81.5122528,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=sTHfHiqtm820z8UOFBMgFUNz5MQIvOf178GHPRisCsxjJZTC5kBchtIH%2BhKjjsNwm%2B3wmuacX88WM0Orb3BEntpe8YOGsC9SaznypDztuys%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -17834,7 +17799,7 @@
     "latitude": 41.5149894,
     "longitude": -81.3374935,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1736/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -17965,7 +17930,7 @@
     "latitude": 40.970462,
     "longitude": -81.699628,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0920/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -18127,7 +18092,7 @@
     "latitude": 41.4474259,
     "longitude": -81.8518267,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1060/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -18274,7 +18239,7 @@
           "start": "15:00",
           "end": null,
           "end_next_day": false,
-          "notes": "or by appointment",
+          "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -18363,7 +18328,7 @@
     "latitude": 41.2498025,
     "longitude": -81.8403235,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1485/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -18530,11 +18495,23 @@
       ],
       "confession": [
         {
+          "day": "Wednesday",
+          "start": "16:30",
+          "end": "18:00",
+          "end_next_day": false,
+          "notes": "First Wednesday of the month (Monthly Reconciliation, many priests available)",
+          "cancelled": false,
+          "mass_date": null,
+          "weeks_of_month": [
+            1
+          ]
+        },
+        {
           "day": "Thursday",
           "start": "18:00",
           "end": null,
           "end_next_day": false,
-          "notes": "Weekly Sacrament of Reconciliation",
+          "notes": "Weekly Sacrament of Reconciliation (Church)",
           "cancelled": false,
           "mass_date": null
         },
@@ -18575,7 +18552,7 @@
     "latitude": 41.5397129,
     "longitude": -81.609061,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1472/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -18649,7 +18626,7 @@
     "latitude": 41.3254965,
     "longitude": -81.7331466,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=PyFfDsYR9tM0NTcUOiXrF2KKnehxYzf7wS9OEqQIFPm2M1FLNTJYbcz9rSogxan0Jt12HlmqzwYZN5uZbhxBtz5A%2FsYgWDEH003dZSXJ%2F1o%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -18781,15 +18758,6 @@
         },
         {
           "day": "Saturday",
-          "start": "13:30",
-          "end": "15:30",
-          "end_next_day": false,
-          "notes": "Extended Confession (December events listing)",
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
-          "day": "Saturday",
           "start": "15:00",
           "end": "15:30",
           "end_next_day": false,
@@ -18866,7 +18834,7 @@
     "latitude": 40.8351334,
     "longitude": -81.7591757,
     "bulletin_url": "https://irp.cdn-website.com/e66a8a1f/files/uploaded/Agnes+Orrville+12-6.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -19042,7 +19010,7 @@
     "latitude": 41.377289,
     "longitude": -82.12023,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=bMHDE7FOjVH7Rc%2FjHDh02LP4Sb6rpybLu%2BM2CnfkWaLKZPyPYQ8VoipIZsa3er1EWVTW5z7UvVhWyi4XP9p9YBiUmfcSH74%2BcR847oWOYRg%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -19173,7 +19141,7 @@
     "latitude": 41.5108245,
     "longitude": -81.6441796,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1883/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -19306,7 +19274,7 @@
     "latitude": 41.375229,
     "longitude": -81.8552935,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0090/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -19381,6 +19349,17 @@
           "language": null,
           "notes": null,
           "cancelled": false
+        },
+        {
+          "day": "Saturday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "First Saturday Mass",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
         },
         {
           "day": "Saturday",
@@ -19511,7 +19490,7 @@
     "latitude": 41.481504,
     "longitude": -81.7381139,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0131/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -19528,14 +19507,6 @@
           "start": "12:00",
           "mass_date": null,
           "language": "Spanish",
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Monday",
-          "start": "18:30",
-          "mass_date": null,
-          "language": null,
           "notes": null,
           "cancelled": false
         },
@@ -19627,7 +19598,7 @@
     "latitude": 41.0258816,
     "longitude": -81.7230331,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1608/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -19688,14 +19659,6 @@
           "cancelled": false
         },
         {
-          "day": "Thursday",
-          "start": "10:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Friday",
           "start": "08:00",
           "mass_date": null,
@@ -19720,6 +19683,14 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "10:00",
+          "mass_date": "2026-12-17",
+          "language": null,
+          "notes": "Altar & Rosary Society Mass",
           "cancelled": false
         }
       ],
@@ -19779,7 +19750,7 @@
     "latitude": 41.5179066,
     "longitude": -81.5186292,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0885/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -19927,7 +19898,7 @@
     "latitude": 41.4299502,
     "longitude": -82.1352353,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1823/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20050,7 +20021,7 @@
     "latitude": 41.2949906,
     "longitude": -82.23259,
     "bulletin_url": "https://shoj.cc/PDFs/Bulletins/CurrentBulletin.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20093,7 +20064,7 @@
           "start": "07:00",
           "end": "08:30",
           "end_next_day": false,
-          "notes": "During Eucharistic Adoration",
+          "notes": "Eucharistic Adoration & Confession",
           "cancelled": false,
           "mass_date": null
         },
@@ -20134,7 +20105,7 @@
     "latitude": 41.4102989,
     "longitude": -81.4523014,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1733/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20217,7 +20188,7 @@
           "start": "16:00",
           "end": "16:30",
           "end_next_day": false,
-          "notes": "or by appointment",
+          "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -20258,7 +20229,7 @@
     "latitude": 41.0158417,
     "longitude": -81.6362693,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0512/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20397,7 +20368,7 @@
     "latitude": 41.2769793,
     "longitude": -82.0600877,
     "bulletin_url": "https://files.ecatholic.com/13722/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20418,6 +20389,22 @@
           "cancelled": false
         },
         {
+          "day": "Monday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "(Chapel)",
+          "cancelled": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "(Chapel)",
+          "cancelled": false
+        },
+        {
           "day": "Wednesday",
           "start": "18:30",
           "mass_date": null,
@@ -20427,6 +20414,22 @@
           "weeks_of_month": [
             3
           ]
+        },
+        {
+          "day": "Thursday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "(Chapel)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": null,
+          "language": null,
+          "notes": "(Chapel)",
+          "cancelled": false
         },
         {
           "day": "Saturday",
@@ -20471,15 +20474,6 @@
       ],
       "confession": [
         {
-          "day": "Wednesday",
-          "start": "17:15",
-          "end": "18:15",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "15:30",
           "end": "16:00",
@@ -20490,10 +20484,10 @@
         },
         {
           "day": "Wednesday",
-          "start": "19:00",
-          "end": "20:00",
+          "start": "17:15",
+          "end": "18:15",
           "end_next_day": false,
-          "notes": null,
+          "notes": "Before the 6:30 pm Mass",
           "cancelled": false,
           "mass_date": "2026-12-16"
         },
@@ -20534,7 +20528,7 @@
     "latitude": 41.10472,
     "longitude": -81.441818,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=8xeHDri%2Bo4hOpD7APG4bflACPwWQi4XjjYknOj4LJ1k0i5sSBQlwqQmaGNZn1PNIt9RsIToK4uLZeU4iZeKCW1WdOFEsyC92XGhHxiPU4ag%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20601,7 +20595,7 @@
           "start": "09:00",
           "end": "09:30",
           "end_next_day": false,
-          "notes": "2nd & 4th Saturdays; and by appointment (call parish office)",
+          "notes": "At Our Lady of Victory on the second and fourth Saturdays.",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -20628,7 +20622,7 @@
     "latitude": 41.6016578,
     "longitude": -81.5404977,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0674/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20893,7 +20887,7 @@
     "latitude": 41.609924,
     "longitude": -81.464812,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=FAM0SYYswuJF8puve5yF6C9UIYqGb4QliwilTE%2Fv9jTE0aJLDJ98R%2Fwe7VWRsM%2BEf6%2FvAkGzqvq4v0qw5PTW9w61YkWDbwBOphkVJsjjVmw%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -20958,8 +20952,11 @@
           "start": "12:45",
           "mass_date": null,
           "language": null,
-          "notes": "School Mass",
-          "cancelled": false
+          "notes": "First Friday school Mass (Church)",
+          "cancelled": false,
+          "weeks_of_month": [
+            1
+          ]
         },
         {
           "day": "Saturday",
@@ -21075,7 +21072,7 @@
     "latitude": 41.4836489,
     "longitude": -81.7330876,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0582/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -21199,7 +21196,7 @@
     "latitude": 41.4655976,
     "longitude": -81.6521799,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=fsPuOalMrwMd%2F9nIAa7jhzkYD8tyMDVxKdWNtjmli%2FL52D7vHMYQcsuEgUdCYZQ03qYNilSDg29x10EtRPdRMqmW1D%2BrYsMLJZK3JmyV9iY%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -21305,7 +21302,7 @@
     "latitude": 41.322031,
     "longitude": -81.489806,
     "bulletin_url": "https://olg.cc/wp-content/uploads/2026/12/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -21436,7 +21433,7 @@
           "start": "18:30",
           "end": "19:30",
           "end_next_day": false,
-          "notes": "1st Tuesday of each month",
+          "notes": "1st Tuesday of each month; or by appointment",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -21448,7 +21445,7 @@
           "start": "09:00",
           "end": null,
           "end_next_day": false,
-          "notes": "Also available by appointment",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -21457,7 +21454,7 @@
           "start": "15:30",
           "end": "16:15",
           "end_next_day": false,
-          "notes": "Also available by appointment",
+          "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -21530,7 +21527,7 @@
     "latitude": 41.2470762,
     "longitude": -81.745778,
     "bulletin_url": "https://files.ecatholic.com/30803/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -21679,7 +21676,7 @@
     "latitude": 41.4542071,
     "longitude": -81.8170805,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=sCWBH548P0Z94MEl%2BcaghdRYRNs5pDRwhIJyszyb%2BuL8B3u7GocuDPX%2BKumpC%2BCpVFSv6oJfvIu4ANtjH8z0DcHn%2B%2B1zJKG76fy7QL9kASA%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -21713,14 +21710,6 @@
           "mass_date": null,
           "language": null,
           "notes": "During school year",
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
-          "start": "18:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "During summer",
           "cancelled": false
         },
         {
@@ -21874,7 +21863,7 @@
     "latitude": 41.0136379,
     "longitude": -81.8684697,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=wEuDZyWVSByznEOdFTn2VhIC9XY6BoVikH6FUQVVAjBcZRCYsaqc9bg%2FZ%2FYYRnYhkBCTJHSf240US2j6eGfszoyaL9iGJjWZRkr5%2FMYyCiY%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -21930,7 +21919,7 @@
     "latitude": 41.0302099,
     "longitude": -82.3051178,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=wEuDZyWVSByznEOdFTn2VhIC9XY6BoVikH6FUQVVAjBcZRCYsaqc9bg%2FZ%2FYYRnYhkBCTJHSf240US2j6eGfszoyaL9iGJjWZRkr5%2FMYyCiY%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -21941,17 +21930,6 @@
           "language": null,
           "notes": null,
           "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "09:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "First Saturday of the Month (Litchfield and Nova Worship Sites)",
-          "cancelled": false,
-          "weeks_of_month": [
-            1
-          ]
         },
         {
           "day": "Friday",
@@ -21981,7 +21959,7 @@
     "latitude": 41.0398731,
     "longitude": -81.9872142,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=wEuDZyWVSByznEOdFTn2VhIC9XY6BoVikH6FUQVVAjBcZRCYsaqc9bg%2FZ%2FYYRnYhkBCTJHSf240US2j6eGfszoyaL9iGJjWZRkr5%2FMYyCiY%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -22021,10 +21999,10 @@
       "confession": [
         {
           "day": "Monday",
-          "start": "18:00",
+          "start": "19:00",
           "end": null,
           "end_next_day": false,
-          "notes": "First Monday of the Month; by appointment; seasonally in Advent & Lent",
+          "notes": "First Monday of the month; after 6PM Daily Mass",
           "cancelled": false,
           "mass_date": null,
           "weeks_of_month": [
@@ -22050,7 +22028,7 @@
     "latitude": 41.164286,
     "longitude": -82.0339708,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=wEuDZyWVSByznEOdFTn2VhIC9XY6BoVikH6FUQVVAjBcZRCYsaqc9bg%2FZ%2FYYRnYhkBCTJHSf240US2j6eGfszoyaL9iGJjWZRkr5%2FMYyCiY%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -22075,7 +22053,7 @@
           "start": "19:00",
           "mass_date": null,
           "language": null,
-          "notes": "First Friday",
+          "notes": "First Friday; First Friday of the month",
           "cancelled": false,
           "weeks_of_month": [
             1
@@ -22114,20 +22092,7 @@
           "cancelled": false
         }
       ],
-      "confession": [
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "First Monday of the Month; By appointment; seasonally in Advent & Lent",
-          "cancelled": false,
-          "mass_date": null,
-          "weeks_of_month": [
-            1
-          ]
-        }
-      ],
+      "confession": [],
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -22158,7 +22123,7 @@
     "latitude": 40.9975087,
     "longitude": -81.4352644,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0042/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -22266,7 +22231,7 @@
     "latitude": 41.350248,
     "longitude": -82.2399213,
     "bulletin_url": "https://stjosephamherst.com/wp-content/uploads/2026/12/Joseph-Nativity-Amherst-12-13.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -22371,7 +22336,7 @@
     "latitude": 41.4560215,
     "longitude": -82.1724515,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=4JS8qF%2FF059gBgvWNrIRtolHRQP4h6hPcthoy6R9hXQleGi6I5tpg4KTwSGLvTTQaCghnz0agdw9lJPJJ4At2V6MwS6u4rp3qO1cqU41vuM%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -22486,7 +22451,7 @@
     "latitude": 41.2404221,
     "longitude": -81.5482742,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1810/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -22594,7 +22559,7 @@
     "latitude": 41.4352011,
     "longitude": -81.7095886,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0875/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -22785,7 +22750,7 @@
           "start": "08:30",
           "end": null,
           "end_next_day": false,
-          "notes": "Weekdays",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -22794,7 +22759,7 @@
           "start": "08:30",
           "end": null,
           "end_next_day": false,
-          "notes": "Weekdays",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -22803,7 +22768,7 @@
           "start": "08:30",
           "end": null,
           "end_next_day": false,
-          "notes": "Weekdays",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -22812,7 +22777,7 @@
           "start": "08:30",
           "end": null,
           "end_next_day": false,
-          "notes": "Weekdays",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -22821,7 +22786,7 @@
           "start": "08:30",
           "end": null,
           "end_next_day": false,
-          "notes": "Weekdays",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -22901,7 +22866,7 @@
     "latitude": 41.39204,
     "longitude": -81.8227197,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0571/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -23057,7 +23022,7 @@
     "latitude": 41.1485774,
     "longitude": -81.5052399,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=qoZM52u5YCbBkxeSM4KLSzR5ZgZ6cRYiSh8dHS10WROeK9apnEi3nEgPuwYicbA2%2BXuLHMjdPAZPqemPaMoWtXE5b1W7WzQz5llitoRy%2FPw%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -23308,7 +23273,7 @@
     "latitude": 41.6351744,
     "longitude": -81.4093644,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1318/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -23567,7 +23532,7 @@
     "latitude": 41.7981417,
     "longitude": -81.0490548,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1170/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -23640,7 +23605,7 @@
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
-          "notes": "Christmas Eve Mass",
+          "notes": "Christmas Eve Mass; Christmas Eve",
           "cancelled": false
         },
         {
@@ -23648,7 +23613,7 @@
           "start": "20:00",
           "mass_date": "2026-12-24",
           "language": null,
-          "notes": "Christmas Eve Mass",
+          "notes": "Christmas Eve Mass; Christmas Eve",
           "cancelled": false
         },
         {
@@ -23656,7 +23621,7 @@
           "start": "09:00",
           "mass_date": "2026-12-25",
           "language": null,
-          "notes": "Christmas Day Mass",
+          "notes": "Christmas Day Mass; Christmas Day",
           "cancelled": false
         },
         {
@@ -23664,7 +23629,7 @@
           "start": "11:00",
           "mass_date": "2026-12-25",
           "language": null,
-          "notes": "Christmas Day Mass",
+          "notes": "Christmas Day Mass; Christmas Day",
           "cancelled": false
         },
         {
@@ -23766,7 +23731,7 @@
     "latitude": 41.5147794,
     "longitude": -81.6609434,
     "bulletin_url": "https://institute-christ-king.org/images/cleveland/bulletins/Cleveland_Bulletin_2026-12-13.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -23840,14 +23805,6 @@
           "mass_date": null,
           "language": "English",
           "notes": "Novus Ordo",
-          "cancelled": false
-        },
-        {
-          "day": "Thursday",
-          "start": "07:30",
-          "mass_date": "2026-12-24",
-          "language": null,
-          "notes": "Vigil of the Nativity of Our Lord",
           "cancelled": false
         },
         {
@@ -23983,7 +23940,7 @@
     "latitude": 41.449693,
     "longitude": -82.033951,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1071/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -24131,7 +24088,7 @@
     "latitude": 41.4411655,
     "longitude": -81.5904904,
     "bulletin_url": "https://www.holyspiritcleveland.org/wp-content/uploads/2026/11/bulletin_DECEMBER-2026.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -24222,7 +24179,7 @@
     "latitude": 41.494133,
     "longitude": -81.9894942,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0036/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -24387,7 +24344,7 @@
     "latitude": 41.5089035,
     "longitude": -81.5987462,
     "bulletin_url": "https://files.ecatholic.com/5217/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -24574,7 +24531,7 @@
     "latitude": 41.554816,
     "longitude": -81.5680066,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0342/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -24698,7 +24655,7 @@
     "latitude": 41.4496327,
     "longitude": -81.6297092,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0691/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -24821,7 +24778,7 @@
     "latitude": 41.1900563,
     "longitude": -81.7934731,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1397/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -24976,7 +24933,7 @@
     "latitude": 41.158383,
     "longitude": -81.444991,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1236/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -25023,14 +24980,6 @@
         {
           "day": "Wednesday",
           "start": "08:00",
-          "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
-          "start": "09:00",
           "mass_date": null,
           "language": null,
           "notes": null,
@@ -25105,7 +25054,7 @@
           "start": "00:00",
           "mass_date": "2026-12-25",
           "language": null,
-          "notes": "Midnight Mass (Christmas)",
+          "notes": "Midnight Mass (Christmas); Christmas Eve (Midnight Mass)",
           "cancelled": false
         },
         {
@@ -25214,7 +25163,7 @@
     "latitude": 41.3658995,
     "longitude": -81.7576935,
     "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=7j%2BLxFjVpBWlkM1ISNXluI2GUreHhMtt%2BeSgYx1J7mSgP%2FUtCHzdDCIYbG0b4125Ql4RBRqjRtYSLDSV49Ng9mthVTsWIHJVVInoAHbANWA%3D",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -25357,15 +25306,6 @@
       ],
       "confession": [
         {
-          "day": "Tuesday",
-          "start": "13:00",
-          "end": "14:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": null
-        },
-        {
           "day": "Saturday",
           "start": "15:30",
           "end": "16:15",
@@ -25437,7 +25377,7 @@
     "latitude": 41.3730246,
     "longitude": -81.3349092,
     "bulletin_url": "https://files.ecatholic.com/15918/bulletins/20261213.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -25479,14 +25419,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
-          "start": "18:30",
-          "mass_date": null,
-          "language": null,
-          "notes": "Teaching Mass (not sacramental; no Eucharist)",
           "cancelled": false
         },
         {
@@ -25584,7 +25516,7 @@
     "latitude": 41.0915674,
     "longitude": -81.645418,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0077/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -25706,7 +25638,7 @@
     "latitude": 41.492358,
     "longitude": -81.532349,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1687/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -25739,7 +25671,7 @@
           "start": "07:30",
           "mass_date": null,
           "language": null,
-          "notes": "Mass (Marian Chapel)",
+          "notes": "Mass (Marian Chapel); Marian Chapel",
           "cancelled": false
         },
         {
@@ -25755,7 +25687,7 @@
           "start": "07:30",
           "mass_date": null,
           "language": null,
-          "notes": "Mass (Marian Chapel)",
+          "notes": "Mass (Marian Chapel); Marian Chapel",
           "cancelled": false
         },
         {
@@ -25763,7 +25695,7 @@
           "start": "07:30",
           "mass_date": null,
           "language": null,
-          "notes": "Mass (Marian Chapel)",
+          "notes": "Mass (Marian Chapel); Marian Chapel",
           "cancelled": false
         },
         {
@@ -25779,7 +25711,7 @@
           "start": "07:30",
           "mass_date": null,
           "language": null,
-          "notes": "Mass (Marian Chapel)",
+          "notes": "Mass (Marian Chapel); Marian Chapel",
           "cancelled": false
         },
         {
@@ -25787,7 +25719,7 @@
           "start": "07:30",
           "mass_date": null,
           "language": null,
-          "notes": "Mass (Marian Chapel)",
+          "notes": "Mass (Marian Chapel); Marian Chapel",
           "cancelled": false
         },
         {
@@ -25795,7 +25727,7 @@
           "start": "08:30",
           "mass_date": null,
           "language": null,
-          "notes": "Mass (Marian Chapel); School Mass (Church)",
+          "notes": "School Mass (in the Church)",
           "cancelled": false
         },
         {
@@ -25901,7 +25833,7 @@
     "latitude": 41.6042265,
     "longitude": -81.3541559,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0884/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -26118,7 +26050,7 @@
     "latitude": 41.5005227,
     "longitude": -81.5793325,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0414/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -26294,7 +26226,7 @@
     "latitude": 41.5030193,
     "longitude": -81.6881019,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1259/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -26331,6 +26263,14 @@
           "cancelled": false
         },
         {
+          "day": "Monday",
+          "start": "12:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
           "day": "Tuesday",
           "start": "07:15",
           "mass_date": null,
@@ -26355,6 +26295,14 @@
           "cancelled": false
         },
         {
+          "day": "Wednesday",
+          "start": "12:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
           "day": "Thursday",
           "start": "07:15",
           "mass_date": null,
@@ -26363,11 +26311,27 @@
           "cancelled": false
         },
         {
+          "day": "Thursday",
+          "start": "12:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
+          "cancelled": false
+        },
+        {
           "day": "Friday",
           "start": "07:15",
           "mass_date": null,
           "language": null,
           "notes": "In 1404 Chapel",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "12:00",
+          "mass_date": null,
+          "language": null,
+          "notes": null,
           "cancelled": false
         },
         {
@@ -26449,7 +26413,7 @@
           "start": "07:45",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26458,7 +26422,7 @@
           "start": "11:30",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26467,7 +26431,7 @@
           "start": "07:45",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26476,7 +26440,7 @@
           "start": "11:30",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26485,7 +26449,7 @@
           "start": "07:45",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26494,7 +26458,7 @@
           "start": "11:30",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26503,7 +26467,7 @@
           "start": "17:00",
           "end": "17:25",
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": "Confession in the Chapel",
           "cancelled": false,
           "mass_date": null
         },
@@ -26512,7 +26476,7 @@
           "start": "07:45",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26521,7 +26485,7 @@
           "start": "11:30",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26530,7 +26494,7 @@
           "start": "07:45",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26539,7 +26503,7 @@
           "start": "11:30",
           "end": null,
           "end_next_day": false,
-          "notes": "In the Chapel",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
@@ -26652,7 +26616,7 @@
     "latitude": 41.4339645,
     "longitude": -81.7915284,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0244/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -26724,7 +26688,7 @@
     "latitude": 41.101228,
     "longitude": -81.504139,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/0039/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -26857,7 +26821,7 @@
     "latitude": 41.3163684,
     "longitude": -81.6839109,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1494/20261213B.pdf",
-    "timestamp": "2026-12-13",
+    "timestamp": "2026-12-12",
     "invite_feedback": false,
     "schedules": {
       "mass": [
@@ -27076,16 +27040,16 @@
           "start": "15:00",
           "end": "15:45",
           "end_next_day": false,
-          "notes": "and by appointment",
+          "notes": null,
           "cancelled": false,
           "mass_date": null
         },
         {
           "day": "Saturday",
-          "start": "16:00",
+          "start": "17:00",
           "end": null,
           "end_next_day": false,
-          "notes": "After 4:00pm Mass; and by appointment",
+          "notes": "After the 4:00pm Mass; and by appointment",
           "cancelled": false,
           "mass_date": null
         },
