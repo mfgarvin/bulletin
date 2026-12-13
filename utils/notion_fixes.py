@@ -1402,12 +1402,22 @@ MANUAL_FIXES: dict[str, ManualFix] = {
         ] + [
             ConfessionTime(day="Saturday", start_time=845),
             ConfessionTime(day="Saturday", start_time=1500),
-            # 2026-11-28: a real new weekly slot - "and starting Today,
-            # November 29 Sundays at 10am". The run's other six additions
-            # (First Friday 5:50/7:30, First Saturday 7:30/8:30, Dec 22 6pm,
-            # Dec 23 4:30pm) are dated one-offs and stay out. The bulletin
-            # gives no end; the run's 10:45 was invented.
-            ConfessionTime(day="Sunday", start_time=1000),
+            # 2026-11-28 called this a new weekly slot; 2026-12-13 corrected:
+            # it is SEASONAL - "Every year during Advent and Lent ... I offer
+            # Confessions on Sundays from 10 to 10:45 am" (20261129B). Drop
+            # it after Christmas, restore it for Lent.
+            ConfessionTime(day="Sunday", start_time=1000, end_time=1045,
+                           notes="During Advent and Lent"),
+        ] + [
+            # 2026-11-28 called these dated one-offs; 2026-12-13 corrected:
+            # a standing monthly schedule. The First Friday calendars of
+            # 20260830B and 20260927B list "5:50am / 7:30am / 8:30am / 8:00pm
+            # Confessions - Church", and 20261101B says "our regular schedule
+            # of First Friday activities ... four times for Confessions". 8:30
+            # is the weekday slot above. v2.5.49 keeps these between First
+            # Fridays.
+            ConfessionTime(day="Friday", start_time=t, notes="First Friday")
+            for t in (550, 730, 2000)
         ],
     ),
     "1286": ManualFix(
@@ -2334,8 +2344,14 @@ _TRIAGE_2026_12_12: dict[str, ManualFix] = {
     ),
     "15918": ManualFix(
         reason="2026-12-12: Wednesday 18:30 'Teaching Mass (not sacramental; "
-        "no Eucharist)'",
+        "no Eucharist)'. 2026-12-13: restore the Spanish Mass, lost since "
+        "11-14 - the calendar prints '7:00 pm Spanish Mass (WS)' on Oct 24, "
+        "Nov 14 and Nov 28 (2nd and 4th Saturdays; Dec 12, Guadalupe, not)",
         drop_masses={("Wednesday", 1830)},
+        add_masses=[
+            MassTime(day="Saturday", time=1900, language="Spanish",
+                     notes="Spanish Mass, 2nd & 4th Saturday"),
+        ],
     ),
     "0342": ManualFix(
         reason="2026-12-13: the December Holy Hours are dated and alternate "
