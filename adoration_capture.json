@@ -1,6 +1,6 @@
 {
   "note": "Adoration extracted per run and NOT written to Notion (UPDATE_ADORATION = False). Temporary capture for manual review.",
-  "updated_at": "2026-12-13T01:52:28+00:00",
+  "updated_at": "2026-12-13T02:14:38+00:00",
   "parishes": [
     {
       "parish_id": "0036",
@@ -3232,8 +3232,8 @@
       "parish_id": "sc-l",
       "parish_name": "Church of Saint Clare",
       "site_name": "Church of Saint Clare",
-      "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261129.pdf?t=1795618234000",
-      "captured_at": "2026-11-28T18:33:07+00:00",
+      "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261213.pdf?t=1796920443000",
+      "captured_at": "2026-12-13T02:14:17+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3495,6 +3495,36 @@
             "day": "Monday",
             "start_time": 1630,
             "end_time": null,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          }
+        ]
+      }
+    },
+    {
+      "parish_id": "st-basil-the-g",
+      "parish_name": "Saint Basil the Great Catholic Church",
+      "site_name": "St. Basil the Great Catholic Church",
+      "bulletin_url": "https://basilthegreat.org/wp-content/uploads/2026/12/20261213B-compressed.pdf",
+      "captured_at": "2026-12-13T02:14:36+00:00",
+      "adoration": {
+        "is_perpetual": false,
+        "times": [
+          {
+            "day": "Monday",
+            "start_time": 830,
+            "end_time": 2100,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Wednesday",
+            "start_time": 830,
+            "end_time": 2100,
             "end_next_day": false,
             "notes": null,
             "cancelled": false,
