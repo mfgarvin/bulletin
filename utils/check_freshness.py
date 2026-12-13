@@ -10,7 +10,8 @@ goes quiet in a way that looks identical to a healthy week.
 This is a second, independent cron that asks two questions after the processor
 should have finished:
 
-1. **Did a schedule-triggered processor run start today?** (Saturdays only —
+1. **Did a processor run start today?** Since 2026-12-13 the run is a
+   `workflow_dispatch` from the home worker, so any trigger counts. (Saturdays only —
    a manual dispatch on another day would make this check meaningless.)
    Queried from the Actions API, so it detects the dropped-cron case exactly.
 2. **Were the enabled parishes actually re-stamped?** With `stale_days=6` and
@@ -75,7 +76,7 @@ async def scheduled_run_started_today() -> bool | None:
         async with httpx.AsyncClient(timeout=30.0) as http:
             r = await http.get(
                 url,
-                params={"event": "schedule", "created": f">={today}"},
+                params={"created": f">={today}"},
                 headers={
                     "Authorization": f"Bearer {token}",
                     "Accept": "application/vnd.github+json",
@@ -137,12 +138,12 @@ async def main_async() -> int:
         started = await scheduled_run_started_today()
         if started is False:
             alerts.append(
-                "No schedule-triggered Bulletin processor run started today - "
-                "the Actions cron was dropped again. Dispatch the workflow "
-                "manually (`gh workflow run gh-actions.yml`)."
+                "No Bulletin processor run started today - the home worker's "
+                "dispatch did not fire or failed (see dispatch.log on the "
+                "worker). Dispatch it manually: `gh workflow run gh-actions.yml`."
             )
         elif started:
-            logger.info("scheduled processor run found for today")
+            logger.info("processor run found for today")
 
     unstamped, countable = await count_unstamped(AsyncClient(auth=api_key), database_id)
     logger.info("%d of %d countable parishes not stamped within %d days",

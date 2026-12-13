@@ -50,9 +50,18 @@
           Description="Required. The Notion database ID holding the parishes."
           Type="Variable" Display="always" Required="true" Mask="true"/>
 
-  <Config Name="Schedule (cron)" Target="CRON_SCHEDULE" Default="0 9 * * 6" Mode=""
-          Description="Five-field cron expression in the container's timezone. Default: Saturday 09:00, before the 14:00 UTC GitHub Actions export. Examples: '0 3 * * *' = daily 3am; '0 9 * * 6' = Saturdays 9am."
+  <Config Name="Schedule (cron)" Target="CRON_SCHEDULE" Default="0 5 * * 6" Mode=""
+          Description="Five-field cron expression in the container's timezone. Default: Saturday 05:00, ahead of the dispatch schedule below. Examples: '0 3 * * *' = daily 3am; '0 9 * * 6' = Saturdays 9am."
           Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="Actions dispatch schedule (cron)" Target="DISPATCH_SCHEDULE" Default="40 6 * * 6" Mode=""
+          Description="When to start the GitHub Actions run for every other parish, in the container's timezone. Must be after the worker schedule (it also waits for the worker to finish). Only active when the dispatch token is set."
+          Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="GitHub dispatch token" Target="GH_DISPATCH_TOKEN" Default="" Mode=""
+          Description="Fine-grained personal access token limited to the bulletin repo, permission 'Actions: Read and write'. Without it the container does not start the Actions run."
+          Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="GitHub repository" Target="GITHUB_REPO" Default="mfgarvin/bulletin" Mode=""
+          Description="owner/name of the repository whose workflow is dispatched."
+          Type="Variable" Display="advanced" Required="false" Mask="false"/>
 
   <Config Name="Timezone" Target="TZ" Default="America/New_York" Mode=""
           Description="Timezone the schedule is interpreted in."

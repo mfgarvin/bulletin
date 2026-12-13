@@ -38,8 +38,10 @@ if [ ${#missing[@]} -gt 0 ]; then
 fi
 
 # ---- config with defaults -------------------------------------------------
-# Saturday 09:00 local, comfortably before the 14:00 UTC GitHub Actions export.
-CRON_SCHEDULE="${CRON_SCHEDULE:-0 9 * * 6}"
+# Saturday 05:00 local: the worker must finish before DISPATCH_SCHEDULE starts
+# the Actions run that rebuilds the export (dispatch-actions.sh also waits for
+# the worker's lock).
+CRON_SCHEDULE="${CRON_SCHEDULE:-0 5 * * 6}"
 MODE="${MODE:-ids}"
 PARISHES="${PARISHES:-}"
 
@@ -53,6 +55,10 @@ fi
 # having cron silently ignore the file.
 if [ "$(echo "$CRON_SCHEDULE" | wc -w)" -ne 5 ]; then
     echo "FATAL: CRON_SCHEDULE must have 5 fields, got: '$CRON_SCHEDULE'" >&2
+    exit 1
+fi
+if [ -n "${GH_DISPATCH_TOKEN:-}" ] && [ "$(echo "${DISPATCH_SCHEDULE:-40 6 * * 6}" | wc -w)" -ne 5 ]; then
+    echo "FATAL: DISPATCH_SCHEDULE must have 5 fields, got: '$DISPATCH_SCHEDULE'" >&2
     exit 1
 fi
 
@@ -88,6 +94,11 @@ umask 022
     echo "SHELL=/bin/bash"
     echo "PATH=/usr/local/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin"
     echo "$CRON_SCHEDULE root /usr/local/bin/run-worker.sh >> /proc/1/fd/1 2>&1"
+    # Starts the GitHub Actions run (see dispatch-actions.sh). Only with a
+    # token: without one there is nothing to authenticate the request.
+    if [ -n "${GH_DISPATCH_TOKEN:-}" ]; then
+        echo "${DISPATCH_SCHEDULE:-40 6 * * 6} root /usr/local/bin/dispatch-actions.sh >> /proc/1/fd/1 2>&1"
+    fi
 } > "$CRON_FILE"
 chmod 0644 "$CRON_FILE"
 
@@ -101,6 +112,11 @@ echo "  mode     : $MODE"
 [ "$MODE" = "ids" ] \
     && echo "  parishes : $PARISHES" \
     || echo "  stale    : >${STALE_DAYS:-6} days"
+if [ -n "${GH_DISPATCH_TOKEN:-}" ]; then
+    echo "  dispatch : ${DISPATCH_SCHEDULE:-40 6 * * 6} -> ${GITHUB_REPO:-mfgarvin/bulletin} ${DISPATCH_WORKFLOW:-gh-actions.yml}"
+else
+    echo "  dispatch : OFF (no GH_DISPATCH_TOKEN) - the Actions run will NOT be started from here"
+fi
 echo "  logs     : ${LOG_DIR:-/logs}"
 
 # ---- optional immediate run ----------------------------------------------

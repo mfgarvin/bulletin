@@ -24,6 +24,14 @@ services:
       # would now finish *after* the export was rebuilt, so its three parishes
       # would miss that week's export.json entirely.
       CRON_SCHEDULE: "0 5 * * 6"
+      # Saturday 06:40 local: start the GitHub Actions run for every other
+      # parish (Actions' own cron was dropped on 2026-12-12 and ran hours late
+      # before that). 06:40 ET is 10:40-11:40 UTC, at or after the 10:37 UTC
+      # that the PO/eCatholic upload probe measured. Waits for the worker's
+      # lock, so the order is always worker first. Off without a token.
+      DISPATCH_SCHEDULE: "40 6 * * 6"
+      GH_DISPATCH_TOKEN: ${GH_DISPATCH_TOKEN:-}   # fine-grained PAT, this repo, Actions: read & write
+      GITHUB_REPO: mfgarvin/bulletin
 
       # --- code ---
       # The image ships no application code; /app is cloned at start and

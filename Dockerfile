@@ -38,8 +38,8 @@ RUN pip install --no-cache-dir -r /tmp/requirements.txt \
     && sha256sum /tmp/requirements.txt | cut -d' ' -f1 > /var/lib/bulletin-worker/requirements.sha256 \
     && rm /tmp/requirements.txt
 
-COPY docker/entrypoint.sh docker/run-worker.sh docker/sync-code.sh /usr/local/bin/
-RUN chmod +x /usr/local/bin/entrypoint.sh /usr/local/bin/run-worker.sh /usr/local/bin/sync-code.sh
+COPY docker/entrypoint.sh docker/run-worker.sh docker/sync-code.sh docker/dispatch-actions.sh /usr/local/bin/
+RUN chmod +x /usr/local/bin/entrypoint.sh /usr/local/bin/run-worker.sh /usr/local/bin/sync-code.sh /usr/local/bin/dispatch-actions.sh
 
 WORKDIR /app
 

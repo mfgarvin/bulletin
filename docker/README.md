@@ -64,7 +64,10 @@ settings page.
 | `OPENAI_API_KEY` | — | **Required.** |
 | `NOTION_API_KEY` | — | **Required.** |
 | `PARISH_DB_ID` | — | **Required.** Notion parish database ID. |
-| `CRON_SCHEDULE` | `0 5 * * 6` | Five-field cron, in `TZ`. Default = Saturday 05:00, which must stay **ahead of** the Actions run (10:37 UTC / 6:37am ET) or this worker's parishes miss that week's export. |
+| `CRON_SCHEDULE` | `0 5 * * 6` | Five-field cron, in `TZ`. Default = Saturday 05:00, which must stay **ahead of** `DISPATCH_SCHEDULE` or this worker's parishes miss that week's export. |
+| `GH_DISPATCH_TOKEN` | (unset) | Fine-grained PAT, **only** the bulletin repo, permission **Actions: Read and write**. With it, this container also **starts the weekly GitHub Actions run** (see below). Masked in the template. |
+| `DISPATCH_SCHEDULE` | `40 6 * * 6` | When to start that run, in `TZ`. Saturday 06:40 ET = 10:40-11:40 UTC, not earlier than the 10:37 UTC the upload probe supports. |
+| `GITHUB_REPO` | `mfgarvin/bulletin` | Repository whose `gh-actions.yml` is dispatched. |
 | `TZ` | `America/New_York` | Timezone the schedule is read in. |
 | `REPO_URL` | `https://github.com/mfgarvin/bulletin.git` | Cloned into `/app`; re-synced before every run. |
 | `BRANCH` | `main` | Branch to track — what GitHub Actions runs. |
@@ -181,11 +184,31 @@ the box is not getting the residential path you expect.
 downloads bulletins and calls OpenAI — it costs the same as a real run, it just
 skips the Notion write.
 
+## Starting the GitHub Actions run
+
+Since 2026-12-13 this container is what starts the weekly run for the other
+~150 parishes. GitHub's own `schedule:` trigger fired up to 8 hours late, and
+on 2026-12-12 it didn't fire at all; a `workflow_dispatch` starts within
+seconds. At `DISPATCH_SCHEDULE`, `dispatch-actions.sh` waits for any worker
+run to release its lock, then POSTs the dispatch. Output goes to
+`/logs/dispatch.log` and the container log.
+
+- **No token, no dispatch.** The container still starts, and the startup
+  banner says `dispatch : OFF`. Nothing else starts the run then.
+- **A failed dispatch is not retried later.** The freshness watcher (an
+  Actions cron, Saturday afternoon) posts an alert if no processor run started
+  that day. Recover with `docker exec bulletin-worker dispatch-actions.sh` or
+  `gh workflow run gh-actions.yml`.
+- **Token expiry.** A fine-grained PAT expires (one year at most). When it
+  lapses the dispatch logs `HTTP 401`, and the watcher alert follows. Put a
+  reminder on the calendar.
+
 ## Operating it
 
 ```bash
 docker logs -f bulletin-worker              # scheduler + job output
 docker exec bulletin-worker run-worker.sh   # force a run right now
+docker exec bulletin-worker dispatch-actions.sh   # start the Actions run right now
 ls /mnt/user/appdata/bulletin-worker/logs   # per-run logs
 grep -l 'STALE code' /mnt/user/appdata/bulletin-worker/logs/*.log   # runs that missed an update
 ```
