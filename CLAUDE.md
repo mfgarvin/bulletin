@@ -630,9 +630,20 @@ state a date, so it's a spot-check, not a sweep.
 
 ## Automation
 
-GitHub Actions runs `python main.py --all` every Saturday at **10:37 UTC**
-(`.github/workflows/gh-actions.yml`) — 6:37am Eastern, 5:37am once EST starts,
-since Actions cron is UTC-only and does not follow DST.
+**Since 2026-12-13 the home worker starts the weekly run.** It dispatches
+`gh-actions.yml` (`python main.py --all`) at Saturday **06:40 local**
+(`DISPATCH_SCHEDULE`, `docker/dispatch-actions.sh`), after its own 05:00
+parishes. The workflow no longer has a `schedule:` trigger. The cron history
+below is why: by 12-05 the cron fired 8h17 late, and on 12-12 the processor,
+the watcher and the export cron were all dropped. A `workflow_dispatch` starts
+within seconds. The freshness watcher stays on an Actions cron, so that it is
+independent of the home box. If neither fires, start a run by hand:
+`gh workflow run gh-actions.yml`. Everything below about `37 10` is history,
+apart from the upload probe, which still sets the earliest start (10:37 UTC).
+
+Until then: GitHub Actions ran `python main.py --all` every Saturday at
+**10:37 UTC** (`.github/workflows/gh-actions.yml`), which is 6:37am Eastern and
+5:37am once EST starts, since Actions cron is UTC-only and does not follow DST.
 
 That is the time it is *scheduled* for, which is not the time it runs: as of
 2026-09-13 it fires around **9:42am Eastern**. See
@@ -785,6 +796,29 @@ the compose default — so the template needs the same edit by hand.
   mapboard repo owns it.
 
 ## Changelog
+
+### v2.5.48 (2026-12-13) - The home worker starts the Actions run
+
+The 12-12 run was dropped by GitHub's scheduler, and so was the watcher meant
+to notice. The scheduled start had slid from +30 min (April) to +8h17
+(12-05). **`gh-actions.yml` loses its `schedule:`.** The worker container
+dispatches it at `DISPATCH_SCHEDULE` (Saturday 06:40 local) through
+`utils/dispatch_actions.py` (stdlib only, 3 attempts, gives up at once on
+401/403/404/422), wrapped by `docker/dispatch-actions.sh`. The wrapper waits
+up to an hour for the worker's lock, so the worker always goes first. That
+ordering used to be two clocks agreeing. The cron line is installed only when
+`GH_DISPATCH_TOKEN` is set (a fine-grained PAT, Actions read/write on this
+repo).
+
+No Actions backstop cron. When the dispatch had already run it would only
+repeat the issue digest and the export commit, every week. The freshness
+watcher stays on its Actions cron as the independent alarm, and now counts a
+processor run of any trigger, not only `schedule`.
+
+Verified: no token gives exit 2; a bad token gives one 401 and no retries; a
+real dispatch of `check-freshness.yml` via the wrapper started a run within
+seconds. **Needs an image rebuild** (new script, new entrypoint) and the token
+added on Unraid.
 
 ### v2.5.47 (2026-12-12) - A monthly slot restates only its own week; dated adds expire
 
