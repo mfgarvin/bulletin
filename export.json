@@ -14773,9 +14773,9 @@
     "website": "https://saintclare.net",
     "latitude": 41.5212583,
     "longitude": -81.4749273,
-    "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261129.pdf?t=1795618234000",
-    "timestamp": "2026-11-28",
-    "invite_feedback": true,
+    "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261213.pdf?t=1796920443000",
+    "timestamp": "2026-12-13",
+    "invite_feedback": false,
     "schedules": {
       "mass": [
         {
@@ -14861,7 +14861,7 @@
         ]
       }
     },
-    "events_summary": "This week includes Cenacle on Tuesday at 9:00 a.m., and an Advent Series on Wednesday at 9:00 a.m. and again at 7:00 p.m. Confession is Wednesday from 12:00–1:00 p.m., and OCIA meets Thursday at 6:30 p.m. Advent Family Night is Saturday, Dec. 5 from 5:30–7:30 p.m. at the CCA Gym, and the Advent Giving Tree collection takes place after Mass Saturday and at all Masses Sunday."
+    "events_summary": "This week includes Adoration on Wednesday from 9:00 a.m. to 1:00 p.m. with Confession from 12:00 to 1:00 p.m. Christmas decorating is Monday, December 21 at 5:30 p.m. The annual parish raffle has drawings on Sunday, February 7 at 2:00 p.m. and Friday, March 19 at 6:45 p.m. (both at Corpus Christi Gym)."
   },
   {
     "name": "Saint Christopher Parish",
@@ -16526,9 +16526,9 @@
     "website": "https://basilthegreat.org",
     "latitude": 41.3255562,
     "longitude": -81.6277639,
-    "bulletin_url": "https://basilthegreat.org/wp-content/uploads/2026/11/20261129B-compressed.pdf",
-    "timestamp": "2026-12-05",
-    "invite_feedback": true,
+    "bulletin_url": "https://basilthegreat.org/wp-content/uploads/2026/12/20261213B-compressed.pdf",
+    "timestamp": "2026-12-13",
+    "invite_feedback": false,
     "schedules": {
       "mass": [
         {
@@ -16613,7 +16613,23 @@
         },
         {
           "day": "Thursday",
+          "start": "18:30",
+          "mass_date": "2026-12-17",
+          "language": null,
+          "notes": "Advent Evening Prayer- Adoration-Confession",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
           "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:15",
           "mass_date": "2026-12-24",
           "language": null,
           "notes": "Christmas Eve",
@@ -16625,14 +16641,6 @@
           "mass_date": "2026-12-24",
           "language": null,
           "notes": "Christmas Eve",
-          "cancelled": false
-        },
-        {
-          "day": "Thursday",
-          "start": "18:15",
-          "mass_date": "2026-12-24",
-          "language": null,
-          "notes": "Christmas Eve (FLC)",
           "cancelled": false
         },
         {
@@ -16658,15 +16666,48 @@
           "language": null,
           "notes": "Christmas Day",
           "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "17:00",
+          "mass_date": "2026-12-31",
+          "language": null,
+          "notes": "Solemnity of Mary, the Holy Mother of God (Vigil)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": "2027-01-01",
+          "language": null,
+          "notes": "Solemnity of Mary, the Holy Mother of God",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "19:00",
+          "mass_date": "2027-01-01",
+          "language": null,
+          "notes": "Solemnity of Mary, the Holy Mother of God",
+          "cancelled": false
         }
       ],
       "confession": [
+        {
+          "day": "Monday",
+          "start": "18:30",
+          "end": "20:00",
+          "end_next_day": false,
+          "notes": "Advent Evening Prayer and Confessions (Advent)",
+          "cancelled": false,
+          "mass_date": null
+        },
         {
           "day": "Saturday",
           "start": "08:30",
           "end": "09:30",
           "end_next_day": false,
-          "notes": "or by appointment",
+          "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
         }
@@ -16693,7 +16734,7 @@
         ]
       }
     },
-    "events_summary": "In early December there are several special liturgies, including Advent Evening Prayer/Adoration/Confession on Monday, November 30 at 6:30pm and the Holy Day of Obligation for the Immaculate Conception (Vigil Mass Monday, Dec. 7 at 7:00pm; Masses Tuesday, Dec. 8 at 8:00am and 7:00pm). Sandwich Saturday is December 5 from 9:00–10:00am in the Parish Center, and Men’s Ministry has a guest talk on Thursday, December 10 at 7:00pm in the Family Life Center. Looking ahead, the Ignite Middle School Christmas party is Sunday, December 13 from 6:00–8:00pm, and the Senior Christmas Lunch is Wednesday, December 16 at 11:30am."
+    "events_summary": "St. Basil the Great has Advent Evening Prayer and Confessions on Mondays from 6:30–8:00 PM (Nov. 30, Dec. 14, and Dec. 21). Theology on the Rocks West meets Monday, December 14 with doors at 6:30 PM and the program at 7:00 PM (cost $15). Looking ahead, join Fr. Racco for his Fulton Sheen discussion on Tuesday, January 12 at 9:00 AM in the Parish Center, and consider signing up for Christ Renews His Parish weekends in February 2027."
   },
   {
     "name": "Saint Bartholomew Parish",
