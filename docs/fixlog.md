@@ -52,11 +52,13 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
-## 2026-12-12 (Advent III) - the scheduled run never fired
+## 2026-12-12 (Advent III) - the scheduled run fired 15h36 late
 
-**No scheduled run on 12-12.** The processor, the freshness watcher and the
-export cron were all dropped by GitHub's dispatcher: no run records at all and
-no GitHub incident. So the watcher that exists to catch this was dropped too.
+**No scheduled run on 12-12 itself.** At 01:37 UTC on 12-13 none of the three
+schedules (processor, freshness watcher, export cron) had a run record, and
+there was no GitHub incident. **Correction, 12-13:** they were not dropped.
+The processor fired at 02:13 UTC (+15h36), the export at 05:40 (+15h10) and
+the watcher at 06:49 (+13h42). The watcher was too late to warn of anything.
 The delay had been climbing (+6h04, +7h07, +7h46, +8h17 over the previous four
 Saturdays). Dispatched by hand on 12-13 01:37 UTC. Runner date 12-13, so all
 173 stamps were moved back to 12-12 afterwards; otherwise the 12-19 run would
@@ -84,6 +86,7 @@ was a no-op. Repairs are in one `_TRIAGE_2026_12_12` block, merged into
 | `shc-pat` | Mass | Mon 18:30 / Tue 08:45 -> Mon 08:45 / Wed 18:30 | publisher-broken | `CurrentBulletin.pdf` still the Dec 6 (Holy Day week) edition | manual |
 | `1130` | Mass | Sun 09:30 language Polish; + dated 12-24 16:00 | — | image-only; the run dropped one of three Christmas Eve Masses (read off p.2) | manual |
 | `15918` | Mass | dropped Wed 18:30 | non-mass-as-mass | "Teaching Mass (not sacramental; no Eucharist)" | manual |
+| `st-basil-the-g` | Conf | weekly Mon 18:30-20:00 -> dated 12-14 18:30, open end | dated-as-recurring | saved by the late cron run (02:13 UTC). "6:30pm + Advent Evening Prayer- Adoration-Confession" is under MONDAY, DECEMBER 14; the 11-29 issue has it under Nov 30 only, none on Dec 7. The end was invented. Its 12-12 409s: Bluehost mod_security, intermittent (409 to the worker at 05:00 ET and to Actions at 20:37 ET, 200 to Actions 36 min later) | manual; 406/409 now trigger the browser-TLS retry |
 | `5493`, `saint-albert-the-great-north-royalton-oh`, `13722`, `0242` | Conf | 5493 Mon 18:00 restored; saint-albert's unprinted Sat 13:30-15:30 dropped; 13722 Wed and 0242 Wed (communal penance) made dated 12-16 | dated-as-recurring | | manual |
 | `immat-con-cle`, `1823`, `21865` Wed 11:30, `our-lady-of-angels` Dec 24, `st-paul-akron-oh` Sun conf, `saint-agnes-elyria-oh` Sat conf | | left as written | — | **the run was right**: IC is "Monday-Thursday: 7:30am" (the stored 18:30s were wrong); 1823's masthead changed; "The 11:30 a.m. Wednesday Mass ... has been discontinued"; Christmas Eve is 4 and 8 pm | — |
 

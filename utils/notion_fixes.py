@@ -2337,6 +2337,20 @@ _TRIAGE_2026_12_12: dict[str, ManualFix] = {
         "no Eucharist)'",
         drop_masses={("Wednesday", 1830)},
     ),
+    "st-basil-the-g": ManualFix(
+        reason="2026-12-13 (the late 12-12 cron run): '6:30pm + Advent Evening "
+        "Prayer- Adoration-Confession' sits under MONDAY, DECEMBER 14 in the "
+        "intentions listing, and the 11-29 issue has it under Nov 30 only (none "
+        "on Dec 7). One-off Advent Mondays, stored as a weekly Monday "
+        "18:30-20:00 with an invented end. Masthead: 'Saturday 8:30am-9:30am "
+        "or by appointment'",
+        confession_times=[
+            ConfessionTime(day="Saturday", start_time=830, end_time=930,
+                           notes="Or by appointment"),
+            ConfessionTime(day="Monday", start_time=1830, mass_date="2026-12-14",
+                           notes="Advent Evening Prayer, Adoration and Confession"),
+        ],
+    ),
 }
 _merge_fixes(MANUAL_FIXES, _TRIAGE_2026_12_12)
 

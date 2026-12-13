@@ -2,8 +2,8 @@
 
 The Saturday processor used to start from an Actions `schedule:` cron, and
 that cron is best-effort: by 2026-12-05 it fired 8h17 late, and on 2026-12-12
-GitHub's dispatcher dropped it outright, together with the freshness watcher
-and the export cron. A `workflow_dispatch` is not queued behind that
+it fired 15h36 late (Sunday 02:13 UTC), with the freshness watcher and the
+export cron also 13-15h late. A `workflow_dispatch` is not queued behind that
 dispatcher - the run exists within seconds of the request - so the start time
 is now owned by the home worker's cron (docker/dispatch-actions.sh), which has
 fired on time every week.

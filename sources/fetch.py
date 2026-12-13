@@ -26,8 +26,12 @@ IMPERSONATE = "chrome"
 
 # Statuses that mean "the server refused us", as opposed to "that page is not
 # here". Cloudflare's managed challenge answers 403; other edges use 429/503.
+# 406 and 409 are mod_security on shared hosting: St. Basil (Bluehost) answers
+# 406 to a bare "Mozilla/5.0", and its bulletin page answered 409 to both the
+# home worker and Actions all day on 2026-12-12, then 200 to the same request
+# 36 minutes later. Neither ever means the page is missing.
 # Only these trigger the fallback — a 404 is a real 404 on any TLS stack.
-BLOCKED_STATUSES = frozenset({403, 429, 503})
+BLOCKED_STATUSES = frozenset({403, 406, 409, 429, 503})
 
 
 @dataclass(slots=True)

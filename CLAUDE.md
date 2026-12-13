@@ -634,8 +634,9 @@ state a date, so it's a spot-check, not a sweep.
 `gh-actions.yml` (`python main.py --all`) at Saturday **06:40 local**
 (`DISPATCH_SCHEDULE`, `docker/dispatch-actions.sh`), after its own 05:00
 parishes. The workflow no longer has a `schedule:` trigger. The cron history
-below is why: by 12-05 the cron fired 8h17 late, and on 12-12 the processor,
-the watcher and the export cron were all dropped. A `workflow_dispatch` starts
+below is why: by 12-05 the cron fired 8h17 late, and on 12-12 the processor
+fired 15h36 late (Sunday 02:13 UTC), with the export cron and the watcher
+13-15h late as well. A `workflow_dispatch` starts
 within seconds. The freshness watcher stays on an Actions cron, so that it is
 independent of the home box. If neither fires, start a run by hand:
 `gh workflow run gh-actions.yml`. Everything below about `37 10` is history,
@@ -799,9 +800,10 @@ the compose default — so the template needs the same edit by hand.
 
 ### v2.5.48 (2026-12-13) - The home worker starts the Actions run
 
-The 12-12 run was dropped by GitHub's scheduler, and so was the watcher meant
-to notice. The scheduled start had slid from +30 min (April) to +8h17
-(12-05). **`gh-actions.yml` loses its `schedule:`.** The worker container
+The 12-12 run fired 15h36 late, on Sunday at 02:13 UTC. The watcher meant to
+notice was 13h42 late, so it ran after the fact. The scheduled start had slid
+from +30 min (April) to +8h17 (12-05). (At first this looked like a drop: at
+the 12-13 01:37 UTC triage none of the three had a run record yet.) **`gh-actions.yml` loses its `schedule:`.** The worker container
 dispatches it at `DISPATCH_SCHEDULE` (Saturday 06:40 local) through
 `utils/dispatch_actions.py` (stdlib only, 3 attempts, gives up at once on
 401/403/404/422), wrapped by `docker/dispatch-actions.sh`. The wrapper waits
@@ -820,13 +822,24 @@ real dispatch of `check-freshness.yml` via the wrapper started a run within
 seconds. **Needs an image rebuild** (new script, new entrypoint) and the token
 added on Unraid.
 
+Also: **406 and 409 now trigger the browser-TLS retry** (`sources/fetch.py`).
+St. Basil (`st-basil-the-g`) is on Bluehost shared hosting, behind
+mod_security. It answers 406 to a bare `Mozilla/5.0`, and on 12-12 its
+bulletin page answered 409 to both the worker and Actions, then 200 to Actions
+36 minutes later. Neither status means "not here". Untested against a real 409,
+because it could not be reproduced. Actions itself fetched St. Basil fine, so
+the v2.5.3 guess was right: it is not an IP block. It stays on the worker as
+redundancy, since a 05:00 failure is now retried by the 06:40 Actions run.
+
 ### v2.5.47 (2026-12-12) - A monthly slot restates only its own week; dated adds expire
 
-From the 12-12 triage (`docs/fixlog.md`). **That Saturday the dispatcher
-dropped all three schedules**: the processor, the freshness watcher and the
-export cron. That is the coincidence the watcher was supposed to make
-unlikely. The run was dispatched by hand on 12-13 UTC, and the stamps were
-moved back to 12-12 so the 12-19 run is not skipped.
+From the 12-12 triage (`docs/fixlog.md`). **That Saturday all three schedules
+fired 13-16 hours late**: the processor (Sunday 02:13 UTC), the export cron
+and the freshness watcher. None had a run record by 01:37 UTC on 12-13, so the
+run was dispatched by hand then, and the stamps were moved back to 12-12 so
+the 12-19 run is not skipped. The late cron run then processed the 2 parishes
+the dispatched run had failed, and re-stamped them 12-13; those were moved
+back too.
 
 **`_dedupe_masses` asks whether the recurring slot occurs on the date.** A
 dated Mass was dropped as a "restatement" whenever any recurring Mass shared

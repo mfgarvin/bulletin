@@ -3,8 +3,8 @@ run-name: Extract parish information from bulletins
 on:
   # No `schedule:` since 2026-12-13. The weekly run is started by the home
   # worker (docker/dispatch-actions.sh, Saturday 06:40 ET), through
-  # workflow_dispatch. Actions' cron fired up to 8h late, and on 2026-12-12 it
-  # was dropped outright, with no run record. A dispatch starts within seconds.
+  # workflow_dispatch. Actions' cron fired later every week, and on 2026-12-12
+  # it fired 15h36 late (Sunday 02:13 UTC). A dispatch starts within seconds.
   # A backstop cron here was considered and left out: when the dispatch had
   # already run, it would only repeat the issue digest and the export commit.
   # The freshness watcher (check-freshness.yml) is the alarm if the home box

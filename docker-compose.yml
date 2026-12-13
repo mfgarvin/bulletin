@@ -25,8 +25,8 @@ services:
       # would miss that week's export.json entirely.
       CRON_SCHEDULE: "0 5 * * 6"
       # Saturday 06:40 local: start the GitHub Actions run for every other
-      # parish (Actions' own cron was dropped on 2026-12-12 and ran hours late
-      # before that). 06:40 ET is 10:40-11:40 UTC, at or after the 10:37 UTC
+      # parish (Actions' own cron fired 15h36 late on 2026-12-12, and hours
+      # late before that). 06:40 ET is 10:40-11:40 UTC, at or after the 10:37 UTC
       # that the PO/eCatholic upload probe measured. Waits for the worker's
       # lock, so the order is always worker first. Off without a token.
       DISPATCH_SCHEDULE: "40 6 * * 6"

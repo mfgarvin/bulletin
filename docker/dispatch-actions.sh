@@ -2,8 +2,8 @@
 #
 # Start the weekly GitHub Actions bulletin run from this machine's cron.
 #
-# Actions' own `schedule:` trigger fired up to 8 hours late and, on
-# 2026-12-12, not at all. A workflow_dispatch starts within seconds, so the
+# Actions' own `schedule:` trigger fired later every week, and on 2026-12-12
+# 15h36 late. A workflow_dispatch starts within seconds, so the
 # run's start time is set here instead (DISPATCH_SCHEDULE, local time).
 #
 # Waits for an in-progress worker run first (same lock as run-worker.sh), so

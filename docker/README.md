@@ -187,8 +187,8 @@ skips the Notion write.
 ## Starting the GitHub Actions run
 
 Since 2026-12-13 this container is what starts the weekly run for the other
-~150 parishes. GitHub's own `schedule:` trigger fired up to 8 hours late, and
-on 2026-12-12 it didn't fire at all; a `workflow_dispatch` starts within
+~150 parishes. GitHub's own `schedule:` trigger fired later every week, and
+on 2026-12-12 it fired 15h36 late; a `workflow_dispatch` starts within
 seconds. At `DISPATCH_SCHEDULE`, `dispatch-actions.sh` waits for any worker
 run to release its lock, then POSTs the dispatch. Output goes to
 `/logs/dispatch.log` and the container log.
