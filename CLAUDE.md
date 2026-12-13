@@ -798,6 +798,32 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.49 (2026-12-13) - A monthly slot survives the weeks it does not happen
+
+A First Friday Mass is absent from three bulletins in four, the write is
+wholesale, so it was deleted in each of those weeks. Ordinal slots turned
+over about 35% a week, and the 12-12 triage restored six by hand.
+
+**`_carry_off_week_slots`** (`database/notion.py`) keeps a stored recurring
+slot when the new extraction has nothing at its (day, time), its notes derive
+an ordinal or anchored rule, and that rule has no occurrence in the covered
+week (`off_week`, `utils/monthly_recurrence.py`: the same `derive_ordinal` +
+`occurs_on` the export publishes from). In the week it does occur an absence
+is evidence, and the normal write applies, so a slot the parish really dropped
+goes within a month. Not carried when the new extraction has the same rule on
+the same weekday at another time (a moved slot; it would publish both).
+`verify_schedule_changes` no longer reports these as removals. Masses and
+confessions; adoration is never written.
+
+Replayed over every pair of consecutive snapshots since 08-30: **57 carries,
+51 of them slots that came back** later, by hand or re-extraction. Of the
+6 that never came back: `15918`'s 2nd & 4th Saturday Hispanic Mass and
+`0875`'s First Friday confessions are real and were lost unnoticed;
+`st-jerome` and `olhc-nova` were wrong slots dropped at triage, which the
+carry would keep until their own week (a hand drop still works: nothing
+stored, nothing carried). 12 unit cases, and `save_extraction` on a stubbed
+row.
+
 ### v2.5.48 (2026-12-13) - The home worker starts the Actions run
 
 The 12-12 run fired 15h36 late, on Sunday at 02:13 UTC. The watcher meant to

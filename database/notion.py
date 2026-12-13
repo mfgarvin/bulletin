@@ -11,6 +11,7 @@ from notion_client import APIResponseError, AsyncClient
 
 from schemas import BulletinExtraction, ParishRecord
 from utils.bulletin_week import DATED_MASS_HORIZON_DAYS
+from utils.monthly_recurrence import derive_ordinal, off_week
 from utils.retry import retry_async
 
 from .base import DatabaseClient
@@ -183,6 +184,63 @@ def _splice_held_weekdays(
         if e.get(day_key) in kept and recurring(e)
     ]
     return spliced, notes
+
+
+def _carry_off_week_slots(
+    stored: Optional[list[dict]],
+    new: list[dict],
+    week: Optional[tuple[date, date]],
+    time_key: str = "time",
+    dated_key: str = "mass_date",
+) -> tuple[Optional[list[dict]], list[str]]:
+    """Keep stored monthly slots the covered week gives no occasion to print.
+
+    A First Friday Mass is absent from three bulletins in four, and the write
+    is wholesale, so it was deleted in each of those weeks and came back only
+    when a run happened to land on its week - or a triage restored it. This
+    keeps a stored recurring slot when (a) the new extraction has nothing at
+    its (day, time), (b) its notes derive an ordinal or anchored rule - the
+    same `derive_ordinal` the export publishes from - and (c) that rule has no
+    occurrence in the covered week. In the week it DOES occur, an absence is
+    evidence and the normal write (and diff warning) applies, so a slot the
+    parish really dropped is gone within a month.
+
+    Recurring entries only. A carried slot's `cancelled` is cleared: that
+    flag described another week. Returns `(entries, notes)`, entries None when
+    nothing was carried.
+    """
+    if not stored or week is None:
+        return None, []
+    start, end = week
+    recurring_new = [e for e in new if e.get(dated_key) is None]
+    present = {(e.get("day"), e.get(time_key)) for e in recurring_new}
+    # The same rule on the same weekday at another time is the monthly slot
+    # itself, moved or re-read - carrying the old time would publish both.
+    # 0042's First Tuesday 18:45 -> 18:00 and olhc-lodi's First Monday
+    # 18:00 -> 19:00 are this shape in the snapshot history.
+    ruled = {
+        (e.get("day"), json.dumps(rule, sort_keys=True))
+        for e in recurring_new
+        if (rule := derive_ordinal(e.get("day"), e.get("notes")))
+    }
+    carried = [
+        {**e, "cancelled": False}
+        for e in stored
+        if e.get(dated_key) is None
+        and (e.get("day"), e.get(time_key)) not in present
+        and off_week(e.get("day"), e.get("notes"), start, end)
+        and (
+            e.get("day"),
+            json.dumps(derive_ordinal(e.get("day"), e.get("notes")), sort_keys=True),
+        ) not in ruled
+    ]
+    if not carried:
+        return None, []
+    labels = sorted(f"{e.get('day')} {_slot_label(e, 'day')}" for e in carried)
+    return new + carried, [
+        f"kept {len(carried)} monthly slot(s) with no occurrence in "
+        f"{start}..{end}: {labels}"
+    ]
 
 
 def _slot_label(entry: dict, day_key: str) -> str:
@@ -392,6 +450,7 @@ class NotionClient(DatabaseClient):
         skip_name_update: bool = False,
         content_fingerprint: Optional[str] = None,
         held_weekdays: Optional[dict[str, str]] = None,
+        covered: Optional[tuple[date, date]] = None,
     ) -> list[str]:
         """Save extraction results to Notion.
 
@@ -474,6 +533,11 @@ class NotionClient(DatabaseClient):
                 log.append(f"Holiday week: {note}")
             if spliced is not None:
                 entries, mass_json = spliced, json.dumps(spliced)
+            kept, notes = _carry_off_week_slots(stored, entries, covered)
+            for note in notes:
+                log.append(f"Monthly: {note}")
+            if kept is not None:
+                entries, mass_json = kept, json.dumps(kept)
             # After the splice, which only ever touches recurring entries.
             carried, notes, carry_warnings = _carry_dated_masses(
                 stored, entries, date.today()
@@ -508,6 +572,13 @@ class NotionClient(DatabaseClient):
                 log.append(f"Holiday week (confessions): {note}")
             if spliced is not None:
                 entries, conf_json = spliced, json.dumps(spliced)
+            kept, notes = _carry_off_week_slots(
+                stored, entries, covered, time_key="start_time"
+            )
+            for note in notes:
+                log.append(f"Monthly (confessions): {note}")
+            if kept is not None:
+                entries, conf_json = kept, json.dumps(kept)
             carried, notes, carry_warnings = _carry_dated_masses(
                 stored, entries, date.today(), kind="confessions"
             )

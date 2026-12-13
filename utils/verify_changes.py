@@ -34,9 +34,11 @@ alarm rate before letting it gate anything.
 
 import logging
 import re
+from datetime import date
 from typing import Awaitable, Callable, Optional
 
 from schemas import ConfessionTime, MassTime, SiteInfo
+from utils.monthly_recurrence import off_week
 from utils.verify_times import (
     MIN_HIT_RATE,
     MIN_TEXT_CHARS,
@@ -107,6 +109,20 @@ def _stored_confession_slots(raw: list[dict]) -> set[tuple[str, int]]:
         (c.day.value, c.start_time)
         for c in (ConfessionTime(**d) for d in raw)
         if c.mass_date is None
+    }
+
+
+def _off_week(
+    raw: list[dict], time_key: str, covered: Optional[tuple[date, date]]
+) -> set[tuple[str, int]]:
+    """Stored recurring slots the save step keeps as monthly and off-week."""
+    if covered is None:
+        return set()
+    return {
+        (d.get("day"), d.get(time_key))
+        for d in raw
+        if d.get("mass_date") is None
+        and off_week(d.get("day"), d.get("notes"), *covered)
     }
 
 
@@ -223,6 +239,7 @@ async def verify_schedule_changes(
     source_bytes: bytes,
     content_type: str = "pdf",
     held_weekdays: Optional[dict[str, str]] = None,
+    covered: Optional[tuple[date, date]] = None,
 ) -> list[str]:
     """Compare each site about to be saved against what Notion holds.
 
@@ -242,6 +259,9 @@ async def verify_schedule_changes(
             pure noise. 22 of the 79 warnings on the 2026-09-05 run were this.
             They are dropped from the diff, and a parish left with nothing else
             produces no warning at all.
+        covered: the bulletin's week. A stored monthly slot with no occurrence
+            in it is kept by the save step (`_carry_off_week_slots`), so its
+            absence from the extraction is not a removal and is not reported.
 
     Returns warning strings for `warn()`. Empty when nothing changed.
     """
@@ -266,14 +286,18 @@ async def verify_schedule_changes(
             old = _stored_mass_slots(stored_masses)
             new = _mass_slots(site)
             if new and old != new:
-                added, removed = unheld(new - old), unheld(old - new)
+                added = unheld(new - old)
+                removed = unheld(old - new) - _off_week(stored_masses, "time", covered)
                 if added or removed:
                     per_kind["Recurring Masses"] = (added, removed)
         if stored_confessions:
             old = _stored_confession_slots(stored_confessions)
             new = _confession_slots(site)
             if new and old != new:
-                added, removed = unheld(new - old), unheld(old - new)
+                added = unheld(new - old)
+                removed = unheld(old - new) - _off_week(
+                    stored_confessions, "start_time", covered
+                )
                 if added or removed:
                     per_kind["Confessions"] = (added, removed)
 

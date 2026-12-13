@@ -2337,6 +2337,16 @@ _TRIAGE_2026_12_12: dict[str, ManualFix] = {
         "no Eucharist)'",
         drop_masses={("Wednesday", 1830)},
     ),
+    "0342": ManualFix(
+        reason="2026-12-13: the December Holy Hours are dated and alternate "
+        "with St. Jerome ('Dec 9 (St. Jerome), Dec 16 (Holy Redeemer - no "
+        "confessions), Dec 23 (St. Jerome), Dec 30 (Holy Redeemer)'). Stored "
+        "as a WEEKLY Wednesday 19:00 Holy Hour, which adoration has no date "
+        "field to correct, so it is emptied (the sc-c rule). The dated Dec 16 "
+        "confession's own note says 'no confessions this date'",
+        drop_confessions={("Wednesday", 1830, "2026-12-16")},
+        adoration_times=[],
+    ),
     "st-basil-the-g": ManualFix(
         reason="2026-12-13 (the late 12-12 cron run): '6:30pm + Advent Evening "
         "Prayer- Adoration-Confession' sits under MONDAY, DECEMBER 14 in the "

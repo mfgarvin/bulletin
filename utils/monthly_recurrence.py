@@ -57,7 +57,10 @@ Thursday into the month before — which is why approximating these as
 
 import logging
 import re
+from datetime import date, timedelta
 from typing import Optional
+
+from utils.schedule_rules import occurs_on
 
 logger = logging.getLogger(__name__)
 
@@ -303,3 +306,35 @@ def derive_ordinal(day: str, notes: Optional[str]) -> Optional[dict]:
 
     key = "weeks_of_month" if polarity == "include" else "excluded_weeks"
     return {key: sorted(weeks)}
+
+
+_WEEKDAY_INDEX = {
+    name: i for i, name in enumerate(
+        ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+    )
+}
+
+
+def off_week(day: str, notes: Optional[str], start: date, end: date) -> bool:
+    """True when a monthly slot has no occurrence anywhere in `start..end`.
+
+    The save step and the change check use this to keep a stored ordinal slot
+    ("First Friday 9:00") through the weeks it does not happen. A bulletin has
+    no reason to print a First Friday Mass in the second week of the month, so
+    the extraction leaves it out, and the wholesale write deleted it: ordinal
+    slots turned over about 35% a week, and the 2026-12-12 triage restored six
+    by hand. A slot with no derivable rule is weekly and never off-week, so
+    this can only keep what the export already publishes as monthly.
+    """
+    rule = derive_ordinal(day, notes)
+    if not rule:
+        return False
+    target = _WEEKDAY_INDEX.get(day)
+    if target is None:
+        return False
+    d = start
+    while d <= end:
+        if d.weekday() == target and occurs_on(rule, d):
+            return False
+        d += timedelta(days=1)
+    return True

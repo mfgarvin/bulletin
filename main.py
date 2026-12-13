@@ -550,6 +550,7 @@ async def process_parish(
             pairings, stored_schedules, _reextract,
             result.pdf_bytes, result.content_type,
             held_weekdays=held_weekdays,
+            covered=(week_start, week_end),
         ):
             warn(msg)
 
@@ -593,6 +594,7 @@ async def process_parish(
                     site_index=0,
                     content_fingerprint=content_fingerprint,
                     held_weekdays=held_weekdays,
+                    covered=(week_start, week_end),
                 ):
                     warn(retraction)
                 log("Saved to database")
@@ -648,6 +650,7 @@ async def process_parish(
                             else None
                         ),
                         held_weekdays=held_weekdays,
+                        covered=(week_start, week_end),
                     ):
                         warn(retraction)
                     log(f"Saved site '{extraction.sites[site_idx].site_name}' → {matched_parish.name}")
