@@ -2308,7 +2308,7 @@
     "website": "www.saintvitus.org",
     "latitude": 41.5227521,
     "longitude": -81.6489348,
-    "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=HvKknvlXpcGt%2BwrpGurplFU6rM0Mv8wpJL4Q3hA%2FMpA%2BHR47fazQeGHOtZcJ9o7l5KePlELQXzOPiK09gyzqfl10L1iOuBKBkkJg0afBf2g%3D",
+    "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=%2FrthGEMGDVnyVMHMNNy%2B8HtUjLqWW0ZeR%2FM1X51BdBlNzLcfoacxizlXFlqVxGBvdHOR2iwF60AUrh9cBn8KY3Bi6p0Vn%2FlFsuhb65a0QnA%3D",
     "timestamp": "2026-12-19",
     "invite_feedback": false,
     "schedules": {
@@ -2334,7 +2334,7 @@
           "start": "17:00",
           "mass_date": null,
           "language": null,
-          "notes": "Weekday Mass (The Village Chapel)",
+          "notes": "In the Village Chapel",
           "cancelled": false
         },
         {
@@ -2342,7 +2342,7 @@
           "start": "17:00",
           "mass_date": null,
           "language": null,
-          "notes": "Weekday Mass (The Village Chapel)",
+          "notes": "In the Village Chapel",
           "cancelled": false
         },
         {
@@ -2350,7 +2350,7 @@
           "start": "17:00",
           "mass_date": null,
           "language": null,
-          "notes": "Weekday Mass (The Village Chapel)",
+          "notes": "In the Village Chapel",
           "cancelled": false
         },
         {
@@ -2375,6 +2375,38 @@
           "mass_date": null,
           "language": "English",
           "notes": "Vigil Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Vigil",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "00:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Midnight Mass (Polnočnica)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day",
+          "cancelled": false
+        },
+        {
+          "day": "Sunday",
+          "start": "10:00",
+          "mass_date": "2026-12-27",
+          "language": null,
+          "notes": "Holy Family of Jesus, Mary, & Joseph (all-parish Mass)",
           "cancelled": false
         }
       ],
@@ -2412,7 +2444,7 @@
         ]
       }
     },
-    "events_summary": "On Sunday, December 13, the St. Vitus Altar Society hosts its annual Christmas party at 11:30 a.m., and the St. Vitus KSKJ #25 annual meeting and Christmas party begins at 11:30 a.m. in St. Vitus Hall (happy hour 12:00–1:00 p.m., dinner at 1:15 p.m.). The parish will deliver potica and cookies to homebound parishioners on Saturday, December 19; volunteers and donations are welcome. The annual Christmas Concert will be held Sunday, December 27 after the 10:00 a.m. all-parish Mass, followed by a social in St. Vitus Hall."
+    "events_summary": "St. Vitus will have Christmas liturgies with a 4:00 PM Christmas Eve Vigil Mass and a Midnight Mass, plus a 10:00 AM Mass on Christmas Day. Next Sunday, December 27, the St. Vitus Christmas Choir will present its Annual Christmas Concert after the 10:00 AM all-parish Mass, with a social afterward in the St. Vitus Hall. Reservations are also open for Slovenska Pristava’s Pristavska Noč on Saturday, January 23, 2027 (doors open at 5:30 PM)."
   },
   {
     "name": "Saint Vincent de Paul Catholic Church",
@@ -15903,9 +15935,9 @@
     "website": "https://saintclare.net",
     "latitude": 41.5212583,
     "longitude": -81.4749273,
-    "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261213.pdf?t=1796920443000",
-    "timestamp": "2026-12-12",
-    "invite_feedback": true,
+    "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261220.pdf?t=1797523495000",
+    "timestamp": "2026-12-19",
+    "invite_feedback": false,
     "schedules": {
       "mass": [
         {
@@ -15955,6 +15987,38 @@
           "language": null,
           "notes": "Vigil Mass",
           "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "22:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Nativity of the Lord (Christmas Day)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "11:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Nativity of the Lord (Christmas Day)",
+          "cancelled": false
         }
       ],
       "confession": [
@@ -15963,7 +16027,7 @@
           "start": "12:00",
           "end": "13:00",
           "end_next_day": false,
-          "notes": "During Adoration; or by appointment",
+          "notes": "During Adoration, or by appointment",
           "cancelled": false,
           "mass_date": null
         },
@@ -15991,7 +16055,7 @@
         ]
       }
     },
-    "events_summary": "This week includes Adoration on Wednesday from 9:00 a.m. to 1:00 p.m. with Confession from 12:00 to 1:00 p.m. Christmas decorating is Monday, December 21 at 5:30 p.m. The annual parish raffle has drawings on Sunday, February 7 at 2:00 p.m. and Friday, March 19 at 6:45 p.m. (both at Corpus Christi Gym)."
+    "events_summary": "St. Clare has church decorating on Monday, December 21 at 5:30 p.m., and a Cenacle gathering on Tuesday, December 22 at 9:00 a.m. On Wednesday, December 23 there is Adoration from 9:00 a.m. to 1:00 p.m., with Confession from 12:00–1:00 p.m. Looking ahead, the parish Lenten Fish Fry season begins in February, and the Annual Parish Raffle drawings are February 7 at 2:00 p.m. and March 19 at 6:45 p.m."
   },
   {
     "name": "Saint Christopher Parish",
