@@ -13,16 +13,7 @@
     "timestamp": null,
     "invite_feedback": true,
     "schedules": {
-      "mass": [
-        {
-          "day": "Saturday",
-          "start": "18:00",
-          "mass_date": null,
-          "language": null,
-          "notes": "Vigil (only Mass)",
-          "cancelled": false
-        }
-      ],
+      "mass": [],
       "confession": [],
       "adoration": {
         "is_perpetual": false,
@@ -5195,6 +5186,22 @@
           "language": null,
           "notes": null,
           "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Mass in the Night",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-31",
+          "language": null,
+          "notes": "Mary, Mother of God (Holy Day)",
+          "cancelled": false
         }
       ],
       "confession": [],
@@ -8401,6 +8408,46 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:30",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "21:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:30",
+          "mass_date": "2026-12-31",
+          "language": null,
+          "notes": "New Year's Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:00",
+          "mass_date": "2027-01-01",
+          "language": null,
+          "notes": "New Year's Day",
           "cancelled": false
         }
       ],
@@ -13442,6 +13489,54 @@
           "language": null,
           "notes": null,
           "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "18:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "22:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "08:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "12:00",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day",
+          "cancelled": false
         }
       ],
       "confession": [],
@@ -14290,7 +14385,32 @@
     "timestamp": null,
     "invite_feedback": true,
     "schedules": {
-      "mass": [],
+      "mass": [
+        {
+          "day": "Thursday",
+          "start": "17:00",
+          "mass_date": "2026-12-24",
+          "language": "English",
+          "notes": "Christmas Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": "2026-12-25",
+          "language": "English",
+          "notes": "Christmas Day",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": "2027-01-01",
+          "language": "English",
+          "notes": "Mary, Mother of God",
+          "cancelled": false
+        }
+      ],
       "confession": [],
       "adoration": {
         "is_perpetual": false,
@@ -18159,9 +18279,84 @@
           "language": null,
           "notes": "Vigil Mass, in the gym",
           "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve (Parish Center & Cafeteria)",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "18:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve (Parish Center)",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "23:00",
+          "mass_date": "2026-12-24",
+          "language": null,
+          "notes": "Christmas Eve (Parish Center)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "08:30",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day (Parish Center)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:30",
+          "mass_date": "2026-12-25",
+          "language": null,
+          "notes": "Christmas Day (Parish Center)",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-31",
+          "language": null,
+          "notes": "New Year's Eve",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "08:30",
+          "mass_date": "2027-01-01",
+          "language": null,
+          "notes": "New Year's Day (Parish Center/Gym)",
+          "cancelled": false
         }
       ],
-      "confession": [],
+      "confession": [
+        {
+          "day": "Monday",
+          "start": "18:30",
+          "end": "20:30",
+          "end_next_day": false,
+          "notes": "In the cafeteria",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        },
+        {
+          "day": "Wednesday",
+          "start": "17:00",
+          "end": "19:00",
+          "end_next_day": false,
+          "notes": "In the cafeteria",
+          "cancelled": false,
+          "mass_date": "2026-12-23"
+        }
+      ],
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -19703,6 +19898,38 @@
           "mass_date": null,
           "language": "Korean",
           "notes": null,
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "20:00",
+          "mass_date": "2026-12-24",
+          "language": "Korean",
+          "notes": "Christmas Night Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "11:00",
+          "mass_date": "2026-12-25",
+          "language": "Korean",
+          "notes": "Christmas Day Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "11:00",
+          "mass_date": "2026-12-31",
+          "language": "Korean",
+          "notes": "Year-end Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "11:00",
+          "mass_date": "2027-01-01",
+          "language": "Korean",
+          "notes": "Mary, Mother of God (Holy Day)",
           "cancelled": false
         }
       ],
@@ -24943,9 +25170,59 @@
           "language": null,
           "notes": "Vigil",
           "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-24",
+          "language": "English",
+          "notes": "Christmas Vigil",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "22:00",
+          "mass_date": "2026-12-24",
+          "language": "Polish",
+          "notes": "Christmas Vigil",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": "2026-12-25",
+          "language": "Bilingual",
+          "notes": "Christmas",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-31",
+          "language": "English",
+          "notes": "New Year Vigil",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "09:00",
+          "mass_date": "2027-01-01",
+          "language": "Bilingual",
+          "notes": "New Year's Day",
+          "cancelled": false
         }
       ],
-      "confession": [],
+      "confession": [
+        {
+          "day": "Monday",
+          "start": "17:30",
+          "end": "19:00",
+          "end_next_day": false,
+          "notes": "Last opportunity for Advent confession; English and Polish",
+          "cancelled": false,
+          "mass_date": "2026-12-21"
+        }
+      ],
       "adoration": {
         "is_perpetual": false,
         "times": []

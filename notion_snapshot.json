@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:39:49+00:00",
+  "generated_at": "2026-12-19T19:46:37+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
   "parish_count": 189,
   "parishes": [
@@ -3109,7 +3109,7 @@
     {
       "parish_id": "0509",
       "page_id": "2df29b8f-0e6e-813f-a774-fc6471f0e007",
-      "last_edited_time": "2026-10-02T15:43:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -3133,7 +3133,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": ""
+          "value": "[{\"day\": \"Monday\", \"start_time\": 1830, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"In the cafeteria\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1700, \"end_time\": 1900, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"In the cafeteria\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -3181,7 +3181,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass, in the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass, in the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Parish Center & Cafeteria)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2300, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day (Parish Center/Gym)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -13809,7 +13809,7 @@
     {
       "parish_id": "immaculate-heart-of-mary-cleveland-oh",
       "page_id": "2df29b8f-0e6e-8166-a588-f94f1d80d87a",
-      "last_edited_time": "2026-08-04T20:07:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -13833,7 +13833,7 @@
         },
         "Confessions": {
           "type": "rich_text",
-          "value": ""
+          "value": "[{\"day\": \"Monday\", \"start_time\": 1730, \"end_time\": 1900, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Last opportunity for Advent confession; English and Polish\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Content Fingerprint": {
           "type": "rich_text",
@@ -13881,7 +13881,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil\"}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": \"Polish\", \"notes\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Monday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Wednesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Friday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Saturday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": \"Polish\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": \"English\", \"notes\": \"Christmas Vigil\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": \"Polish\", \"notes\": \"Christmas Vigil\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": \"Bilingual\", \"notes\": \"Christmas\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": \"English\", \"notes\": \"New Year Vigil\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": \"Bilingual\", \"notes\": \"New Year's Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -15842,7 +15842,7 @@
     {
       "parish_id": "sak-cle",
       "page_id": "2df29b8f-0e6e-8154-b85c-ef5c39efad90",
-      "last_edited_time": "2026-08-05T03:09:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -15914,7 +15914,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": \"Korean\", \"notes\": null}, {\"day\": \"Thursday\", \"time\": 1930, \"mass_date\": null, \"language\": \"Korean\", \"notes\": null}, {\"day\": \"Friday\", \"time\": 1930, \"mass_date\": null, \"language\": \"Korean\", \"notes\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": \"Korean\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1930, \"mass_date\": null, \"language\": \"Korean\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1930, \"mass_date\": null, \"language\": \"Korean\", \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2000, \"mass_date\": \"2026-12-24\", \"language\": \"Korean\", \"notes\": \"Christmas Night Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": \"Korean\", \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1100, \"mass_date\": \"2026-12-31\", \"language\": \"Korean\", \"notes\": \"Year-end Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2027-01-01\", \"language\": \"Korean\", \"notes\": \"Mary, Mother of God (Holy Day)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -16698,7 +16698,7 @@
     {
       "parish_id": "sfa-gm",
       "page_id": "2df29b8f-0e6e-810e-bde9-dbf004496439",
-      "last_edited_time": "2026-08-04T20:08:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -16770,7 +16770,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Sunday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": \"Life Teen\"}, {\"day\": \"Monday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Tuesday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Wednesday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Thursday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Friday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Saturday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": \"Life Teen\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 800, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1200, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -17447,7 +17447,7 @@
     {
       "parish_id": "st-anne-rittman-oh",
       "page_id": "3a929b8f-0e6e-8124-97b7-ff7454279e9c",
-      "last_edited_time": "2026-08-05T01:48:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -17519,7 +17519,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1800, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil (only Mass)\"}]"
+          "value": "[]"
         },
         "Name": {
           "type": "title",
@@ -17982,7 +17982,7 @@
     {
       "parish_id": "st-elizabeth-of-hungary-cleveland-oh",
       "page_id": "2df29b8f-0e6e-81cf-aae4-ef161a4d16fd",
-      "last_edited_time": "2026-08-05T01:49:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -18054,7 +18054,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": ""
+          "value": "[{\"day\": \"Thursday\", \"time\": 1700, \"mass_date\": \"2026-12-24\", \"language\": \"English\", \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": \"English\", \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2027-01-01\", \"language\": \"English\", \"notes\": \"Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -18624,7 +18624,7 @@
     {
       "parish_id": "st-mary-lorain-oh",
       "page_id": "2df29b8f-0e6e-811e-bd5d-df80f9eab274",
-      "last_edited_time": "2026-08-04T20:07:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -18696,7 +18696,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil\"}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Sunday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": \"September-June\"}, {\"day\": \"Monday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Tuesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Friday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1900, \"mass_date\": null, \"language\": null, \"notes\": \"September-June\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Monday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 815, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1630, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2100, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1630, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
@@ -19373,7 +19373,7 @@
     {
       "parish_id": "st-peter-cleveland-oh",
       "page_id": "2df29b8f-0e6e-816a-8429-ccdc7d16cbf4",
-      "last_edited_time": "2026-08-04T20:07:00.000Z",
+      "last_edited_time": "2026-12-19T19:45:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -19445,7 +19445,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null}, {\"day\": \"Friday\", \"time\": 1215, \"mass_date\": null, \"language\": null, \"notes\": null}]"
+          "value": "[{\"day\": \"Sunday\", \"time\": 1130, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1215, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Mass in the Night\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"Mary, Mother of God (Holy Day)\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",
