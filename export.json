@@ -1,28 +1,5 @@
 [
   {
-    "name": "",
-    "parish_id": "",
-    "address": null,
-    "city": null,
-    "zip_code": null,
-    "phone": null,
-    "website": null,
-    "latitude": null,
-    "longitude": null,
-    "bulletin_url": null,
-    "timestamp": null,
-    "invite_feedback": false,
-    "schedules": {
-      "mass": [],
-      "confession": [],
-      "adoration": {
-        "is_perpetual": false,
-        "times": []
-      }
-    },
-    "events_summary": null
-  },
-  {
     "name": "Saint Anne",
     "parish_id": "st-anne-rittman-oh",
     "address": "40 S First St",
