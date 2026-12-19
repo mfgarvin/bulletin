@@ -1,6 +1,6 @@
 {
   "note": "Adoration extracted per run and NOT written to Notion (UPDATE_ADORATION = False). Temporary capture for manual review.",
-  "updated_at": "2026-12-19T12:23:15+00:00",
+  "updated_at": "2026-12-19T15:41:23+00:00",
   "parishes": [
     {
       "parish_id": "0036",
@@ -3140,8 +3140,8 @@
       "parish_id": "sc-l",
       "parish_name": "Church of Saint Clare",
       "site_name": "Church of Saint Clare",
-      "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261213.pdf?t=1796920443000",
-      "captured_at": "2026-12-13T02:14:17+00:00",
+      "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261220.pdf?t=1797523495000",
+      "captured_at": "2026-12-19T15:41:20+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3665,9 +3665,9 @@
     {
       "parish_id": "st-vitus-cleveland-oh",
       "parish_name": "Saint Vitus Parish - \u017dupnija Svetega Vida",
-      "site_name": "St. Vitus Church (and The Village Chapel)",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=HvKknvlXpcGt%2BwrpGurplFU6rM0Mv8wpJL4Q3hA%2FMpA%2BHR47fazQeGHOtZcJ9o7l5KePlELQXzOPiK09gyzqfl10L1iOuBKBkkJg0afBf2g%3D",
-      "captured_at": "2026-12-19T11:43:17+00:00",
+      "site_name": "St. Vitus Church",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=%2FrthGEMGDVnyVMHMNNy%2B8HtUjLqWW0ZeR%2FM1X51BdBlNzLcfoacxizlXFlqVxGBvdHOR2iwF60AUrh9cBn8KY3Bi6p0Vn%2FlFsuhb65a0QnA%3D",
+      "captured_at": "2026-12-19T15:41:21+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
