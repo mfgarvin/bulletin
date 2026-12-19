@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:43:00+00:00",
+  "generated_at": "2026-12-19T18:39:49+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
   "parish_count": 189,
   "parishes": [
@@ -12844,6 +12844,113 @@
       }
     },
     {
+      "parish_id": "40750",
+      "page_id": "2df29b8f-0e6e-81f5-9cf7-fbc2a7e4639c",
+      "last_edited_time": "2026-12-19T15:50:00.000Z",
+      "properties": {
+        "Adoration": {
+          "type": "rich_text",
+          "value": "{\"is_perpetual\": false, \"times\": [{\"day\": \"Wednesday\", \"start_time\": 900, \"end_time\": 1300, \"notes\": null}]}"
+        },
+        "Bulletin Group ID": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Bulletin Page URL": {
+          "type": "url",
+          "value": "https://saintclare.net/bulletin"
+        },
+        "Bulletin Publisher": {
+          "type": "select",
+          "value": "eCatholic"
+        },
+        "City": {
+          "type": "rich_text",
+          "value": "Lyndhurst"
+        },
+        "Confessions": {
+          "type": "rich_text",
+          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1200, \"end_time\": 1300, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"During Adoration, or by appointment\", \"cancelled\": false, \"site_label\": null}]"
+        },
+        "Content Fingerprint": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Enable": {
+          "type": "checkbox",
+          "value": true
+        },
+        "Events": {
+          "type": "rich_text",
+          "value": "[{\"name\": \"Decorate the Church\", \"description\": null, \"frequency\": \"one_time\", \"event_date\": \"2026-12-21\", \"day_of_week\": \"Monday\", \"time\": 1730, \"location\": \"(CH)\", \"contact\": null, \"cost\": null}, {\"name\": \"Cenacle\", \"description\": null, \"frequency\": \"one_time\", \"event_date\": \"2026-12-22\", \"day_of_week\": \"Tuesday\", \"time\": 900, \"location\": \"(CH)\", \"contact\": null, \"cost\": null}, {\"name\": \"Annual Lenten Fish Fry (volunteers signup)\", \"description\": \"Fish fry dates listed: February 12, 19, 26 and March 5, 12, 19 (2027).\", \"frequency\": \"other_recurring\", \"event_date\": null, \"day_of_week\": null, \"time\": null, \"location\": null, \"contact\": \"https://saintclare.net/lenten-fish-fry-volunteers\", \"cost\": null}, {\"name\": \"Gift Us SHOES! (Shoe Drive)\", \"description\": \"Bi-annual shoe drive; collecting gently worn, used and new shoes January through Lent.\", \"frequency\": \"other_recurring\", \"event_date\": null, \"day_of_week\": null, \"time\": null, \"location\": null, \"contact\": null, \"cost\": null}, {\"name\": \"Annual Parish Raffle - Bonus Early Bird Drawing\", \"description\": \"First drawing; Corpus Christi Gym.\", \"frequency\": \"one_time\", \"event_date\": \"2027-02-07\", \"day_of_week\": \"Sunday\", \"time\": 1400, \"location\": \"Corpus Christi Gym\", \"contact\": null, \"cost\": null}, {\"name\": \"Annual Parish Raffle - Final Cash Prize Drawing\", \"description\": \"Final cash prize drawing; Corpus Christi Gym.\", \"frequency\": \"one_time\", \"event_date\": \"2027-03-19\", \"day_of_week\": \"Friday\", \"time\": 1845, \"location\": \"Corpus Christi Gym\", \"contact\": null, \"cost\": null}, {\"name\": \"Pray the Rosary & Divine Mercy Chaplet\", \"description\": \"Daily at 7:50 a.m.\", \"frequency\": \"weekly\", \"event_date\": null, \"day_of_week\": null, \"time\": 750, \"location\": null, \"contact\": null, \"cost\": null}]"
+        },
+        "Events Summary": {
+          "type": "rich_text",
+          "value": "St. Clare has church decorating on Monday, December 21 at 5:30 p.m., and a Cenacle gathering on Tuesday, December 22 at 9:00 a.m. On Wednesday, December 23 there is Adoration from 9:00 a.m. to 1:00 p.m., with Confession from 12:00–1:00 p.m. Looking ahead, the parish Lenten Fish Fry season begins in February, and the Annual Parish Raffle drawings are February 7 at 2:00 p.m. and March 19 at 6:45 p.m."
+        },
+        "GPT Logs": {
+          "type": "rich_text",
+          "value": "Downloading from Self-Hosted...\nDownloaded bulletin (14494173 bytes, type=pdf, undated URL)\nCovered week 2026-12-20..2026-12-26 (assumed - undated source) contains Friday (Christmas), Thursday (Christmas Eve); recurring changes on those weekdays are held\nExtracting information...\nFound: 1 sites, 10 masses, 2 confessions, 7 events\n  Site 'Church of Saint Clare': 10 masses, 2 confessions (1 adoration times)\nNotes: Bulletin dated December 20, 2026 (Fourth Sunday of Advent). Parish contact email found in the year-end statements notice (page 4): parishsecretary14@att.net. The Mass intentions list (page 2) includes special Christmas Eve/Day Masses (12/24 and 12/25) extracted as dated one-offs. Weekly Adoration and Confession times are shown in the calendar box (page 2) and the standing Confessions box (page 1); the Saturday and Wednesday confession schedule is treated as recurring. The label “(CH)” appears next to calendar items (page 2) and is transcribed only for those entries."
+        },
+        "GPT Results": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "GPT Timestamp": {
+          "type": "rich_text",
+          "value": "2026-12-19"
+        },
+        "Issue Log": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Issues": {
+          "type": "status",
+          "value": "No Issues"
+        },
+        "Link to latest bulletin": {
+          "type": "url",
+          "value": "https://files.ecatholic.com/40750/bulletins/20261220.pdf?t=1797523495000"
+        },
+        "LonLat": {
+          "type": "rich_text",
+          "value": "-81.4749273,41.5212583"
+        },
+        "Mass Times": {
+          "type": "rich_text",
+          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Nativity of the Lord (Christmas Day)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Nativity of the Lord (Christmas Day)\", \"cancelled\": false, \"site_label\": null}]"
+        },
+        "Name": {
+          "type": "title",
+          "value": "Church of Saint Clare"
+        },
+        "Notes": {
+          "type": "rich_text",
+          "value": "Check this. Might be out of date"
+        },
+        "ParishID": {
+          "type": "rich_text",
+          "value": "40750"
+        },
+        "Phone Number": {
+          "type": "rich_text",
+          "value": "(440) 449-4242"
+        },
+        "Street Address": {
+          "type": "rich_text",
+          "value": "5659 Mayfield Road"
+        },
+        "Website": {
+          "type": "rich_text",
+          "value": "https://saintclare.net"
+        },
+        "Zip Code": {
+          "type": "rich_text",
+          "value": "44124"
+        }
+      }
+    },
+    {
       "parish_id": "5217",
       "page_id": "2df29b8f-0e6e-8170-ba30-e1933a1ecfda",
       "last_edited_time": "2026-12-19T12:17:00.000Z",
@@ -16157,113 +16264,6 @@
         "Zip Code": {
           "type": "rich_text",
           "value": "44103"
-        }
-      }
-    },
-    {
-      "parish_id": "sc-l",
-      "page_id": "2df29b8f-0e6e-81f5-9cf7-fbc2a7e4639c",
-      "last_edited_time": "2026-12-19T15:41:00.000Z",
-      "properties": {
-        "Adoration": {
-          "type": "rich_text",
-          "value": "{\"is_perpetual\": false, \"times\": [{\"day\": \"Wednesday\", \"start_time\": 900, \"end_time\": 1300, \"notes\": null}]}"
-        },
-        "Bulletin Group ID": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Bulletin Page URL": {
-          "type": "url",
-          "value": "https://saintclare.net/bulletin"
-        },
-        "Bulletin Publisher": {
-          "type": "select",
-          "value": "Self-Hosted"
-        },
-        "City": {
-          "type": "rich_text",
-          "value": "Lyndhurst"
-        },
-        "Confessions": {
-          "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"start_time\": 1500, \"end_time\": 1600, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"Or by appointment\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1200, \"end_time\": 1300, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"During Adoration, or by appointment\", \"cancelled\": false, \"site_label\": null}]"
-        },
-        "Content Fingerprint": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Enable": {
-          "type": "checkbox",
-          "value": true
-        },
-        "Events": {
-          "type": "rich_text",
-          "value": "[{\"name\": \"Decorate the Church\", \"description\": null, \"frequency\": \"one_time\", \"event_date\": \"2026-12-21\", \"day_of_week\": \"Monday\", \"time\": 1730, \"location\": \"(CH)\", \"contact\": null, \"cost\": null}, {\"name\": \"Cenacle\", \"description\": null, \"frequency\": \"one_time\", \"event_date\": \"2026-12-22\", \"day_of_week\": \"Tuesday\", \"time\": 900, \"location\": \"(CH)\", \"contact\": null, \"cost\": null}, {\"name\": \"Annual Lenten Fish Fry (volunteers signup)\", \"description\": \"Fish fry dates listed: February 12, 19, 26 and March 5, 12, 19 (2027).\", \"frequency\": \"other_recurring\", \"event_date\": null, \"day_of_week\": null, \"time\": null, \"location\": null, \"contact\": \"https://saintclare.net/lenten-fish-fry-volunteers\", \"cost\": null}, {\"name\": \"Gift Us SHOES! (Shoe Drive)\", \"description\": \"Bi-annual shoe drive; collecting gently worn, used and new shoes January through Lent.\", \"frequency\": \"other_recurring\", \"event_date\": null, \"day_of_week\": null, \"time\": null, \"location\": null, \"contact\": null, \"cost\": null}, {\"name\": \"Annual Parish Raffle - Bonus Early Bird Drawing\", \"description\": \"First drawing; Corpus Christi Gym.\", \"frequency\": \"one_time\", \"event_date\": \"2027-02-07\", \"day_of_week\": \"Sunday\", \"time\": 1400, \"location\": \"Corpus Christi Gym\", \"contact\": null, \"cost\": null}, {\"name\": \"Annual Parish Raffle - Final Cash Prize Drawing\", \"description\": \"Final cash prize drawing; Corpus Christi Gym.\", \"frequency\": \"one_time\", \"event_date\": \"2027-03-19\", \"day_of_week\": \"Friday\", \"time\": 1845, \"location\": \"Corpus Christi Gym\", \"contact\": null, \"cost\": null}, {\"name\": \"Pray the Rosary & Divine Mercy Chaplet\", \"description\": \"Daily at 7:50 a.m.\", \"frequency\": \"weekly\", \"event_date\": null, \"day_of_week\": null, \"time\": 750, \"location\": null, \"contact\": null, \"cost\": null}]"
-        },
-        "Events Summary": {
-          "type": "rich_text",
-          "value": "St. Clare has church decorating on Monday, December 21 at 5:30 p.m., and a Cenacle gathering on Tuesday, December 22 at 9:00 a.m. On Wednesday, December 23 there is Adoration from 9:00 a.m. to 1:00 p.m., with Confession from 12:00–1:00 p.m. Looking ahead, the parish Lenten Fish Fry season begins in February, and the Annual Parish Raffle drawings are February 7 at 2:00 p.m. and March 19 at 6:45 p.m."
-        },
-        "GPT Logs": {
-          "type": "rich_text",
-          "value": "Downloading from Self-Hosted...\nDownloaded bulletin (14494173 bytes, type=pdf, undated URL)\nCovered week 2026-12-20..2026-12-26 (assumed - undated source) contains Friday (Christmas), Thursday (Christmas Eve); recurring changes on those weekdays are held\nExtracting information...\nFound: 1 sites, 10 masses, 2 confessions, 7 events\n  Site 'Church of Saint Clare': 10 masses, 2 confessions (1 adoration times)\nNotes: Bulletin dated December 20, 2026 (Fourth Sunday of Advent). Parish contact email found in the year-end statements notice (page 4): parishsecretary14@att.net. The Mass intentions list (page 2) includes special Christmas Eve/Day Masses (12/24 and 12/25) extracted as dated one-offs. Weekly Adoration and Confession times are shown in the calendar box (page 2) and the standing Confessions box (page 1); the Saturday and Wednesday confession schedule is treated as recurring. The label “(CH)” appears next to calendar items (page 2) and is transcribed only for those entries."
-        },
-        "GPT Results": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "GPT Timestamp": {
-          "type": "rich_text",
-          "value": "2026-12-19"
-        },
-        "Issue Log": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Issues": {
-          "type": "status",
-          "value": "No Issues"
-        },
-        "Link to latest bulletin": {
-          "type": "url",
-          "value": "https://files.ecatholic.com/40750/bulletins/20261220.pdf?t=1797523495000"
-        },
-        "LonLat": {
-          "type": "rich_text",
-          "value": "-81.4749273,41.5212583"
-        },
-        "Mass Times": {
-          "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1200, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"time\": 830, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 900, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Nativity of the Lord (Christmas Day)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1100, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Nativity of the Lord (Christmas Day)\", \"cancelled\": false, \"site_label\": null}]"
-        },
-        "Name": {
-          "type": "title",
-          "value": "Church of Saint Clare"
-        },
-        "Notes": {
-          "type": "rich_text",
-          "value": "Check this. Might be out of date"
-        },
-        "ParishID": {
-          "type": "rich_text",
-          "value": "sc-l"
-        },
-        "Phone Number": {
-          "type": "rich_text",
-          "value": "(440) 449-4242"
-        },
-        "Street Address": {
-          "type": "rich_text",
-          "value": "5659 Mayfield Road"
-        },
-        "Website": {
-          "type": "rich_text",
-          "value": "https://saintclare.net"
-        },
-        "Zip Code": {
-          "type": "rich_text",
-          "value": "44124"
         }
       }
     },
