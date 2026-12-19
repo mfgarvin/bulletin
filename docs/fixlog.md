@@ -52,6 +52,74 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-12-19 (Advent IV; Christmas week) - the first run the home worker started
+
+**The dispatch worked.** The worker ran its own three parishes at 05:00 local,
+then dispatched `gh-actions.yml` at 06:40 local, and the run started at 11:40:02
+UTC. Runtime 44m24s, and the export and issue check chained off it as usual.
+154 parishes, 1 failed (`sc-l`: the page still answers 403), 52 warned. The
+covered week 12-20..12-26 put the holiday hold on Thursday (Christmas Eve) and
+Friday (Christmas): 143 parishes processed a bulletin covering it, and 38 rows
+had a weekday frozen. 66 rows written by `notion_fixes`, then a second pass
+was a no-op. Repairs are in `_TRIAGE_2026_12_19`. The 12-12 block is retired:
+its standing items moved into standing entries (`15918`, `sfds-a` Monday,
+`1101` nursing homes, `5493` Tuesday), and the rest are carried in the new
+block.
+
+**Freshness.** 136 parishes got the 12-20 edition. Ten Actions parishes got
+12-13 because their 12-20 file was not up yet: `st-vitus`, `29676`, `5493`,
+`37345`, `2452`, `40500`, `sa-o`, `30803`, `immat-con-cle`, `15918`. The
+eCatholic ones still answered 403 at 14:30 UTC. On the worker, `ss-c` got
+12-13 as it always does, `st-basil-the-g` got 12-20 and `olp-cle` got 12-13.
+`shc`'s `CurrentBulletin.pdf` is still the 12-13 edition (Last-Modified Dec
+14). Its Christmas schedule came from the parish website instead.
+
+**v2.5.49's first live run** kept 9 monthly slots on 8 rows: First Saturday
+Masses on `0090`, `1101`, `1855` x3 and `st-paul-akron-oh`, `23926`'s First
+Saturday Mass and last-Wednesday confession, and `15918`'s 2nd/4th Saturday
+Spanish Mass (stale edition, so the covered week was 12-13..12-19). It removed
+none in error.
+
+| parish | field | change applied | category | cause | resolution |
+|---|---|---|---|---|---|
+| `1259` | Mass | restored Mon/Tue/Wed 07:15 and 12:00; + dated 12-24 22:00 "Christmas Mass at Night" | noise-drop | LIKELY WRONG WRITE; the masthead prints Mon-Fri 7:15 and 12:00. The noons dropped two weeks running | treadmill |
+| `1259` | Conf | dropped dated 12:30 on Dec 21-23 | fabrication | the Christmas-week extra confessors are 10:30-11:30; 12:30 is printed nowhere | manual |
+| `0085`, `0691`, `saint-agnes-elyria-oh-ola`, `1286`, `1810`, `0674` | Mass | restored Tue/Sat 07:30 Croatian; Sat 08:00; Sat 09:00; Sat 08:30; Wed 09:00; Tue 09:00 | noise-drop | each printed in the listing or masthead. `0674`'s drop reproduced and was still wrong ("TUESDAY MASSES ARE AT 9AM AT OLL UNTIL JANUARY 12"); `1810`'s Christmas-week edition has no weekday Mass, but the 12-13 edition prints Wednesday 9:00 | treadmill |
+| `olg-m` | Conf | restored Sat 09:00 | noise-drop | masthead "Saturday: 9:00am & 3:30-4:15pm" (standing entry) | treadmill |
+| `1236` | Conf | restored weekly Wed 18:00; dropped a dated 12-24 17:30-18:25 | layout-slip | the "Wednesdays of Advent" box, jumbled under a Thursday header | manual |
+| `holy-family-parma-oh` | Conf | weekly Mon/Wed 09:00-10:00 dropped (already dated); dated 12-24 17:00-19:00 dropped | dated-as-recurring | Christmas-week calendar entries; the 12-24 one is Tuesday Dec 22's | manual |
+| `1101`, `1170`, `23926`, `saint-agnes-elyria-oh` | Conf | Christmas-week extras stored weekly made dated or dropped (1101: Mon 11:00/18:30, Wed 10:30/18:30, Thu 08:00; 1170: Mon 09:00; 23926: Mon 16:00, Tue 10:00; St. Agnes: Wed 09:30, which has no standing slot) | dated-as-recurring | v2.5.44 dates them only when the model does | manual |
+| `st-jerome-cleveland-oh` | Conf | weekly Wed 18:30 -> dated 12-23 | dated-as-recurring | "December 23: St. Jerome 6:30pm Confessions" alternates with `0342` | manual |
+| `0131` | Mass | weekly Sun 06:00 -> dated 12-20 "Misa de Aguinaldo"; dropped dated 12-24 and 12-25 18:30 | dated-as-recurring | the pastor's letter: Noche Buena 5 pm and 10 pm, Navidad "una sola misa a las 10 a.m."; the 6:30 pm entries come from the intentions grid's template. The run was right to drop Tue 18:30 | manual |
+| `20822` | Mass | + dated 12-31 16:00 Bilingual | — | never emitted | manual |
+| `20822` | Mass | Wed 18:30 Spanish dropped, Thu held | — | the 12-20 masthead no longer prints "Miércoles, Jueves - 6:30pm" | deferred (12-26) |
+| `1776` | Mass | + dated 12-24 16:30, 12-25 08:30 | — | the partial-retraction hold was right (4 of 5 recurring dropped), but **it held the dated Christmas Masses too** - the second time, after `1687` on 12-05. Writing the new dated entries when the recurring half is held would cover both | manual |
+| `scy-perry`, `scas-e`, `sbar-c` | Mass + Conf | Christmas Masses (and scy-perry's six Advent confessions) added as dated entries | publisher-broken | Webpage rows whose Christmas schedule is an image or a calendar widget the scraper never sees | manual |
+| `sbar-c` | Mass, Conf | dropped Sun 09:00; confessions restated as Sat 15:45-16:15 and First Friday 17:00-17:45 | publisher-broken | the page's text masthead is the old schedule. The bulletin images on the same page say "NEW SCHEDULE OF HOLY MASSES EFFECTIVE NOVEMBER 28/29" and print "9:00 a.m. - NO MASS" | manual (standing entry) |
+| `shc` | Mass | dropped Wed 08:00 / 09:00; + Christmas 12-24 22:00, 12-25 10:00, 01-01 10:00 | cluster-bleed | the Tuesday bleed from the shared listing, now on Wednesday (standing entry widened). Christmas came from shoj.cc because the PDF is still 12-13 | manual |
+| `shc-pat` | Mass | Mon 18:30 -> 08:45 again; dropped Sacred Heart's 12-25 and 01-01 10:00; + 12-24 16:00 | publisher-broken | stale `CurrentBulletin.pdf` (as on 12-12); the Christmas image has two columns | manual |
+| `29676` | Mass | dropped Wed 17:30 | dated-as-recurring | stale 12-13 edition: "Wednesday, December 16 - No Mass"; no snapshot has a Wednesday Mass | manual |
+| `5493` | Mass | dated 12-24 04:00 -> 16:00 | layout-slip | "4:00 pm (Vigil Mass)" AM-flipped. Stale 12-13 edition | manual |
+| `sfds-a` | Mass | Mon 05:30 -> 17:30 | layout-slip | second week running | manual (now standing) |
+| `22544` | Mass | dropped dated 12-24 02:40 | fabrication | printed nowhere | manual |
+| `st-mary-berea-oh` | Mass | Sun 16:00 -> Sat 16:00 vigil | layout-slip | the listing prints the vigil under "Sunday December 20 ... 4:00pm" | manual |
+| `1060` | Mass | dropped Sun 08:30, 12:00 | layout-slip | Christmas Day's times, read across a two-column listing | manual |
+| `st-matthew-akron-oh` | Mass | restored weekly Sat 16:00 | — | emitted only as a dated Dec 26 copy | manual |
+| `bearer-mission` | Mass | dropped Tue 20:00 | fabrication | image masthead: St. Lucy is Sat 6:30 pm and Sun 10:30 am only | manual |
+| `0414` | Mass | dropped dated 12-31 17:30 and the 12-21 Penance Service "Mass" | cluster-bleed | "12/31 Mass at 5:30PM (CHP)" is St. Philomena's (`0414-sp` holds it) | manual |
+| `0882`, `15918` | Mass | dropped Sun 13:00; Wed 18:30 "Teaching Mass" | dated-as-recurring / non-mass-as-mass | both back from the same editions as 12-12 | manual (15918 standing) |
+| `our-lady-of-angels-cleveland-oh` | Mass, Conf | dropped Tue 18:00 (cancelled) and the summer Wed 18:00; + Sun 08:30 / 10:30 confessions | masthead-incomplete | the masthead's "Sunday at 8:30am & 10:30am" confessions have never been extracted | treadmill |
+| `0290` | Conf | Sat 13:30-16:30 -> 15:30-16:30 | layout-slip | image masthead "Saturday \| 3:30pm - 4:30pm" | manual |
+| `23926` | Mass | cleared Thu 07:30 note "No 7:30 a.m. Mass on December 24" | note-defect | a one-week cancellation written into a weekly note | manual |
+| `1687`, `0242`, `1236` | Mass | retired the standing Christmas adds | — | the run extracted them itself, and the adds only merged a second label onto each note ("Christmas Eve Vigil Mass; Christmas Eve") | retired |
+| `immat-con-cle`, `1142`, `1241`, `ss-c`, `26778`, `1485`, `1823`, `29182`, `1759`, `sc-c` | | left as written | — | **the run was right**: IC's "Vigil of the Nativity. Mass at 7:30am"; 1142 and 1241 per their image mastheads; ss-c's "Holy Hour, Confession and Benediction — Wednesdays: 7:00pm"; 26778's extra confessions are at St. Mary's | — |
+
+Next week (12-26, covering Dec 27-Jan 2; Thursday Dec 31 and Friday Jan 1
+held): `1259` prints "Weekdays, Dec. 28-30: No morning Mass or Confessions",
+`20822` Wednesday/Thursday Spanish, retire `37345` and `5493`'s Monday
+confession ("NO Monday evening Confession in January"), and `0875`'s Advent
+Sunday confession after Christmas.
+
 ## 2026-12-12 (Advent III) - the scheduled run fired 15h36 late
 
 **No scheduled run on 12-12 itself.** At 01:37 UTC on 12-13 none of the three
