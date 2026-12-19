@@ -2503,6 +2503,115 @@ _TRIAGE_2026_12_19: dict[str, ManualFix] = {
 _merge_fixes(MANUAL_FIXES, _TRIAGE_2026_12_19)
 
 
+def _dated(day: str, when: str, *times: int, notes: str | None = None,
+           language: str | None = None) -> list[MassTime]:
+    return [MassTime(day=day, time=t, mass_date=when, notes=notes,
+                     language=language) for t in times]
+
+
+# 2026-12-19: Christmas / New Year schedules for the hand-maintained rows
+# (Manual / Unsupported, never scraped), read off each parish's own site by
+# hand. Dated adds retire themselves once their date passes (v2.5.47), so the
+# block can be deleted after Jan 1 - except st-anne, which is standing.
+_HAND_ROWS_CHRISTMAS_2026: dict[str, ManualFix] = {
+    "st-anne-rittman-oh": ManualFix(
+        reason="2026-12-19: no scheduled Masses since 2025-09-01 (stsppc.org "
+        "St. Anne page: 'regularly scheduled Masses will no longer be held at "
+        "St. Anne Church'). STANDING - the row stays until the user decides",
+        drop_masses={("Saturday", 1800)},
+    ),
+    "st-peter-cleveland-oh": ManualFix(
+        reason="2026-12-19: stpetercleveland.org Christmas schedule 2026-2027 "
+        "(no Christmas Day or Jan 1 Mass listed)",
+        add_masses=_dated("Thursday", "2026-12-24", 1600,
+                          notes="Christmas Mass in the Night")
+        + _dated("Thursday", "2026-12-31", 1600,
+                 notes="Mary, Mother of God (Holy Day)"),
+    ),
+    "st-mary-lorain-oh": ManualFix(
+        reason="2026-12-19: lorainstmarychurch.org 'Holiday Mass Schedule' "
+        "(page edited 2026-12-18)",
+        add_masses=_dated("Thursday", "2026-12-24", 1630, 2100,
+                          notes="Christmas Eve")
+        + _dated("Friday", "2026-12-25", 1000, notes="Christmas Day")
+        + _dated("Thursday", "2026-12-31", 1630, notes="New Year's Eve")
+        + _dated("Friday", "2027-01-01", 1000, notes="New Year's Day"),
+    ),
+    "st-elizabeth-of-hungary-cleveland-oh": ManualFix(
+        reason="2026-12-19: stelizabethcleveland.org Dec 13 2026 post, 'Mass "
+        "schedule for Christmas - New Year'; St. Emeric's lines left off",
+        add_masses=_dated("Thursday", "2026-12-24", 1700, notes="Christmas Eve",
+                          language="English")
+        + _dated("Friday", "2026-12-25", 900, notes="Christmas Day",
+                 language="English")
+        + _dated("Friday", "2027-01-01", 900, notes="Mary, Mother of God",
+                 language="English"),
+    ),
+    "immaculate-heart-of-mary-cleveland-oh": ManualFix(
+        reason="2026-12-19: immaculateheartchurch.org/events.html Christmas "
+        "table (IHM column; St. Barbara's lines left off)",
+        add_masses=_dated("Thursday", "2026-12-24", 1600,
+                          notes="Christmas Vigil", language="English")
+        + _dated("Thursday", "2026-12-24", 2200, notes="Christmas Vigil",
+                 language="Polish")
+        + _dated("Friday", "2026-12-25", 900, notes="Christmas",
+                 language="Bilingual")
+        + _dated("Thursday", "2026-12-31", 1600, notes="New Year Vigil",
+                 language="English")
+        + _dated("Friday", "2027-01-01", 900, notes="New Year's Day",
+                 language="Bilingual"),
+        confession_times=[ConfessionTime(
+            day="Monday", start_time=1730, end_time=1900,
+            mass_date="2026-12-21",
+            notes="Last opportunity for Advent confession; English and Polish",
+        )],
+    ),
+    "0509": ManualFix(
+        reason="2026-12-19: 'Christmas Season Mass Schedule 2026' graphic and "
+        "the 12/20 bulletin. Jan 1 10:30 left off: the graphic and the 12/13 "
+        "bulletin disagree (10:30 here v 10:00 at OLG)",
+        add_masses=_dated("Thursday", "2026-12-24", 1600,
+                          notes="Christmas Eve (Parish Center & Cafeteria)")
+        + _dated("Thursday", "2026-12-24", 1800, 2300,
+                 notes="Christmas Eve (Parish Center)")
+        + _dated("Friday", "2026-12-25", 830, 1030,
+                 notes="Christmas Day (Parish Center)")
+        + _dated("Thursday", "2026-12-31", 1600, notes="New Year's Eve")
+        + _dated("Friday", "2027-01-01", 830,
+                 notes="New Year's Day (Parish Center/Gym)"),
+        confession_times=[
+            ConfessionTime(day="Monday", start_time=1830, end_time=2030,
+                           mass_date="2026-12-21", notes="In the cafeteria"),
+            ConfessionTime(day="Wednesday", start_time=1700, end_time=1900,
+                           mass_date="2026-12-23", notes="In the cafeteria"),
+        ],
+    ),
+    "sak-cle": ManualFix(
+        reason="2026-12-19: Dec 13 2026 bulletin (clekcc.org). Dec 31 is "
+        "printed 오전 11시 (11 AM) - published as printed",
+        add_masses=_dated("Thursday", "2026-12-24", 2000,
+                          notes="Christmas Night Mass", language="Korean")
+        + _dated("Friday", "2026-12-25", 1100, notes="Christmas Day Mass",
+                 language="Korean")
+        + _dated("Thursday", "2026-12-31", 1100, notes="Year-end Mass",
+                 language="Korean")
+        + _dated("Friday", "2027-01-01", 1100,
+                 notes="Mary, Mother of God (Holy Day)", language="Korean"),
+    ),
+    "sfa-gm": ManualFix(
+        reason="2026-12-19: UNCONFIRMED for 2026 - the 'Christmas Mass Times' "
+        "graphic posted 2026-12-16 prints 2025's weekdays ('Wednesday, "
+        "December 24') and matches the 2025-12-21 bulletin exactly. User to "
+        "check against the bulletin. Jan 1 not added (2025 source only)",
+        add_masses=_dated("Thursday", "2026-12-24", 1600, 1800, 2200,
+                          notes="Christmas Eve")
+        + _dated("Friday", "2026-12-25", 800, 1000, 1200,
+                 notes="Christmas Day"),
+    ),
+}
+_merge_fixes(MANUAL_FIXES, _HAND_ROWS_CHRISTMAS_2026)
+
+
 def _to_site(parish: FullParishData) -> SiteInfo:
     """Rebuild the typed schedule objects from the JSON stored in Notion.
 
