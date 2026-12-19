@@ -798,6 +798,23 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.50 (2026-12-19) - New Year's Day replaces the day's weekly Masses
+
+`REPLACING_HOLIDAYS` gains "Mary, Mother of God" (Jan 1), the v2.5.41 rule:
+a parish's dated Masses that day mark its weekly Masses at other times that
+weekday as `cancelled` in `export.json` (`cancelled_on` for the mapboard), for
+the export's own week only. The app does nothing special on Jan 1, so
+without this it offers the ordinary Friday daily Mass beside the Holy Day
+Masses. Of the 9 cached 12-20 bulletins that print a New Year's Day schedule, all 9 list only
+the Holy Day Masses, and two say so ("No Evening Mass", `40500`; "There is no
+6:30 pm Mass this day", `5493`). Projected on today's data, the 12-26 export
+marks 86 slots on 72 rows; this week's export is byte-identical.
+
+Christmas is not added (user decision 12-19): the app already displaces the
+weekly Masses on Dec 25, with a stricter test (a dated Christmas *morning*
+Mass), so it would only have reached the mapboard. Dec 8 stays out for the
+original reason.
+
 ### v2.5.49 (2026-12-13) - A monthly slot survives the weeks it does not happen
 
 A First Friday Mass is absent from three bulletins in four, the write is

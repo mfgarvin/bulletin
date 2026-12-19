@@ -267,15 +267,26 @@ def holy_day_of_dated_mass(when: date, time: int) -> str | None:
 # Mass that happens still sees the holiday Mass, while someone sent to one that
 # doesn't finds a locked church.
 #
-# Deliberately NOT the Holy Days. On Dec 8 or Jan 1 a parish often keeps its
-# daily Mass and adds more without reprinting the daily time among the Holy
-# Day Masses - so the rule would see a dated Mass at another time and cancel a
-# Mass that is happening. (Until v2.5.46 the sanitizer also dropped a dated
-# copy at the daily time as a restatement; Holy Days are now exempt, which
-# narrows this objection but does not remove it.)
+# Not the Holy Days in general. On Dec 8 a parish often keeps its daily Mass
+# and adds more without reprinting the daily time among the Holy Day Masses -
+# so the rule would see a dated Mass at another time and cancel a Mass that is
+# happening. (Until v2.5.46 the sanitizer also dropped a dated copy at the
+# daily time as a restatement; Holy Days are now exempt, which narrows this
+# objection but does not remove it.)
+#
+# Jan 1 is the exception, because it is a civil holiday as well (added
+# 2026-12-19). In the 9 cached 12-20 bulletins that print a New Year's Day
+# schedule, all 9 list only the Holy Day Masses - "8:30 a.m. / 11:15 a.m. / No
+# Evening Mass" (40500), "8:30 am and 10:30 am Masses ... There is no 6:30 pm
+# Mass this day" (5493) - and none keeps its daily time. Christmas is left out
+# on purpose: the app already displaces the weekly Masses on Dec 25, and with a
+# stricter test (a dated Christmas MORNING Mass), so adding it here would only
+# reach the mapboard.
 # The other civil holidays (Labor Day, Memorial Day, July 4) are the same shape
 # as Thanksgiving and are candidates once a run has been measured.
-REPLACING_HOLIDAYS: frozenset[str] = frozenset({"Thanksgiving"})
+REPLACING_HOLIDAYS: frozenset[str] = frozenset(
+    {"Thanksgiving", "Mary, Mother of God"}
+)
 
 # (ParishID, date) pairs where the bulletin shows the standing Masses kept
 # beside the holiday one, so the rule must not cancel them. Keyed by date so an
