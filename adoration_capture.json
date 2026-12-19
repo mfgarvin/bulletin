@@ -1,6 +1,6 @@
 {
   "note": "Adoration extracted per run and NOT written to Notion (UPDATE_ADORATION = False). Temporary capture for manual review.",
-  "updated_at": "2026-12-19T15:41:23+00:00",
+  "updated_at": "2026-12-19T21:07:10+00:00",
   "parishes": [
     {
       "parish_id": "0036",
@@ -3405,6 +3405,90 @@
             "end_time": null,
             "end_next_day": false,
             "notes": null,
+            "cancelled": false,
+            "site_label": null
+          }
+        ]
+      }
+    },
+    {
+      "parish_id": "st-barnabas-roman-catholic-parish-northfield-oh",
+      "parish_name": "Saint Barnabas",
+      "site_name": "Saint Barnabas Catholic Parish",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=z4ejBWC5c2936dlrqx03ZezLCPaJL7OXd1tv7YSibM%2FmUwaXBD72nsGFUWDwzrK4qYhRVqzLZMxOA7C%2FyYiaiICbeBGSlxD7QzZdwfVtsb0%3D",
+      "captured_at": "2026-12-19T21:07:08+00:00",
+      "adoration": {
+        "is_perpetual": false,
+        "times": [
+          {
+            "day": "Monday",
+            "start_time": 900,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Tuesday",
+            "start_time": 900,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Wednesday",
+            "start_time": 900,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Thursday",
+            "start_time": 900,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Friday",
+            "start_time": 900,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Saturday",
+            "start_time": 900,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Sunday",
+            "start_time": 1200,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Thursday",
+            "start_time": 1900,
+            "end_time": 2000,
+            "end_next_day": false,
+            "notes": "Blue Army Rosary and Divine Mercy Chaplet (Adoration Chapel)",
             "cancelled": false,
             "site_label": null
           }
