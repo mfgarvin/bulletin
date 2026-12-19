@@ -1,5 +1,28 @@
 [
   {
+    "name": "",
+    "parish_id": "",
+    "address": null,
+    "city": null,
+    "zip_code": null,
+    "phone": null,
+    "website": null,
+    "latitude": null,
+    "longitude": null,
+    "bulletin_url": null,
+    "timestamp": null,
+    "invite_feedback": false,
+    "schedules": {
+      "mass": [],
+      "confession": [],
+      "adoration": {
+        "is_perpetual": false,
+        "times": []
+      }
+    },
+    "events_summary": null
+  },
+  {
     "name": "Saint Anne",
     "parish_id": "st-anne-rittman-oh",
     "address": "40 S First St",
@@ -18227,7 +18250,7 @@
   },
   {
     "name": "Saint Barnabas",
-    "parish_id": "0509",
+    "parish_id": "st-barnabas-roman-catholic-parish-northfield-oh",
     "address": "9451 Brandywine Road",
     "city": "Northfield",
     "zip_code": "44067",
@@ -18235,9 +18258,9 @@
     "website": "https://www.stbarnabasfamily.org/",
     "latitude": 41.3112067,
     "longitude": -81.5378666,
-    "bulletin_url": null,
-    "timestamp": null,
-    "invite_feedback": true,
+    "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=z4ejBWC5c2936dlrqx03ZezLCPaJL7OXd1tv7YSibM%2FmUwaXBD72nsGFUWDwzrK4qYhRVqzLZMxOA7C%2FyYiaiICbeBGSlxD7QzZdwfVtsb0%3D",
+    "timestamp": "2026-12-19",
+    "invite_feedback": false,
     "schedules": {
       "mass": [
         {
@@ -18245,7 +18268,7 @@
           "start": "08:00",
           "mass_date": null,
           "language": null,
-          "notes": "In the gym",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -18253,7 +18276,7 @@
           "start": "09:30",
           "mass_date": null,
           "language": null,
-          "notes": "In the gym",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -18261,7 +18284,7 @@
           "start": "11:00",
           "mass_date": null,
           "language": null,
-          "notes": "In the gym",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -18269,7 +18292,7 @@
           "start": "17:30",
           "mass_date": null,
           "language": null,
-          "notes": "In the gym",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -18277,7 +18300,7 @@
           "start": "16:30",
           "mass_date": null,
           "language": null,
-          "notes": "Vigil Mass, in the gym",
+          "notes": null,
           "cancelled": false
         },
         {
@@ -18285,7 +18308,7 @@
           "start": "16:00",
           "mass_date": "2026-12-24",
           "language": null,
-          "notes": "Christmas Eve (Parish Center & Cafeteria)",
+          "notes": "Christmas Eve Mass (Gym); Christmas Eve Mass (Cafeteria)",
           "cancelled": false
         },
         {
@@ -18293,7 +18316,7 @@
           "start": "18:00",
           "mass_date": "2026-12-24",
           "language": null,
-          "notes": "Christmas Eve (Parish Center)",
+          "notes": "Christmas Eve Mass (Gym)",
           "cancelled": false
         },
         {
@@ -18301,7 +18324,7 @@
           "start": "23:00",
           "mass_date": "2026-12-24",
           "language": null,
-          "notes": "Christmas Eve (Parish Center)",
+          "notes": "Christmas Eve Mass (Gym)",
           "cancelled": false
         },
         {
@@ -18309,7 +18332,7 @@
           "start": "08:30",
           "mass_date": "2026-12-25",
           "language": null,
-          "notes": "Christmas Day (Parish Center)",
+          "notes": "Christmas Day Mass (Gym)",
           "cancelled": false
         },
         {
@@ -18317,7 +18340,7 @@
           "start": "10:30",
           "mass_date": "2026-12-25",
           "language": null,
-          "notes": "Christmas Day (Parish Center)",
+          "notes": "Christmas Day Mass (Gym)",
           "cancelled": false
         },
         {
@@ -18340,10 +18363,28 @@
       "confession": [
         {
           "day": "Monday",
+          "start": "19:00",
+          "end": "19:45",
+          "end_next_day": false,
+          "notes": null,
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Saturday",
+          "start": "15:30",
+          "end": "16:15",
+          "end_next_day": false,
+          "notes": "or by appointment",
+          "cancelled": false,
+          "mass_date": null
+        },
+        {
+          "day": "Monday",
           "start": "18:30",
           "end": "20:30",
           "end_next_day": false,
-          "notes": "In the cafeteria",
+          "notes": "Extra confessions (Cafeteria)",
           "cancelled": false,
           "mass_date": "2026-12-21"
         },
@@ -18352,7 +18393,7 @@
           "start": "17:00",
           "end": "19:00",
           "end_next_day": false,
-          "notes": "In the cafeteria",
+          "notes": "Extra confessions (Cafeteria)",
           "cancelled": false,
           "mass_date": "2026-12-23"
         }
@@ -18362,7 +18403,7 @@
         "times": []
       }
     },
-    "events_summary": null
+    "events_summary": "Christmas Eve Masses are on Wednesday, December 24 at 4:00 PM (Parish Center/Cafeteria), 6:00 PM, and 11:00 PM, with Christmas Day Masses on December 25 at 8:30 AM and 10:30 AM. Extra confessions are offered Monday, December 21 from 6:30–8:30 PM and Wednesday, December 23 from 5:00–7:00 PM (both in the cafeteria). Looking ahead, Donut & Welcome Sunday is Sunday, January 3 from 9:00 AM–12:00 PM in the cafeteria, and the Women’s Silent Retreat is January 8–10 in Chardon."
   },
   {
     "name": "Saint Barbara",

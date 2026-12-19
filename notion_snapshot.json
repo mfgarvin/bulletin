@@ -1,8 +1,115 @@
 {
-  "generated_at": "2026-12-19T19:46:37+00:00",
+  "generated_at": "2026-12-19T21:26:43+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
-  "parish_count": 189,
+  "parish_count": 190,
   "parishes": [
+    {
+      "parish_id": "",
+      "page_id": "43b29b8f-0e6e-80be-adf0-e12b3d5ef590",
+      "last_edited_time": "2026-12-19T21:23:00.000Z",
+      "properties": {
+        "Adoration": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Bulletin Group ID": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Bulletin Page URL": {
+          "type": "url",
+          "value": ""
+        },
+        "Bulletin Publisher": {
+          "type": "select",
+          "value": ""
+        },
+        "City": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Confessions": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Content Fingerprint": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Enable": {
+          "type": "checkbox",
+          "value": false
+        },
+        "Events": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Events Summary": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "GPT Logs": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "GPT Results": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "GPT Timestamp": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Issue Log": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Issues": {
+          "type": "status",
+          "value": "Pending"
+        },
+        "Link to latest bulletin": {
+          "type": "url",
+          "value": ""
+        },
+        "LonLat": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Mass Times": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Name": {
+          "type": "title",
+          "value": ""
+        },
+        "Notes": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "ParishID": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Phone Number": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Street Address": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Website": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Zip Code": {
+          "type": "rich_text",
+          "value": ""
+        }
+      }
+    },
     {
       "parish_id": "0036",
       "page_id": "2df29b8f-0e6e-8124-a4ba-fcd0ca4cf1ac",
@@ -3103,113 +3210,6 @@
         "Zip Code": {
           "type": "rich_text",
           "value": "44112"
-        }
-      }
-    },
-    {
-      "parish_id": "0509",
-      "page_id": "2df29b8f-0e6e-813f-a774-fc6471f0e007",
-      "last_edited_time": "2026-12-19T19:45:00.000Z",
-      "properties": {
-        "Adoration": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Bulletin Group ID": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Bulletin Page URL": {
-          "type": "url",
-          "value": "https://www.stbarnabasfamily.org/welcome/bulletin.cfm"
-        },
-        "Bulletin Publisher": {
-          "type": "select",
-          "value": "Webpage"
-        },
-        "City": {
-          "type": "rich_text",
-          "value": "Northfield"
-        },
-        "Confessions": {
-          "type": "rich_text",
-          "value": "[{\"day\": \"Monday\", \"start_time\": 1830, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"In the cafeteria\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1700, \"end_time\": 1900, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"In the cafeteria\", \"cancelled\": false, \"site_label\": null}]"
-        },
-        "Content Fingerprint": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Enable": {
-          "type": "checkbox",
-          "value": false
-        },
-        "Events": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Events Summary": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "GPT Logs": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "GPT Results": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "GPT Timestamp": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "Issue Log": {
-          "type": "rich_text",
-          "value": "[2026-08-04] Mass times, phone from Cleveland diocesan directory (CleCatDirTrimmed.pdf). Directory lists no confession times."
-        },
-        "Issues": {
-          "type": "status",
-          "value": "Unsupported"
-        },
-        "Link to latest bulletin": {
-          "type": "url",
-          "value": ""
-        },
-        "LonLat": {
-          "type": "rich_text",
-          "value": "-81.5378666,41.3112067"
-        },
-        "Mass Times": {
-          "type": "rich_text",
-          "value": "[{\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass, in the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": \"In the gym\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Parish Center & Cafeteria)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2300, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day (Parish Center)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day (Parish Center/Gym)\", \"cancelled\": false, \"site_label\": null}]"
-        },
-        "Name": {
-          "type": "title",
-          "value": "Saint Barnabas"
-        },
-        "Notes": {
-          "type": "rich_text",
-          "value": ""
-        },
-        "ParishID": {
-          "type": "rich_text",
-          "value": "0509"
-        },
-        "Phone Number": {
-          "type": "rich_text",
-          "value": "(330) 467-7959"
-        },
-        "Street Address": {
-          "type": "rich_text",
-          "value": "9451 Brandywine Road"
-        },
-        "Website": {
-          "type": "rich_text",
-          "value": "https://www.stbarnabasfamily.org/"
-        },
-        "Zip Code": {
-          "type": "rich_text",
-          "value": "44067"
         }
       }
     },
@@ -17655,6 +17655,113 @@
         "Zip Code": {
           "type": "rich_text",
           "value": "44310"
+        }
+      }
+    },
+    {
+      "parish_id": "st-barnabas-roman-catholic-parish-northfield-oh",
+      "page_id": "2df29b8f-0e6e-813f-a774-fc6471f0e007",
+      "last_edited_time": "2026-12-19T21:24:00.000Z",
+      "properties": {
+        "Adoration": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Bulletin Group ID": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Bulletin Page URL": {
+          "type": "url",
+          "value": "https://www.stbarnabasfamily.org/welcome/bulletin.cfm"
+        },
+        "Bulletin Publisher": {
+          "type": "select",
+          "value": "Discover Mass"
+        },
+        "City": {
+          "type": "rich_text",
+          "value": "Northfield"
+        },
+        "Confessions": {
+          "type": "rich_text",
+          "value": "[{\"day\": \"Monday\", \"start_time\": 1900, \"end_time\": 1945, \"end_next_day\": false, \"mass_date\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"*Rectory Room 1\"}, {\"day\": \"Saturday\", \"start_time\": 1530, \"end_time\": 1615, \"end_next_day\": false, \"mass_date\": null, \"notes\": \"or by appointment\", \"cancelled\": false, \"site_label\": \"*Gym\"}, {\"day\": \"Monday\", \"start_time\": 1830, \"end_time\": 2030, \"end_next_day\": false, \"mass_date\": \"2026-12-21\", \"notes\": \"Extra confessions (Cafeteria)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 1700, \"end_time\": 1900, \"end_next_day\": false, \"mass_date\": \"2026-12-23\", \"notes\": \"Extra confessions (Cafeteria)\", \"cancelled\": false, \"site_label\": null}]"
+        },
+        "Content Fingerprint": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "Enable": {
+          "type": "checkbox",
+          "value": true
+        },
+        "Events": {
+          "type": "rich_text",
+          "value": "[{\"name\": \"Angel Scholarship Fund (designate St. Barnabas Catholic School)\", \"description\": \"Contribute through April 15, 2027 for the 2026 tax year; giving by December 31 helps the school plan tuition assistance.\", \"frequency\": \"one_time\", \"event_date\": null, \"day_of_week\": null, \"time\": null, \"location\": null, \"contact\": null, \"cost\": null}, {\"name\": \"Epiphany Kits\", \"description\": \"Epiphany blessing kits available after all Masses.\", \"frequency\": \"one_time\", \"event_date\": \"2027-01-03\", \"day_of_week\": \"Sunday\", \"time\": null, \"location\": \"Atrium\", \"contact\": null, \"cost\": null}, {\"name\": \"Epiphany Kits\", \"description\": \"Epiphany blessing kits available after all Masses.\", \"frequency\": \"one_time\", \"event_date\": \"2027-01-04\", \"day_of_week\": \"Monday\", \"time\": null, \"location\": \"Atrium\", \"contact\": null, \"cost\": null}, {\"name\": \"Donut & Welcome Sunday\", \"description\": \"Donuts, coffee, fellowship; meet the Welcome Committee.\", \"frequency\": \"one_time\", \"event_date\": \"2027-01-03\", \"day_of_week\": \"Sunday\", \"time\": 900, \"location\": \"Cafeteria\", \"contact\": null, \"cost\": null}, {\"name\": \"St. Barnabas Women\\u2019s Silent Retreat\", \"description\": \"Silent retreat at Bethany Retreat Center (Chardon); space limited to 23 women (7 spots available).\", \"frequency\": \"one_time\", \"event_date\": \"2027-01-08\", \"day_of_week\": \"Friday\", \"time\": null, \"location\": \"Bethany Retreat Center, Chardon\", \"contact\": \"Lindsay Fullerman: lfullerman@barnabasohio.org\", \"cost\": \"$30\"}, {\"name\": \"50+ Group gathering (next meeting)\", \"description\": \"Group will not meet in December or January; next gathering Friday, February 12, 2027.\", \"frequency\": \"one_time\", \"event_date\": \"2027-02-12\", \"day_of_week\": \"Friday\", \"time\": null, \"location\": null, \"contact\": null, \"cost\": null}]"
+        },
+        "Events Summary": {
+          "type": "rich_text",
+          "value": "Christmas Eve Masses are on Wednesday, December 24 at 4:00 PM (Parish Center/Cafeteria), 6:00 PM, and 11:00 PM, with Christmas Day Masses on December 25 at 8:30 AM and 10:30 AM. Extra confessions are offered Monday, December 21 from 6:30–8:30 PM and Wednesday, December 23 from 5:00–7:00 PM (both in the cafeteria). Looking ahead, Donut & Welcome Sunday is Sunday, January 3 from 9:00 AM–12:00 PM in the cafeteria, and the Women’s Silent Retreat is January 8–10 in Chardon."
+        },
+        "GPT Logs": {
+          "type": "rich_text",
+          "value": "Downloading from Discover Mass...\nDownloaded bulletin (2888175 bytes, type=pdf, dated 2026-12-20)\nCovered week 2026-12-20..2026-12-26 contains Friday (Christmas), Thursday (Christmas Eve); recurring changes on those weekdays are held\nExtracting information...\nSanitized: mass: merged duplicate Thursday 1600 entry\nWARNING: Confessions changed vs stored: added Monday 1900, added Saturday 1530 (not printed in bulletin - suspicious) [reproduced on a second extraction]\nFound: 1 sites, 12 masses, 4 confessions, 6 events\n  Site 'Saint Barnabas Catholic Parish': 12 masses, 4 confessions (8 adoration times)\nNotes: Only one physical parish address is provided (9451 Brandywine Rd, Northfield, OH 44067). Mass and confession listings include location tags like “*Gym,” “*OLG,” and “*Rectory Room 1”; OLG appears to be a separate worship site (Our Lady of Guadalupe Church) but no address for OLG is given in this bulletin, so it was not created as a separate site and those OLG-tagged Mass/confession times were not assigned to a separate location entry. The bulletin contains a graphic for the Solemnity of Mary (Dec 31/Jan 1) indicating a Vigil Mass at 4:00 PM (Parish Center/Gym) and Jan 1 Masses at 8:30 AM (Parish Center/Gym) and 10:00 AM (OLG); however, only the vigil date/time was clearly legible in parsed text, and the Jan 1 times at the parish site were not fully supported by the parsed text block, so they were omitted to avoid guessing. Adoration chapel hours are listed as regular weekly hours, but the bulletin also states holiday closures (Dec 23–27; Dec 31–Jan 3) which were treated as a temporary cancellation note rather than changing the standing schedule.\nDated Masses: carried 2 dated Masses this bulletin did not reprint: ['2026-12-31 1600', '2027-01-01 0830']"
+        },
+        "GPT Results": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "GPT Timestamp": {
+          "type": "rich_text",
+          "value": "2026-12-19"
+        },
+        "Issue Log": {
+          "type": "rich_text",
+          "value": "WARNING: Confessions changed vs stored: added Monday 1900, added Saturday 1530 (not printed in bulletin - suspicious) [reproduced on a second extraction]"
+        },
+        "Issues": {
+          "type": "status",
+          "value": "No Issues"
+        },
+        "Link to latest bulletin": {
+          "type": "url",
+          "value": "https://bulletins.discovermass.com/download.php?bulletin=z4ejBWC5c2936dlrqx03ZezLCPaJL7OXd1tv7YSibM%2FmUwaXBD72nsGFUWDwzrK4qYhRVqzLZMxOA7C%2FyYiaiICbeBGSlxD7QzZdwfVtsb0%3D"
+        },
+        "LonLat": {
+          "type": "rich_text",
+          "value": "-81.5378666,41.3112067"
+        },
+        "Mass Times": {
+          "type": "rich_text",
+          "value": "[{\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass (Gym); Christmas Eve Mass (Cafeteria)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1800, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass (Gym)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2300, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass (Gym)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass (Gym)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1030, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass (Gym)\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Saturday\", \"time\": 1630, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"*Gym\"}, {\"day\": \"Sunday\", \"time\": 800, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"*Gym\"}, {\"day\": \"Sunday\", \"time\": 930, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"*Gym\"}, {\"day\": \"Sunday\", \"time\": 1100, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"*Gym\"}, {\"day\": \"Sunday\", \"time\": 1730, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": \"*Gym\"}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-31\", \"language\": null, \"notes\": \"New Year's Eve\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 830, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"New Year's Day (Parish Center/Gym)\", \"cancelled\": false, \"site_label\": null}]"
+        },
+        "Name": {
+          "type": "title",
+          "value": "Saint Barnabas"
+        },
+        "Notes": {
+          "type": "rich_text",
+          "value": ""
+        },
+        "ParishID": {
+          "type": "rich_text",
+          "value": "st-barnabas-roman-catholic-parish-northfield-oh"
+        },
+        "Phone Number": {
+          "type": "rich_text",
+          "value": "(330) 467-7959"
+        },
+        "Street Address": {
+          "type": "rich_text",
+          "value": "9451 Brandywine Road"
+        },
+        "Website": {
+          "type": "rich_text",
+          "value": "https://www.stbarnabasfamily.org/"
+        },
+        "Zip Code": {
+          "type": "rich_text",
+          "value": "44067"
         }
       }
     },
