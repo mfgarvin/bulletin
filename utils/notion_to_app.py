@@ -18,12 +18,12 @@ from typing import Any
 from notion_client import AsyncClient
 
 try:
-    from .notion_to_json import FullParishData, fetch_all_parishes
+    from .notion_to_json import FullParishData, exportable, fetch_all_parishes
     from .monthly_recurrence import derive_ordinal
     from .bulletin_week import run_week
     from .holidays import replaced_by_holiday_mass
 except ImportError:
-    from notion_to_json import FullParishData, fetch_all_parishes
+    from notion_to_json import FullParishData, exportable, fetch_all_parishes
     from monthly_recurrence import derive_ordinal
     from bulletin_week import run_week
     from holidays import replaced_by_holiday_mass
@@ -308,7 +308,7 @@ async def main() -> str:
     database_id = os.environ["PARISH_DB_ID"]
     client = AsyncClient(auth=api_key)
 
-    parishes = await fetch_all_parishes(client, database_id)
+    parishes = exportable(await fetch_all_parishes(client, database_id))
     today = date.today().isoformat()
     export_data = [format_parish_for_app(p, today) for p in parishes]
 

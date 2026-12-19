@@ -71,6 +71,27 @@ async def fetch_all_parishes(client: AsyncClient, database_id: str) -> list[Full
     return parishes
 
 
+def exportable(parishes: list[FullParishData]) -> list[FullParishData]:
+    """Leave out rows with no ParishID, which are not parishes.
+
+    A page created by accident in the database (2026-12-19: a blank page,
+    only its default `Issues` set, made while a row was being edited) would
+    otherwise reach the app as a nameless parish with `parish_id: ""` and the
+    mapboard as a numbered entry. The raw snapshot keeps every row; only the
+    two consumer exports filter.
+    """
+    kept = []
+    for p in parishes:
+        if (p.parish_id or "").strip():
+            kept.append(p)
+        else:
+            logger.warning(
+                "Skipping Notion page %s: no ParishID (name %r)",
+                p.notion_id, p.name,
+            )
+    return kept
+
+
 def _get_property(row: dict, name: str) -> Any:
     """Extract a property value from a Notion row."""
     prop = row["properties"].get(name)
@@ -413,7 +434,7 @@ async def main() -> str:
     database_id = os.environ["PARISH_DB_ID"]
     client = AsyncClient(auth=api_key)
 
-    parishes = await fetch_all_parishes(client, database_id)
+    parishes = exportable(await fetch_all_parishes(client, database_id))
 
     # Export as dict keyed by NotionID
     today = date.today().isoformat()
