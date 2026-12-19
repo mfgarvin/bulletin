@@ -846,26 +846,6 @@ MANUAL_FIXES: dict[str, ManualFix] = {
                           notes="Until the 4:30 pm Vigil Mass"),
         ],
     ),
-    "0509": ManualFix(
-        reason="app feedback 2026-10-02 (hand-maintained row; Unsupported). "
-        "Weekend: Saturday 4:30 pm; Sunday 8:00, 9:30, 11:00 am and 5:30 pm, "
-        "in the gym. Weekday Masses are at Our Lady of Guadalupe, Macedonia, "
-        "whose own row (olg-m) already publishes them - left here, they "
-        "advertised six weekday Masses at the Northfield address",
-        drop_masses={
-            ("Sunday", 830), ("Sunday", 1030),
-            ("Monday", 830), ("Tuesday", 830), ("Wednesday", 700),
-            ("Thursday", 700), ("Friday", 830), ("Saturday", 830),
-        },
-        add_masses=[
-            MassTime(day="Sunday", time=t, notes="In the gym")
-            for t in (800, 930, 1100)
-        ],
-        mass_note_fixes={
-            ("Sunday", 1730): "In the gym",
-            ("Saturday", 1630): "Vigil Mass, in the gym",
-        },
-    ),
     # 0069 / 1548: NOT week-specific after all. First written for the
     # convocation week, but the 2026-10-10 run flagged the same three slots off
     # the same masthead, which both parishes print every week:
@@ -2566,25 +2546,16 @@ _HAND_ROWS_CHRISTMAS_2026: dict[str, ManualFix] = {
             notes="Last opportunity for Advent confession; English and Polish",
         )],
     ),
-    "0509": ManualFix(
-        reason="2026-12-19: 'Christmas Season Mass Schedule 2026' graphic and "
-        "the 12/20 bulletin. Jan 1 10:30 left off: the graphic and the 12/13 "
-        "bulletin disagree (10:30 here v 10:00 at OLG)",
-        add_masses=_dated("Thursday", "2026-12-24", 1600,
-                          notes="Christmas Eve (Parish Center & Cafeteria)")
-        + _dated("Thursday", "2026-12-24", 1800, 2300,
-                 notes="Christmas Eve (Parish Center)")
-        + _dated("Friday", "2026-12-25", 830, 1030,
-                 notes="Christmas Day (Parish Center)")
-        + _dated("Thursday", "2026-12-31", 1600, notes="New Year's Eve")
-        + _dated("Friday", "2027-01-01", 830,
-                 notes="New Year's Day (Parish Center/Gym)"),
-        confession_times=[
-            ConfessionTime(day="Monday", start_time=1830, end_time=2030,
-                           mass_date="2026-12-21", notes="In the cafeteria"),
-            ConfessionTime(day="Wednesday", start_time=1700, end_time=1900,
-                           mass_date="2026-12-23", notes="In the cafeteria"),
-        ],
+    "st-barnabas-roman-catholic-parish-northfield-oh": ManualFix(
+        reason="2026-12-19, first Discover Mass run (12/20 bulletin). Its "
+        "Solemnity of Mary graphic prints Dec 31 4:00 pm, Jan 1 8:30 am, and "
+        "10:00 am at OLG, which is olg-m's Mass. Dropped: Dec 24 7:00 am "
+        "('*Mass at OLG', dated, so SITE_EXCLUSIONS cannot see it) and Dec 30 "
+        "7:00 pm 'Vigil Mass', which the bulletin never prints. The hand-"
+        "entered Christmas schedule from the morning is now extracted or "
+        "carried, so it is no longer stated here",
+        drop_masses={("Thursday", 700, "2026-12-24"),
+                     ("Wednesday", 1900, "2026-12-30")},
     ),
     "sak-cle": ManualFix(
         reason="2026-12-19: Dec 13 2026 bulletin (clekcc.org). Dec 31 is "

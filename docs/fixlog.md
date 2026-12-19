@@ -113,6 +113,7 @@ none in error.
 | `23926` | Mass | cleared Thu 07:30 note "No 7:30 a.m. Mass on December 24" | note-defect | a one-week cancellation written into a weekly note | manual |
 | `1687`, `0242`, `1236` | Mass | retired the standing Christmas adds | — | the run extracted them itself, and the adds only merged a second label onto each note ("Christmas Eve Vigil Mass; Christmas Eve") | retired |
 | `immat-con-cle`, `1142`, `1241`, `ss-c`, `26778`, `1485`, `1823`, `29182`, `1759`, `sc-c` | | left as written | — | **the run was right**: IC's "Vigil of the Nativity. Mass at 7:30am"; 1142 and 1241 per their image mastheads; ss-c's "Holy Hour, Confession and Benediction — Wednesdays: 7:00pm"; 26778's extra confessions are at St. Mary's | — |
+| `st-barnabas-roman-catholic-parish-northfield-oh` (was `0509`) | Mass | moved from hand-maintained to Discover Mass (ParishID is the DM slug); new `SITE_EXCLUSIONS` rule drops the weekday Masses tagged "*Mass at OLG"; dropped dated 12-24 07:00 (OLG's, and dated so the rule cannot see it) and 12-30 19:00 "Vigil Mass" | cluster-bleed / fabrication | the Solemnity of Mary graphic prints Dec 31 4:00 pm, Jan 1 8:30 am, and 10:00 am at OLG; no Dec 30 Mass anywhere. The standing `0509` hand-fix is retired | structural + manual |
 
 Next week (12-26, covering Dec 27-Jan 2; Thursday Dec 31 and Friday Jan 1
 held): `1259` prints "Weekdays, Dec. 28-30: No morning Mass or Confessions",

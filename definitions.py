@@ -162,6 +162,26 @@ SITE_EXCLUSIONS: dict[str, list[dict]] = {
             "note_unless": ("solemnity", "feast", "holy day", "holyday"),
         },
     ],
+    # St. Barnabas (Northfield) and Our Lady of Guadalupe (Macedonia) share
+    # one bulletin. Weekend Masses are St. Barnabas's, in its gym; every
+    # weekday Mass is at OLG, whose own row (olg-m) already publishes them. The
+    # model keeps one site and tags those entries "(*Mass at OLG)", so the
+    # label is what catches them. Moved to Discover Mass 2026-12-19; before
+    # that the row (0509) was hand-maintained and dropped them in MANUAL_FIXES.
+    "st-barnabas-roman-catholic-parish-northfield-oh": [
+        {
+            "match": "guadalupe",
+            "unless": ("barnabas",),
+            "note_match": "olg",
+            "note_unless": (),
+        },
+        {
+            "match": "olg",
+            "unless": ("barnabas",),
+            "note_match": "guadalupe",
+            "note_unless": (),
+        },
+    ],
 }
 
 # Format:
