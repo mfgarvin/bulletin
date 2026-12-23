@@ -421,7 +421,7 @@
     "city": "Lakewood",
     "zip_code": "44107",
     "phone": "216-521-0184",
-    "website": "www.stlukelakewood.org",
+    "website": "www.stjameslakewood.com",
     "latitude": 41.4857435,
     "longitude": -81.8172097,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261220B.pdf",
@@ -465,19 +465,7 @@
       "confession": [],
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Tuesday",
-            "start": "19:00",
-            "end": "20:00",
-            "end_next_day": false,
-            "notes": "Second Tuesday; at St. Luke",
-            "cancelled": false,
-            "weeks_of_month": [
-              2
-            ]
-          }
-        ]
+        "times": []
       }
     },
     "events_summary": "Christmas Masses are offered on Christmas Eve (Dec. 24) at 4:00 PM (St. Clement), 4:30 PM & 6:30 PM (St. Luke), and 10:00 PM (St. James), and on Christmas Day (Dec. 25) at 8:30 AM (St. Clement), 10:00 AM (St. Luke), and 10:30 AM (St. James). The Lakewood Parishes Youth Group kickoff is Sunday, Jan. 10 from 6:00–7:30 PM in Seton Hall at St. Luke, and Lakewood Alpha meets Tuesdays from Jan. 5–Mar. 16, 7:00–8:30 PM at St. Luke."
@@ -489,7 +477,7 @@
     "city": "Lakewood",
     "zip_code": "44107",
     "phone": "216-521-0184",
-    "website": "www.stlukelakewood.org",
+    "website": "www.stclementlakewood.com",
     "latitude": 41.4767585,
     "longitude": -81.7955084,
     "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261220B.pdf",
@@ -1093,24 +1081,6 @@
           "mass_date": null
         },
         {
-          "day": "Saturday",
-          "start": "15:30",
-          "end": "16:30",
-          "end_next_day": false,
-          "notes": "Extra confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Monday",
-          "start": "18:30",
-          "end": "19:30",
-          "end_next_day": false,
-          "notes": "Extra confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
           "day": "Wednesday",
           "start": "18:30",
           "end": "19:30",
@@ -1291,15 +1261,6 @@
           "mass_date": null
         },
         {
-          "day": "Tuesday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": "3 priests available",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
           "day": "Wednesday",
           "start": "10:00",
           "end": "11:00",
@@ -1310,7 +1271,7 @@
         }
       ],
       "adoration": {
-        "is_perpetual": false,
+        "is_perpetual": true,
         "times": []
       }
     },
@@ -1424,15 +1385,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "17:00",
-          "end": "18:30",
-          "end_next_day": false,
-          "notes": "Communal Penance Service",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
         }
       ],
       "adoration": {
@@ -1544,14 +1496,6 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "18:30",
-          "mass_date": "2026-12-19",
-          "language": "Korean",
-          "notes": "Korean Mass",
           "cancelled": false
         },
         {
@@ -2535,15 +2479,6 @@
           "notes": "After the 10 AM Mass",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "17:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -3426,15 +3361,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "14:30",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Reconciliation",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -4468,24 +4394,6 @@
           "notes": "Church; and by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "18:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "Additional Advent Reconciliation (in the Church)",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "Additional Advent Reconciliation (in the Church)",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -4869,24 +4777,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "14:30",
-          "end": "15:30",
-          "end_next_day": false,
-          "notes": "Extra confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": "Extra confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         },
         {
           "day": "Wednesday",
@@ -5308,14 +5198,6 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
-          "start": "19:30",
-          "mass_date": "2026-12-22",
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "18:00",
           "mass_date": "2026-12-24",
@@ -5381,51 +5263,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "10:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Monday",
-          "start": "10:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": "Additional confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Monday",
-          "start": "17:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "Additional confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "10:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": "Additional confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
-          "day": "Tuesday",
-          "start": "17:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "Additional confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         },
         {
           "day": "Wednesday",
@@ -6923,15 +6760,6 @@
           "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:30",
-          "end": "19:30",
-          "end_next_day": false,
-          "notes": "Evening of reconciliation",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -6984,14 +6812,6 @@
           "day": "Friday",
           "start": "06:45",
           "mass_date": null,
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Monday",
-          "start": "08:30",
-          "mass_date": "2026-12-21",
           "language": null,
           "notes": null,
           "cancelled": false
@@ -7158,15 +6978,6 @@
           "notes": "Or call the parish office to schedule an appointment.",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "19:30",
-          "end": "20:30",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -7352,24 +7163,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "11:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Monday",
-          "start": "18:30",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
           "day": "Wednesday",
           "start": "10:30",
           "end": null,
@@ -7403,9 +7196,17 @@
           {
             "day": "Tuesday",
             "start": "09:00",
-            "end": "21:00",
+            "end": "00:00",
+            "end_next_day": true,
+            "notes": "Continues overnight",
+            "cancelled": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "00:00",
+            "end": "20:30",
             "end_next_day": false,
-            "notes": "Adoration opens Tuesday 9:00am and closes Wednesday 9:00pm",
+            "notes": "Closes with Night Prayer",
             "cancelled": false
           }
         ]
@@ -8033,15 +7834,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "17:15",
-          "end": "18:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
           "day": "Wednesday",
           "start": "12:00",
           "end": "13:00",
@@ -8620,15 +8412,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "12:00",
-          "end": "13:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -8953,24 +8736,6 @@
           "notes": "Confessions also available by appointment with a priest.",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "16:00",
-          "end": "17:00",
-          "end_next_day": false,
-          "notes": "Individual confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "10:00",
-          "end": "11:00",
-          "end_next_day": false,
-          "notes": "Individual confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -10738,15 +10503,6 @@
           "notes": "Also by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "18:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Communal Penance Service",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
         }
       ],
       "adoration": {
@@ -11077,15 +10833,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "10:00",
-          "end": "11:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
           "day": "Wednesday",
           "start": "17:00",
           "end": "18:00",
@@ -11296,15 +11043,6 @@
           "notes": "In the confessional",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "08:30",
-          "end": "09:30",
-          "end_next_day": false,
-          "notes": "Confessions before Christmas",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         },
         {
           "day": "Wednesday",
@@ -11692,24 +11430,6 @@
           "notes": "and by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "14:00",
-          "end": "15:45",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -12022,24 +11742,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "13:00",
-          "end": "15:35",
-          "end_next_day": false,
-          "notes": "Advent confession schedule",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Cluster Penance Service",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -12448,14 +12150,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "19:00",
-          "mass_date": "2026-12-21",
-          "language": null,
-          "notes": "Blue Christmas Mass",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "16:30",
           "mass_date": "2026-12-24",
@@ -12505,42 +12199,6 @@
           "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "12:00",
-          "end": "13:30",
-          "end_next_day": false,
-          "notes": "Additional opportunities for the Sacrament of Reconciliation",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
-        },
-        {
-          "day": "Monday",
-          "start": "09:30",
-          "end": "10:30",
-          "end_next_day": false,
-          "notes": "Additional opportunities for the Sacrament of Reconciliation",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Monday",
-          "start": "18:30",
-          "end": "19:30",
-          "end_next_day": false,
-          "notes": "Additional opportunities for the Sacrament of Reconciliation",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:30",
-          "end": "19:30",
-          "end_next_day": false,
-          "notes": "Additional opportunities for the Sacrament of Reconciliation",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -13143,24 +12801,6 @@
           "mass_date": null
         },
         {
-          "day": "Saturday",
-          "start": "18:00",
-          "end": "18:30",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Sunday",
-          "start": "09:30",
-          "end": null,
-          "end_next_day": false,
-          "notes": "After all morning Masses",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
-        },
-        {
           "day": "Wednesday",
           "start": "19:00",
           "end": "20:00",
@@ -13628,15 +13268,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "18:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -13962,15 +13593,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "11:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         },
         {
           "day": "Wednesday",
@@ -14662,26 +14284,7 @@
           "cancelled": false
         }
       ],
-      "confession": [
-        {
-          "day": "Tuesday",
-          "start": "09:30",
-          "end": null,
-          "end_next_day": false,
-          "notes": "After the 9:00 AM Mass",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        }
-      ],
+      "confession": [],
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -14928,24 +14531,6 @@
           "notes": "Confession is always available upon request; contact either Fr. Jim or Fr. Rod.",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "14:00",
-          "end": "16:00",
-          "end_next_day": false,
-          "notes": "Advent confession schedule",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Sunday",
-          "start": "17:30",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "Advent confession schedule",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
         }
       ],
       "adoration": {
@@ -15263,42 +14848,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "09:00",
-          "end": "09:30",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "09:00",
-          "end": "09:30",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
-          "day": "Tuesday",
-          "start": "17:30",
-          "end": "18:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:30",
-          "end": "19:30",
-          "end_next_day": false,
-          "notes": "After Vespers",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
           "day": "Wednesday",
           "start": "18:00",
           "end": "19:00",
@@ -15494,33 +15043,6 @@
           "notes": "and by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "13:00",
-          "end": "14:00",
-          "end_next_day": false,
-          "notes": "Extra confessions (in church)",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": "Extra confessions (in church)",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "13:00",
-          "end": "14:00",
-          "end_next_day": false,
-          "notes": "Extra confessions (in church)",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -15621,14 +15143,6 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Sunday",
-          "start": "13:00",
-          "mass_date": "2026-12-20",
-          "language": null,
-          "notes": null,
           "cancelled": false
         },
         {
@@ -16455,14 +15969,6 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
-          "start": "18:00",
-          "mass_date": "2026-12-20",
-          "language": null,
-          "notes": "Lessons & Carols",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
@@ -16553,60 +16059,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "09:00",
-          "end": "10:00",
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
-        },
-        {
-          "day": "Sunday",
-          "start": "11:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
-        },
-        {
-          "day": "Monday",
-          "start": "15:00",
-          "end": "16:00",
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Monday",
-          "start": "19:30",
-          "end": "20:30",
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "11:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
-          "day": "Tuesday",
-          "start": "19:30",
-          "end": "20:30",
-          "end_next_day": false,
-          "notes": "Advent Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         },
         {
           "day": "Wednesday",
@@ -16990,15 +16442,6 @@
           "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "14:30",
-          "end": "15:30",
-          "end_next_day": false,
-          "notes": "Advent confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -17436,24 +16879,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "11:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": "Advent confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "11:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": "Advent confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
           "day": "Wednesday",
           "start": "11:00",
           "end": "12:00",
@@ -17631,15 +17056,6 @@
           "notes": "Also available by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "20:00",
-          "end": "21:00",
-          "end_next_day": false,
-          "notes": "Also available by appointment with a priest",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -17815,24 +17231,6 @@
           "notes": "In the Chapel; or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": "Confessions with Fr. Tim (Chapel)",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": "Confessions with Fr. Tim (Chapel)",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -17947,14 +17345,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "18:30",
-          "mass_date": "2026-12-21",
-          "language": null,
-          "notes": "Advent Evening Prayer",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
@@ -18044,15 +17434,6 @@
           "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "18:30",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": "Advent Evening Prayer and Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -18156,14 +17537,6 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "07:15",
-          "mass_date": "2026-12-19",
-          "language": null,
-          "notes": "Candlelit Rorate Caeli Mass",
           "cancelled": false
         },
         {
@@ -18355,15 +17728,6 @@
           "notes": "or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "18:30",
-          "end": "20:30",
-          "end_next_day": false,
-          "notes": "Extra confessions (Cafeteria)",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         },
         {
           "day": "Wednesday",
@@ -19657,24 +19021,6 @@
           ]
         },
         {
-          "day": "Saturday",
-          "start": "09:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Additional confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Monday",
-          "start": "18:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Additional confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
           "day": "Wednesday",
           "start": "12:00",
           "end": null,
@@ -19852,15 +19198,6 @@
           "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -20060,14 +19397,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "17:30",
-          "mass_date": "2026-12-22",
-          "language": null,
-          "notes": "Hearts of Hope Widows Support Group Mass",
           "cancelled": false
         },
         {
@@ -20453,15 +19782,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "13:30",
-          "end": "15:30",
-          "end_next_day": false,
-          "notes": "Christmas Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
         }
       ],
       "adoration": {
@@ -20689,33 +20009,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "11:00",
-          "end": "12:00",
-          "end_next_day": false,
-          "notes": "Christmas Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": "Christmas Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "09:00",
-          "end": "09:30",
-          "end_next_day": false,
-          "notes": "Christmas Confessions",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         },
         {
           "day": "Wednesday",
@@ -21296,14 +20589,6 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
-          "start": "06:00",
-          "mass_date": "2026-12-20",
-          "language": "Spanish",
-          "notes": "Misa de Aguinaldo",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "17:00",
           "mass_date": "2026-12-24",
@@ -21530,15 +20815,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "09:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Confessions during Advent",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
           "day": "Wednesday",
           "start": "18:00",
           "end": null,
@@ -21676,15 +20952,6 @@
           "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "09:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Additional Confession Times",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
         },
         {
           "day": "Wednesday",
@@ -21997,14 +21264,6 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
-          "start": "18:30",
-          "mass_date": "2026-12-22",
-          "language": null,
-          "notes": "Individual Confessions",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-24",
@@ -22046,15 +21305,6 @@
           "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "Individual Confession",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -23301,15 +22551,6 @@
           "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Tuesday",
-          "start": "17:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         }
       ],
       "adoration": {
@@ -23473,15 +22714,6 @@
           "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "14:00",
-          "end": "15:30",
-          "end_next_day": false,
-          "notes": "Confessions during Advent",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -23639,15 +22871,6 @@
           "notes": "Or by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Communal Confession",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -24754,24 +23977,6 @@
           "mass_date": null
         },
         {
-          "day": "Saturday",
-          "start": "08:30",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-19"
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
           "day": "Wednesday",
           "start": "16:30",
           "end": null,
@@ -25230,17 +24435,7 @@
           "cancelled": false
         }
       ],
-      "confession": [
-        {
-          "day": "Monday",
-          "start": "17:30",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": "Last opportunity for Advent confession; English and Polish",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        }
-      ],
+      "confession": [],
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -25432,15 +24627,6 @@
           "notes": "In the Church",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "14:00",
-          "end": "15:00",
-          "end_next_day": false,
-          "notes": "Communal Penance Service",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
         }
       ],
       "adoration": {
@@ -25670,15 +24856,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "09:00",
-          "end": "09:30",
-          "end_next_day": false,
-          "notes": "Special Advent Confession Times",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -26283,15 +25460,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Saturday",
-          "start": "15:00",
-          "end": "16:30",
-          "end_next_day": false,
-          "notes": "Extended Confessions (Church)",
-          "cancelled": false,
-          "mass_date": "2026-12-19"
         }
       ],
       "adoration": {
@@ -27263,24 +26431,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "09:00",
-          "end": "10:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "17:00",
-          "end": "19:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
           "day": "Wednesday",
           "start": "09:00",
           "end": "10:00",
@@ -27929,42 +27079,6 @@
           "mass_date": null
         },
         {
-          "day": "Monday",
-          "start": "09:00",
-          "end": "10:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "09:00",
-          "end": "10:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
-          "day": "Tuesday",
-          "start": "19:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
-        },
-        {
           "day": "Wednesday",
           "start": "09:00",
           "end": "10:00",
@@ -28132,15 +27246,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "19:00",
-          "end": null,
-          "end_next_day": false,
-          "notes": "Advent Penance Service",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
         }
       ],
       "adoration": {
@@ -28459,33 +27564,6 @@
           "notes": null,
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Sunday",
-          "start": "09:30",
-          "end": "10:45",
-          "end_next_day": false,
-          "notes": "In Bride's Room",
-          "cancelled": false,
-          "mass_date": "2026-12-20"
-        },
-        {
-          "day": "Monday",
-          "start": "10:30",
-          "end": "11:30",
-          "end_next_day": false,
-          "notes": "Extra confessors available",
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "10:30",
-          "end": "11:30",
-          "end_next_day": false,
-          "notes": "Extra confessors available",
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         },
         {
           "day": "Wednesday",
@@ -29025,24 +28103,6 @@
           "notes": "After the 4:00pm Mass; and by appointment",
           "cancelled": false,
           "mass_date": null
-        },
-        {
-          "day": "Monday",
-          "start": "14:00",
-          "end": "16:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-21"
-        },
-        {
-          "day": "Tuesday",
-          "start": "18:00",
-          "end": "20:00",
-          "end_next_day": false,
-          "notes": null,
-          "cancelled": false,
-          "mass_date": "2026-12-22"
         },
         {
           "day": "Wednesday",

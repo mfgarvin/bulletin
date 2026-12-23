@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:31:57+00:00",
+  "generated_at": "2026-12-23T19:00:46+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
   "parish_count": 189,
   "parishes": [
@@ -5463,11 +5463,11 @@
     {
       "parish_id": "1101",
       "page_id": "2df29b8f-0e6e-811b-bf73-dbbc5172747c",
-      "last_edited_time": "2026-12-19T14:48:00.000Z",
+      "last_edited_time": "2026-12-23T19:00:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
-          "value": "{\"is_perpetual\": false, \"times\": [{\"day\": \"Tuesday\", \"start_time\": 900, \"end_time\": 2100, \"notes\": \"Adoration opens Tuesday 9:00am and closes Wednesday 9:00pm\"}]}"
+          "value": "{\"is_perpetual\": false, \"times\": [{\"day\": \"Tuesday\", \"start_time\": 900, \"end_time\": 0, \"end_next_day\": true, \"notes\": \"Continues overnight\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Wednesday\", \"start_time\": 0, \"end_time\": 2030, \"end_next_day\": false, \"notes\": \"Closes with Night Prayer\", \"cancelled\": false, \"site_label\": null}]}"
         },
         "Bulletin Group ID": {
           "type": "rich_text",
@@ -9743,11 +9743,11 @@
     {
       "parish_id": "1806",
       "page_id": "2e029b8f-0e6e-8059-82f1-f88866826fa8",
-      "last_edited_time": "2026-12-19T11:42:00.000Z",
+      "last_edited_time": "2026-12-23T19:00:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
-          "value": "{\"is_perpetual\": false, \"times\": []}"
+          "value": "{\"is_perpetual\": true, \"times\": []}"
         },
         "Bulletin Group ID": {
           "type": "rich_text",
@@ -10599,7 +10599,7 @@
     {
       "parish_id": "1855-clem",
       "page_id": "2e029b8f-0e6e-8034-8a4f-f52734997709",
-      "last_edited_time": "2026-12-19T11:55:00.000Z",
+      "last_edited_time": "2026-12-23T19:00:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -10695,7 +10695,7 @@
         },
         "Website": {
           "type": "rich_text",
-          "value": "www.stlukelakewood.org"
+          "value": "www.stclementlakewood.com"
         },
         "Zip Code": {
           "type": "rich_text",
@@ -10706,11 +10706,11 @@
     {
       "parish_id": "1855-james",
       "page_id": "2e029b8f-0e6e-80a1-a790-d48824b5e2a8",
-      "last_edited_time": "2026-12-19T11:55:00.000Z",
+      "last_edited_time": "2026-12-23T19:00:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
-          "value": "{\"is_perpetual\": false, \"times\": [{\"day\": \"Tuesday\", \"start_time\": 1900, \"end_time\": 2000, \"end_next_day\": false, \"notes\": \"Second Tuesday; at St. Luke\"}]}"
+          "value": "{\"is_perpetual\": false, \"times\": []}"
         },
         "Bulletin Group ID": {
           "type": "rich_text",
@@ -10802,7 +10802,7 @@
         },
         "Website": {
           "type": "rich_text",
-          "value": "www.stlukelakewood.org"
+          "value": "www.stjameslakewood.com"
         },
         "Zip Code": {
           "type": "rich_text",
