@@ -2583,6 +2583,39 @@ _HAND_ROWS_CHRISTMAS_2026: dict[str, ManualFix] = {
 _merge_fixes(MANUAL_FIXES, _HAND_ROWS_CHRISTMAS_2026)
 
 
+# ---- App feedback, 2026-12-23 --------------------------------------------
+#
+# Standing entries, not a run's triage: do not retire them with one. No run
+# writes adoration (UPDATE_ADORATION = False).
+_APP_FEEDBACK_2026_12: dict[str, ManualFix] = {
+    "1101": ManualFix(
+        reason="app feedback #32: adoration runs overnight. The listing prints "
+        "'Tuesday 9:00am Adoration opens' and 'Wednesday 8:30pm Adoration "
+        "Closes, Night Prayer' (9 of 10 bulletins checked, Sep-Dec; 9:00pm "
+        "only in the 12-20 one); it was stored as Tuesday 9:00am-9:00pm",
+        adoration_times=[
+            AdorationTime(day="Tuesday", start_time=900, end_time=0,
+                          end_next_day=True, notes="Continues overnight"),
+            AdorationTime(day="Wednesday", start_time=0, end_time=2030,
+                          notes="Closes with Night Prayer"),
+        ],
+    ),
+    "1855-james": ManualFix(
+        reason="app feedback #36 follow-up: the second-Tuesday slot is St. "
+        "Luke's (its own note said 'at St. Luke'), and 1855 already has it",
+        adoration_times=[],
+    ),
+    "1806": ManualFix(
+        reason="app feedback #34/#35: perpetual adoration chapel. Not in the "
+        "bulletin; published as perpetual with no further detail (user "
+        "decision 2026-12-23)",
+        is_perpetual=True,
+        adoration_times=[],
+    ),
+}
+_merge_fixes(MANUAL_FIXES, _APP_FEEDBACK_2026_12)
+
+
 def _to_site(parish: FullParishData) -> SiteInfo:
     """Rebuild the typed schedule objects from the JSON stored in Notion.
 

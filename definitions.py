@@ -13,6 +13,7 @@ VERIFIED_PERPETUAL_PARISHES: set[str] = {
     "1236",  # Holy Family
     "1608",  # Sacred Heart of Jesus (Wadsworth / Divine Mercy Chapel)
     "2492",  # Saint Charles Borromeo, Parma
+    "1806",  # Saints Robert & William (app feedback, 2026-12)
 }
 
 # Parishes that should always be treated as single-site.
