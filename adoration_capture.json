@@ -1,13 +1,13 @@
 {
   "note": "Adoration extracted per run and NOT written to Notion (UPDATE_ADORATION = False). Temporary capture for manual review.",
-  "updated_at": "2026-12-19T21:07:10+00:00",
+  "updated_at": "2026-12-26T12:00:51+00:00",
   "parishes": [
     {
       "parish_id": "0036",
       "parish_name": "Holy Spirit Catholic Parish",
       "site_name": "Holy Spirit Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0036/20261220B.pdf",
-      "captured_at": "2026-12-19T12:17:48+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0036/20261227B.pdf",
+      "captured_at": "2026-12-26T11:58:49+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -27,8 +27,8 @@
       "parish_id": "0039",
       "parish_name": "Blessed Trinity Parish",
       "site_name": "Blessed Trinity Catholic Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0039/20261220B.pdf",
-      "captured_at": "2026-12-19T12:20:50+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0039/20261227B.pdf",
+      "captured_at": "2026-12-26T12:00:07+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -66,8 +66,8 @@
       "parish_id": "0042",
       "parish_name": "Nativity of the Lord Jesus",
       "site_name": "Nativity of the Lord Jesus",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0042/20261220B.pdf",
-      "captured_at": "2026-12-19T12:15:04+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0042/20261227B.pdf",
+      "captured_at": "2026-12-26T11:56:55+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -87,40 +87,40 @@
       "parish_id": "0054",
       "parish_name": "Saint Anthony of Padua Church",
       "site_name": "St. Anthony of Padua Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0054/20261220B.pdf",
-      "captured_at": "2026-12-19T12:07:33+00:00",
-      "adoration": {
-        "is_perpetual": false,
-        "times": [
-          {
-            "day": "Wednesday",
-            "start_time": 1500,
-            "end_time": 1900,
-            "end_next_day": false,
-            "notes": "Eucharistic Devotions",
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
-      }
-    },
-    {
-      "parish_id": "0069",
-      "parish_name": "Saints Peter and Paul Catholic Church",
-      "site_name": "Saints Peter and Paul",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0069/20261220B.pdf",
-      "captured_at": "2026-12-19T11:43:05+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0054/20261227B.pdf",
+      "captured_at": "2026-12-26T11:52:48+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
       }
     },
     {
+      "parish_id": "0069",
+      "parish_name": "Saints Peter and Paul Catholic Church",
+      "site_name": "Saints Peter and Paul",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0069/20261227B.pdf",
+      "captured_at": "2026-12-26T11:41:34+00:00",
+      "adoration": {
+        "is_perpetual": false,
+        "times": [
+          {
+            "day": "Sunday",
+            "start_time": 800,
+            "end_time": null,
+            "end_next_day": false,
+            "notes": "Adoration",
+            "cancelled": false,
+            "site_label": "Saints Peter and Paul"
+          }
+        ]
+      }
+    },
+    {
       "parish_id": "0077",
       "parish_name": "Guardian Angels Catholic Church",
       "site_name": "Guardian Angels Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0077/20261220B.pdf",
-      "captured_at": "2026-12-19T12:18:39+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0077/20261227B.pdf",
+      "captured_at": "2026-12-26T11:59:06+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -149,8 +149,8 @@
       "parish_id": "0080",
       "parish_name": "Saint Richard Parish",
       "site_name": "Saint Richard Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0080/20261220B.pdf",
-      "captured_at": "2026-12-19T11:45:31+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0080/20261227B.pdf",
+      "captured_at": "2026-12-26T11:42:49+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -162,6 +162,15 @@
             "notes": null,
             "cancelled": false,
             "site_label": null
+          },
+          {
+            "day": "Wednesday",
+            "start_time": 1230,
+            "end_time": 1300,
+            "end_next_day": false,
+            "notes": "Benediction",
+            "cancelled": false,
+            "site_label": null
           }
         ]
       }
@@ -169,9 +178,9 @@
     {
       "parish_id": "0083",
       "parish_name": "Saint Christopher Parish",
-      "site_name": "St. Christopher Parish (Main Church Campus)",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0083/20261220B.pdf",
-      "captured_at": "2026-12-19T12:05:27+00:00",
+      "site_name": "St. Christopher Parish",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0083/20261227B.pdf",
+      "captured_at": "2026-12-26T11:51:51+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -181,8 +190,8 @@
       "parish_id": "0085",
       "parish_name": "Saint Paul Croatian Church (Hrvatska Crkva Sv. Pavla)",
       "site_name": "St. Paul Croatian Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0085/20261220B.pdf",
-      "captured_at": "2026-12-19T11:47:40+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0085/20261227B.pdf",
+      "captured_at": "2026-12-26T11:43:53+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -202,8 +211,8 @@
       "parish_id": "0090",
       "parish_name": "Saint Adalbert Roman Catholic Parish",
       "site_name": "St. Adalbert Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0090/20261220B.pdf",
-      "captured_at": "2026-12-19T12:11:12+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0090/20261227B.pdf",
+      "captured_at": "2026-12-26T11:54:52+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -215,6 +224,15 @@
             "notes": "Eucharistic Adoration",
             "cancelled": false,
             "site_label": null
+          },
+          {
+            "day": "Thursday",
+            "start_time": 2200,
+            "end_time": 0,
+            "end_next_day": true,
+            "notes": "Holy Hour",
+            "cancelled": false,
+            "site_label": null
           }
         ]
       }
@@ -223,8 +241,8 @@
       "parish_id": "0116",
       "parish_name": "Saint Joseph Catholic Church",
       "site_name": "St. Joseph Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0116/20261220B.pdf",
-      "captured_at": "2026-12-19T11:56:54+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0116/20261227B.pdf",
+      "captured_at": "2026-12-26T11:47:58+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -233,9 +251,9 @@
     {
       "parish_id": "0131",
       "parish_name": "La Sagrada Familia Catholic Church",
-      "site_name": "La Sagrada Familia Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0131/20261220B.pdf",
-      "captured_at": "2026-12-19T12:11:44+00:00",
+      "site_name": "La Sagrada Familia Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0131/20261227B.pdf",
+      "captured_at": "2026-12-26T11:55:08+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -255,8 +273,8 @@
       "parish_id": "0134",
       "parish_name": "Saint Victor Parish",
       "site_name": "Saint Victor Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0134/20261220B.pdf",
-      "captured_at": "2026-12-19T11:44:11+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0134/20261227B.pdf",
+      "captured_at": "2026-12-26T11:42:03+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -265,9 +283,9 @@
     {
       "parish_id": "0138",
       "parish_name": "Saint Joseph Parish",
-      "site_name": "St. Joseph Parish & School",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0138/20261220B.pdf",
-      "captured_at": "2026-12-19T11:57:03+00:00",
+      "site_name": "St. Joseph Parish",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0138/20261227B.pdf",
+      "captured_at": "2026-12-26T11:48:05+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -285,7 +303,7 @@
             "start_time": 900,
             "end_time": 900,
             "end_next_day": true,
-            "notes": "First Friday; in the chapel (until Saturday 9:00 AM)",
+            "notes": "First Friday",
             "cancelled": false,
             "site_label": null
           }
@@ -296,8 +314,8 @@
       "parish_id": "0141",
       "parish_name": "Saint Peter Parish North Ridgeville",
       "site_name": "St. Peter Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0141/20261220B.pdf",
-      "captured_at": "2026-12-19T11:47:00+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0141/20261227B.pdf",
+      "captured_at": "2026-12-26T11:43:18+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -317,8 +335,8 @@
       "parish_id": "0141-JB",
       "parish_name": "Saint Julie Billiart ",
       "site_name": "St. Julie Billiart Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0141/20261220B.pdf",
-      "captured_at": "2026-12-19T11:46:58+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0141/20261227B.pdf",
+      "captured_at": "2026-12-26T11:43:17+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -338,65 +356,19 @@
       "parish_id": "0147",
       "parish_name": "Saint Anthony of Padua Roman Catholic Church",
       "site_name": "St. Anthony of Padua Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0147/20261220B.pdf",
-      "captured_at": "2026-12-19T12:08:01+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0147/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:04+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Monday",
-            "start_time": 900,
-            "end_time": 1400,
-            "end_next_day": false,
-            "notes": "St. Anthony Adoration Chapel (Mon\u2013Fri)",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Tuesday",
-            "start_time": 900,
-            "end_time": 1400,
-            "end_next_day": false,
-            "notes": "St. Anthony Adoration Chapel (Mon\u2013Fri)",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Wednesday",
-            "start_time": 900,
-            "end_time": 1400,
-            "end_next_day": false,
-            "notes": "St. Anthony Adoration Chapel (Mon\u2013Fri)",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Thursday",
-            "start_time": 900,
-            "end_time": 1400,
-            "end_next_day": false,
-            "notes": "St. Anthony Adoration Chapel (Mon\u2013Fri)",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Friday",
-            "start_time": 900,
-            "end_time": 1400,
-            "end_next_day": false,
-            "notes": "St. Anthony Adoration Chapel (Mon\u2013Fri)",
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "0164",
       "parish_name": "Saint John Neumann Church",
       "site_name": "Saint John Neumann Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0164/20261220B.pdf",
-      "captured_at": "2026-12-19T11:58:01+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0164/20261227B.pdf",
+      "captured_at": "2026-12-26T11:48:17+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -416,8 +388,8 @@
       "parish_id": "0199",
       "parish_name": "Saint Anthony of Padua Parish",
       "site_name": "St. Anthony of Padua Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0199/20261220B.pdf",
-      "captured_at": "2026-12-19T12:08:00+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0199/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:09+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -437,8 +409,8 @@
       "parish_id": "0216",
       "parish_name": "Saint Joan of Arc Catholic Church",
       "site_name": "Saint Joan of Arc Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0216/20261220B.pdf",
-      "captured_at": "2026-12-19T11:58:59+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0216/20261227B.pdf",
+      "captured_at": "2026-12-26T11:48:37+00:00",
       "adoration": {
         "is_perpetual": true,
         "times": []
@@ -448,8 +420,8 @@
       "parish_id": "0240",
       "parish_name": "Transfiguration Parish",
       "site_name": "Transfiguration Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0240/20261220B.pdf",
-      "captured_at": "2026-12-19T11:41:54+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0240/20261227B.pdf",
+      "captured_at": "2026-12-26T11:41:16+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -458,30 +430,20 @@
     {
       "parish_id": "0241",
       "parish_name": "Saint Bridget of Kildare Parish",
-      "site_name": "Saint Bridget of Kildare Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0241/20261220B.pdf",
-      "captured_at": "2026-12-19T12:05:26+00:00",
+      "site_name": "St. Bridget of Kildare Parish",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0241/20261227B.pdf",
+      "captured_at": "2026-12-26T11:52:05+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Wednesday",
-            "start_time": 900,
-            "end_time": 1830,
-            "end_next_day": false,
-            "notes": null,
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "0242",
       "parish_name": "The Shrine Church of Saint Stanislaus, Bishop & Martyr",
       "site_name": "The Shrine Church of Saint Stanislaus Bishop & Martyr",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0242/20261220B.pdf",
-      "captured_at": "2026-12-19T11:45:11+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0242/20261227B.pdf",
+      "captured_at": "2026-12-26T11:42:34+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -491,8 +453,8 @@
       "parish_id": "0244",
       "parish_name": "Blessed Trinity Catholic Church",
       "site_name": "Blessed Trinity Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0244/20261220B.pdf",
-      "captured_at": "2026-12-19T12:20:45+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0244/20261227B.pdf",
+      "captured_at": "2026-12-26T11:59:55+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -502,8 +464,8 @@
       "parish_id": "0288",
       "parish_name": "Saint Bartholomew Parish",
       "site_name": "St. Bartholomew Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0288/20261220B.pdf",
-      "captured_at": "2026-12-19T12:06:46+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0288/20261227B.pdf",
+      "captured_at": "2026-12-26T11:52:18+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -513,8 +475,8 @@
       "parish_id": "0290",
       "parish_name": "Saint Brendan Parish",
       "site_name": "Saint Brendan Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0290/20261220B.pdf",
-      "captured_at": "2026-12-19T12:06:48+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0290/20261227B.pdf",
+      "captured_at": "2026-12-26T11:52:00+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -523,7 +485,7 @@
             "start_time": 1300,
             "end_time": 2000,
             "end_next_day": false,
-            "notes": null,
+            "notes": "In the Chapel",
             "cancelled": false,
             "site_label": null
           },
@@ -532,7 +494,7 @@
             "start_time": 1300,
             "end_time": 2000,
             "end_next_day": false,
-            "notes": null,
+            "notes": "In the Chapel",
             "cancelled": false,
             "site_label": null
           },
@@ -541,7 +503,7 @@
             "start_time": 1300,
             "end_time": 2000,
             "end_next_day": false,
-            "notes": null,
+            "notes": "In the Chapel",
             "cancelled": false,
             "site_label": null
           },
@@ -550,7 +512,7 @@
             "start_time": 1300,
             "end_time": 2000,
             "end_next_day": false,
-            "notes": null,
+            "notes": "In the Chapel",
             "cancelled": false,
             "site_label": null
           },
@@ -559,7 +521,7 @@
             "start_time": 1300,
             "end_time": 2000,
             "end_next_day": false,
-            "notes": null,
+            "notes": "In the Chapel",
             "cancelled": false,
             "site_label": null
           }
@@ -570,8 +532,8 @@
       "parish_id": "0342",
       "parish_name": "Holy Redeemer Roman Catholic Parish",
       "site_name": "Holy Redeemer Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0342/20261220B.pdf",
-      "captured_at": "2026-12-19T12:17:32+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0342/20261227B.pdf",
+      "captured_at": "2026-12-26T11:58:31+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -581,8 +543,8 @@
       "parish_id": "0414",
       "parish_name": "Communion of Saints Parish - Saint Ann",
       "site_name": "St. Ann Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0414/20261220B.pdf",
-      "captured_at": "2026-12-19T12:20:13+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0414/20261227B.pdf",
+      "captured_at": "2026-12-26T11:59:46+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -592,8 +554,8 @@
       "parish_id": "0414-sp",
       "parish_name": "Communion of Saints Parish - Saint Philomena",
       "site_name": "St. Philomena Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0414/20261220B.pdf",
-      "captured_at": "2026-12-19T12:20:14+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0414/20261227B.pdf",
+      "captured_at": "2026-12-26T11:59:49+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -603,65 +565,19 @@
       "parish_id": "0512",
       "parish_name": "Saint Andrew the Apostle - Norton",
       "site_name": "St. Andrew the Apostle",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0512/20261220B.pdf",
-      "captured_at": "2026-12-19T11:41:58+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0512/20261227B.pdf",
+      "captured_at": "2026-12-26T11:40:58+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Monday",
-            "start_time": 700,
-            "end_time": 800,
-            "end_next_day": false,
-            "notes": "One hour prior to the 8:00 AM Mass",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Tuesday",
-            "start_time": 700,
-            "end_time": 800,
-            "end_next_day": false,
-            "notes": "One hour prior to the 8:00 AM Mass",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Wednesday",
-            "start_time": 700,
-            "end_time": 800,
-            "end_next_day": false,
-            "notes": "One hour prior to the 8:00 AM Mass",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Thursday",
-            "start_time": 700,
-            "end_time": 800,
-            "end_next_day": false,
-            "notes": "One hour prior to the 8:00 AM Mass",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Friday",
-            "start_time": 700,
-            "end_time": 2100,
-            "end_next_day": false,
-            "notes": "From the 8:00 AM Mass until 9:00 PM",
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "0512-peace",
       "parish_name": "Prince of Peace - Barberton",
       "site_name": "Prince of Peace",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0512/20261220B.pdf",
-      "captured_at": "2026-12-19T11:41:57+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0512/20261227B.pdf",
+      "captured_at": "2026-12-26T11:40:55+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -670,9 +586,9 @@
     {
       "parish_id": "0523",
       "parish_name": "Saint Francis de Sales",
-      "site_name": "St. Francis de Sales Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0523/20261220B.pdf",
-      "captured_at": "2026-12-19T12:00:40+00:00",
+      "site_name": "St. Francis de Sales",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0523/20261227B.pdf",
+      "captured_at": "2026-12-26T11:49:49+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -682,8 +598,8 @@
       "parish_id": "0571",
       "parish_name": "Mary Queen of the Apostles Parish",
       "site_name": "Mary Queen of the Apostles Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0571/20261220B.pdf",
-      "captured_at": "2026-12-19T12:16:00+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0571/20261227B.pdf",
+      "captured_at": "2026-12-26T11:57:32+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -702,9 +618,9 @@
     {
       "parish_id": "0582",
       "parish_name": "Our Lady of Mount Carmel Roman Catholic Church",
-      "site_name": "Our Lady of Mount Carmel Roman Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0582/20261220B.pdf",
-      "captured_at": "2026-12-19T12:13:35+00:00",
+      "site_name": "Our Lady of Mount Carmel Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0582/20261227B.pdf",
+      "captured_at": "2026-12-26T11:56:00+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -713,9 +629,9 @@
     {
       "parish_id": "0599",
       "parish_name": "Saint Hilary Parish",
-      "site_name": "St. Hilary Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0599/20261220B.pdf",
-      "captured_at": "2026-12-19T11:59:44+00:00",
+      "site_name": "St. Hilary Parish (Church)",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0599/20261227B.pdf",
+      "captured_at": "2026-12-26T11:49:15+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -735,8 +651,8 @@
       "parish_id": "0670",
       "parish_name": "Saint Thomas More Parish",
       "site_name": "St. Thomas More Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0670/20261220B.pdf",
-      "captured_at": "2026-12-19T11:44:09+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0670/20261227B.pdf",
+      "captured_at": "2026-12-26T11:42:23+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -745,9 +661,9 @@
     {
       "parish_id": "0674",
       "parish_name": "Our Lady of the Lake Parish",
-      "site_name": "Our Lady of the Lake Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0674/20261220B.pdf",
-      "captured_at": "2026-12-19T12:14:02+00:00",
+      "site_name": "Our Lady of the Lake Parish (Church)",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0674/20261227B.pdf",
+      "captured_at": "2026-12-26T11:56:11+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -757,8 +673,8 @@
       "parish_id": "0678",
       "parish_name": "The Church of Saint Clarence",
       "site_name": "St. Clarence Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0678/20261220B.pdf",
-      "captured_at": "2026-12-19T12:04:21+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0678/20261227B.pdf",
+      "captured_at": "2026-12-26T11:51:15+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -767,7 +683,7 @@
             "start_time": 900,
             "end_time": 1900,
             "end_next_day": false,
-            "notes": "In the Chapel.",
+            "notes": "In the Chapel",
             "cancelled": false,
             "site_label": null
           }
@@ -778,8 +694,8 @@
       "parish_id": "0689",
       "parish_name": "Saint Sebastian Parish",
       "site_name": "St. Sebastian Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0689/20261220B.pdf",
-      "captured_at": "2026-12-19T11:41:26+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0689/20261227B.pdf",
+      "captured_at": "2026-12-26T11:41:11+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -799,8 +715,8 @@
       "parish_id": "0691",
       "parish_name": "Holy Name Church",
       "site_name": "Holy Name Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0691/20261220B.pdf",
-      "captured_at": "2026-12-19T12:17:44+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0691/20261227B.pdf",
+      "captured_at": "2026-12-26T11:58:49+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -809,7 +725,7 @@
             "start_time": 1800,
             "end_time": null,
             "end_next_day": false,
-            "notes": "Holy Hour (in the church)",
+            "notes": "Holy Hour (in the Church)",
             "cancelled": false,
             "site_label": null
           }
@@ -819,18 +735,27 @@
     {
       "parish_id": "0875",
       "parish_name": "Mary Queen of Peace",
-      "site_name": "Mary Queen of Peace Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0875/20261220B.pdf",
-      "captured_at": "2026-12-19T12:16:42+00:00",
+      "site_name": "Mary Queen of Peace",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0875/20261227B.pdf",
+      "captured_at": "2026-12-26T11:58:18+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
-            "day": "Thursday",
-            "start_time": 2200,
-            "end_time": 2345,
+            "day": "Friday",
+            "start_time": 700,
+            "end_time": 830,
             "end_next_day": false,
-            "notes": "New Year's Eve Eucharistic Adoration",
+            "notes": "Eucharistic Adoration (Jan 1 revised First Friday schedule)",
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Friday",
+            "start_time": 930,
+            "end_time": 1100,
+            "end_next_day": false,
+            "notes": "Eucharistic Adoration (Jan 1 revised First Friday schedule)",
             "cancelled": false,
             "site_label": null
           }
@@ -841,8 +766,8 @@
       "parish_id": "0882",
       "parish_name": "Saint Colman Church",
       "site_name": "Saint Colman Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0882/20261220B.pdf",
-      "captured_at": "2026-12-19T12:05:00+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0882/20261227B.pdf",
+      "captured_at": "2026-12-26T11:51:14+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -852,8 +777,8 @@
       "parish_id": "0884",
       "parish_name": "Divine Word Catholic Church",
       "site_name": "Divine Word Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0884/20261220B.pdf",
-      "captured_at": "2026-12-19T12:19:53+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0884/20261227B.pdf",
+      "captured_at": "2026-12-26T11:59:36+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -872,9 +797,9 @@
     {
       "parish_id": "0885",
       "parish_name": "Sacred Heart of Jesus Parish",
-      "site_name": "Sacred Heart of Jesus Parish (Church)",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0885/20261220B.pdf",
-      "captured_at": "2026-12-19T12:11:22+00:00",
+      "site_name": "Sacred Heart of Jesus Parish",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0885/20261227B.pdf",
+      "captured_at": "2026-12-26T11:54:39+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -884,8 +809,8 @@
       "parish_id": "0886",
       "parish_name": "Saint Mary of the Assumption Church",
       "site_name": "St. Mary of the Assumption Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0886/20261220B.pdf",
-      "captured_at": "2026-12-19T11:51:09+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0886/20261227B.pdf",
+      "captured_at": "2026-12-26T11:45:12+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -895,8 +820,8 @@
       "parish_id": "0920",
       "parish_name": "Saints Peter and Paul",
       "site_name": "SS. Peter & Paul Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0920/20261220B.pdf",
-      "captured_at": "2026-12-19T12:08:23+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0920/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:38+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -906,8 +831,8 @@
       "parish_id": "1060",
       "parish_name": "Saint Angela Merici Roman Catholic Church",
       "site_name": "St. Angela Merici Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1060/20261220B.pdf",
-      "captured_at": "2026-12-19T12:09:46+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1060/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:28+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -917,8 +842,8 @@
       "parish_id": "1071",
       "parish_name": "Avon Catholic Community - Holy Trinity",
       "site_name": "Holy Trinity Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1071/20261220B.pdf",
-      "captured_at": "2026-12-19T11:51:32+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1071/20261227B.pdf",
+      "captured_at": "2026-12-26T11:45:28+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -947,8 +872,8 @@
       "parish_id": "1071-MIC",
       "parish_name": "Avon Catholic Community - Saint Mary of the Immaculate Conception",
       "site_name": "St. Mary of the Immaculate Conception Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1071/20261220B.pdf",
-      "captured_at": "2026-12-19T11:51:33+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1071/20261227B.pdf",
+      "captured_at": "2026-12-26T11:45:29+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -968,8 +893,8 @@
       "parish_id": "1088",
       "parish_name": "Saint Colette Catholic Church",
       "site_name": "Church of St. Colette",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1088/20261220B.pdf",
-      "captured_at": "2026-12-19T12:04:29+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1088/20261227B.pdf",
+      "captured_at": "2026-12-26T11:51:16+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -978,7 +903,7 @@
             "start_time": 930,
             "end_time": 1800,
             "end_next_day": false,
-            "notes": "In the church, unless the parish office is closed.",
+            "notes": "In the church, unless the parish office is closed",
             "cancelled": false,
             "site_label": null
           }
@@ -988,9 +913,9 @@
     {
       "parish_id": "1094",
       "parish_name": "The Parish of Saint Bede the Venerable",
-      "site_name": "St. Bede the Venerable Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1094/20261220B.pdf",
-      "captured_at": "2026-12-19T12:06:57+00:00",
+      "site_name": "The Church of St. Bede the Venerable",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1094/20261227B.pdf",
+      "captured_at": "2026-12-26T11:52:33+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1000,26 +925,26 @@
       "parish_id": "1101",
       "parish_name": "Saint Mary of the Immaculate Conception",
       "site_name": "St. Mary of the Immaculate Conception",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1101/20261220B.pdf",
-      "captured_at": "2026-12-19T11:52:04+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1101/20261227B.pdf",
+      "captured_at": "2026-12-26T11:45:00+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
             "day": "Tuesday",
             "start_time": 900,
-            "end_time": null,
+            "end_time": 2100,
             "end_next_day": false,
-            "notes": "Adoration opens",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           },
           {
-            "day": "Wednesday",
-            "start_time": 2100,
-            "end_time": null,
+            "day": "Friday",
+            "start_time": 730,
+            "end_time": 1330,
             "end_next_day": false,
-            "notes": "Adoration closes",
+            "notes": "First Friday",
             "cancelled": false,
             "site_label": null
           }
@@ -1029,16 +954,16 @@
     {
       "parish_id": "1130",
       "parish_name": "Saint John Cantius Church",
-      "site_name": "St. John Cantius Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1130/20261220B.pdf",
-      "captured_at": "2026-12-19T11:58:09+00:00",
+      "site_name": "St. John Cantius Catholic Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1130/20261227B.pdf",
+      "captured_at": "2026-12-26T11:48:48+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
             "day": "Monday",
             "start_time": 1730,
-            "end_time": 1800,
+            "end_time": null,
             "end_next_day": false,
             "notes": "Exposition",
             "cancelled": false,
@@ -1051,8 +976,8 @@
       "parish_id": "1136",
       "parish_name": "Saint Mary of the Immaculate Conception",
       "site_name": "Saint Mary of the Immaculate Conception Roman Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1136/20261220B.pdf",
-      "captured_at": "2026-12-19T11:52:59+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1136/20261227B.pdf",
+      "captured_at": "2026-12-26T11:46:08+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1062,8 +987,8 @@
       "parish_id": "1137",
       "parish_name": "Saint Patrick Church West Park ",
       "site_name": "Saint Patrick West Park",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1137/20261220B.pdf",
-      "captured_at": "2026-12-19T11:48:14+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1137/20261227B.pdf",
+      "captured_at": "2026-12-26T11:43:46+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1073,8 +998,8 @@
       "parish_id": "1137-svdp",
       "parish_name": "Saint Vincent de Paul Church West Park",
       "site_name": "Saint Vincent de Paul",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1137/20261220B.pdf",
-      "captured_at": "2026-12-19T11:48:15+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1137/20261227B.pdf",
+      "captured_at": "2026-12-26T11:43:48+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1093,9 +1018,9 @@
     {
       "parish_id": "1142",
       "parish_name": "Saint John Vianney Catholic Parish",
-      "site_name": "St John Vianney Catholic Parish (Church)",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1142/20261220B.pdf",
-      "captured_at": "2026-12-19T11:59:04+00:00",
+      "site_name": "St John Vianney Catholic Parish",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1142/20261227B.pdf",
+      "captured_at": "2026-12-26T11:48:08+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1105,8 +1030,8 @@
       "parish_id": "1170",
       "parish_name": "Immaculate Conception Church",
       "site_name": "Immaculate Conception Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1170/20261220B.pdf",
-      "captured_at": "2026-12-19T12:16:48+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1170/20261227B.pdf",
+      "captured_at": "2026-12-26T11:58:03+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1126,8 +1051,8 @@
       "parish_id": "1236",
       "parish_name": "Holy Family Parish",
       "site_name": "Holy Family Catholic Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1236/20261220B.pdf",
-      "captured_at": "2026-12-19T12:19:07+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1236/20261227B.pdf",
+      "captured_at": "2026-12-26T11:59:09+00:00",
       "adoration": {
         "is_perpetual": true,
         "times": []
@@ -1136,27 +1061,27 @@
     {
       "parish_id": "1241",
       "parish_name": "Saint Francis Xavier Parish",
-      "site_name": "Saint Francis Xavier Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1241/20261220B.pdf",
-      "captured_at": "2026-12-19T12:02:03+00:00",
+      "site_name": "St. Francis Xavier Parish (Church)",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1241/20261227B.pdf",
+      "captured_at": "2026-12-26T11:49:34+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
             "day": "Friday",
             "start_time": 1930,
-            "end_time": 730,
+            "end_time": 700,
             "end_next_day": true,
-            "notes": "First Fridays of each month",
+            "notes": "First Friday of each month (nocturnal adoration)",
             "cancelled": false,
             "site_label": null
           },
           {
-            "day": "Tuesday",
-            "start_time": 830,
+            "day": "Thursday",
+            "start_time": 800,
             "end_time": 900,
             "end_next_day": false,
-            "notes": "Second Tuesdays with the Avilas",
+            "notes": "Second Thursday with the Avilas",
             "cancelled": false,
             "site_label": null
           },
@@ -1165,7 +1090,7 @@
             "start_time": 1830,
             "end_time": 1930,
             "end_next_day": false,
-            "notes": "Third Mondays, Oremus! evening prayer",
+            "notes": "Third Monday, Oremus! evening prayer",
             "cancelled": false,
             "site_label": null
           }
@@ -1175,9 +1100,9 @@
     {
       "parish_id": "1259",
       "parish_name": "The Cathedral of Saint John the Evangelist",
-      "site_name": "The Cathedral of St. John the Evangelist",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1259/20261220B.pdf",
-      "captured_at": "2026-12-19T12:23:14+00:00",
+      "site_name": "The Cathedral of Saint John the Evangelist",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1259/20261227B.pdf",
+      "captured_at": "2026-12-26T12:00:23+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1186,7 +1111,7 @@
             "start_time": 1230,
             "end_time": 1730,
             "end_next_day": false,
-            "notes": "Adoration of the Blessed Sacrament",
+            "notes": "Eucharistic Adoration",
             "cancelled": false,
             "site_label": null
           }
@@ -1197,8 +1122,8 @@
       "parish_id": "1285",
       "parish_name": "Saint Edward Roman Catholic Parish",
       "site_name": "St. Edward Catholic Church (Ashland)",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1285/20261220B.pdf",
-      "captured_at": "2026-12-19T12:03:23+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1285/20261227B.pdf",
+      "captured_at": "2026-12-26T11:50:56+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1208,8 +1133,8 @@
       "parish_id": "1286",
       "parish_name": "The Catholic Community of Saint Gabriel",
       "site_name": "St. Gabriel Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1286/20261220B.pdf",
-      "captured_at": "2026-12-19T12:01:27+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1286/20261227B.pdf",
+      "captured_at": "2026-12-26T11:50:16+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1218,9 +1143,9 @@
     {
       "parish_id": "1311",
       "parish_name": "Saint Ignatius of Antioch",
-      "site_name": "Saint Ignatius of Antioch",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1311/20261220B.pdf",
-      "captured_at": "2026-12-19T11:59:06+00:00",
+      "site_name": "St. Ignatius of Antioch Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1311/20261227B.pdf",
+      "captured_at": "2026-12-26T11:49:00+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1240,8 +1165,8 @@
       "parish_id": "1318",
       "parish_name": "Immaculate Conception Catholic Church",
       "site_name": "Immaculate Conception Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1318/20261220B.pdf",
-      "captured_at": "2026-12-19T12:16:50+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1318/20261227B.pdf",
+      "captured_at": "2026-12-26T11:57:59+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1250,7 +1175,7 @@
             "start_time": 600,
             "end_time": 2300,
             "end_next_day": false,
-            "notes": "Adoration Chapel Hours",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           },
@@ -1259,7 +1184,7 @@
             "start_time": 600,
             "end_time": 2300,
             "end_next_day": false,
-            "notes": "Adoration Chapel Hours",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           },
@@ -1268,7 +1193,7 @@
             "start_time": 600,
             "end_time": 2300,
             "end_next_day": false,
-            "notes": "Adoration Chapel Hours",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           },
@@ -1277,7 +1202,7 @@
             "start_time": 600,
             "end_time": 2300,
             "end_next_day": false,
-            "notes": "Adoration Chapel Hours",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           },
@@ -1286,7 +1211,7 @@
             "start_time": 600,
             "end_time": 2300,
             "end_next_day": false,
-            "notes": "Adoration Chapel Hours",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           },
@@ -1295,7 +1220,7 @@
             "start_time": 600,
             "end_time": 2300,
             "end_next_day": false,
-            "notes": "Adoration Chapel Hours",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           },
@@ -1304,7 +1229,7 @@
             "start_time": 600,
             "end_time": 2300,
             "end_next_day": false,
-            "notes": "Adoration Chapel Hours",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           }
@@ -1315,8 +1240,8 @@
       "parish_id": "1352",
       "parish_name": "Saint Jude Church",
       "site_name": "St. Jude Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1352/20261220B.pdf",
-      "captured_at": "2026-12-19T11:56:26+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1352/20261227B.pdf",
+      "captured_at": "2026-12-26T11:47:27+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1336,8 +1261,8 @@
       "parish_id": "13722",
       "parish_name": "Our Lady Queen of Peace Church",
       "site_name": "Our Lady Queen of Peace (Church/Chapel)",
-      "bulletin_url": "https://files.ecatholic.com/13722/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T12:12:39+00:00",
+      "bulletin_url": "https://files.ecatholic.com/13722/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:55:35+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1347,8 +1272,8 @@
       "parish_id": "1397",
       "parish_name": "Holy Martyrs Catholic Church",
       "site_name": "Holy Martyrs Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1397/20261220B.pdf",
-      "captured_at": "2026-12-19T12:18:18+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1397/20261227B.pdf",
+      "captured_at": "2026-12-26T11:58:51+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1358,8 +1283,8 @@
       "parish_id": "1414",
       "parish_name": "Saint Joseph Parish",
       "site_name": "St. Joseph Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1414/20261220B.pdf",
-      "captured_at": "2026-12-19T11:56:55+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1414/20261227B.pdf",
+      "captured_at": "2026-12-26T11:47:41+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1369,8 +1294,8 @@
       "parish_id": "1445",
       "parish_name": "Saint Leo the Great",
       "site_name": "St. Leo the Great Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1445/20261220B.pdf",
-      "captured_at": "2026-12-19T11:55:18+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1445/20261227B.pdf",
+      "captured_at": "2026-12-26T11:47:06+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1379,7 +1304,7 @@
             "start_time": 900,
             "end_time": 1500,
             "end_next_day": false,
-            "notes": "First Friday of every month (in the Chapel)",
+            "notes": "First Friday of every month; held in the Chapel",
             "cancelled": false,
             "site_label": null
           }
@@ -1389,9 +1314,9 @@
     {
       "parish_id": "1472",
       "parish_name": "Saint Aloysius Parish",
-      "site_name": "Saint Aloysius Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1472/20261220B.pdf",
-      "captured_at": "2026-12-19T12:08:34+00:00",
+      "site_name": "St. Aloysius Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1472/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:34+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1400,30 +1325,20 @@
     {
       "parish_id": "1485",
       "parish_name": "Saint Ambrose Catholic Parish",
-      "site_name": "Saint Ambrose Catholic Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1485/20261220B.pdf",
-      "captured_at": "2026-12-19T12:09:52+00:00",
+      "site_name": "Saint Ambrose Catholic Parish (Main Campus)",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1485/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:58+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Monday",
-            "start_time": 900,
-            "end_time": 1930,
-            "end_next_day": false,
-            "notes": "Eucharistic Adoration (Chapel)",
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "1494",
       "parish_name": "Church of the Assumption",
       "site_name": "Church of the Assumption",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1494/20261220B.pdf",
-      "captured_at": "2026-12-19T12:21:22+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1494/20261227B.pdf",
+      "captured_at": "2026-12-26T12:00:48+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1432,7 +1347,7 @@
             "start_time": 600,
             "end_time": 2100,
             "end_next_day": false,
-            "notes": "Divine Mercy Chapel",
+            "notes": "Divine Mercy Chapel (Eucharistic Adoration)",
             "cancelled": false,
             "site_label": null
           },
@@ -1441,7 +1356,7 @@
             "start_time": 600,
             "end_time": 2100,
             "end_next_day": false,
-            "notes": "Divine Mercy Chapel",
+            "notes": "Divine Mercy Chapel (Eucharistic Adoration)",
             "cancelled": false,
             "site_label": null
           },
@@ -1450,7 +1365,7 @@
             "start_time": 600,
             "end_time": 2100,
             "end_next_day": false,
-            "notes": "Divine Mercy Chapel",
+            "notes": "Divine Mercy Chapel (Eucharistic Adoration)",
             "cancelled": false,
             "site_label": null
           },
@@ -1459,7 +1374,7 @@
             "start_time": 600,
             "end_time": 2100,
             "end_next_day": false,
-            "notes": "Divine Mercy Chapel",
+            "notes": "Divine Mercy Chapel (Eucharistic Adoration)",
             "cancelled": false,
             "site_label": null
           },
@@ -1468,7 +1383,7 @@
             "start_time": 600,
             "end_time": 2100,
             "end_next_day": false,
-            "notes": "Divine Mercy Chapel",
+            "notes": "Divine Mercy Chapel (Eucharistic Adoration)",
             "cancelled": false,
             "site_label": null
           },
@@ -1477,7 +1392,7 @@
             "start_time": 600,
             "end_time": 2100,
             "end_next_day": false,
-            "notes": "Divine Mercy Chapel",
+            "notes": "Divine Mercy Chapel (Eucharistic Adoration)",
             "cancelled": false,
             "site_label": null
           },
@@ -1486,7 +1401,7 @@
             "start_time": 600,
             "end_time": 2100,
             "end_next_day": false,
-            "notes": "Divine Mercy Chapel",
+            "notes": "Divine Mercy Chapel (Eucharistic Adoration)",
             "cancelled": false,
             "site_label": null
           }
@@ -1497,71 +1412,37 @@
       "parish_id": "1532",
       "parish_name": "Saint Mary Magdalene Catholic Community",
       "site_name": "St. Mary Magdalene Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1532/20261220B.pdf",
-      "captured_at": "2026-12-19T11:52:29+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1532/20261227B.pdf",
+      "captured_at": "2026-12-26T11:45:42+00:00",
+      "adoration": {
+        "is_perpetual": false,
+        "times": []
+      }
+    },
+    {
+      "parish_id": "1548",
+      "parish_name": "Saint Therese Parish",
+      "site_name": "Saint Therese",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1548/20261227B.pdf",
+      "captured_at": "2026-12-26T11:42:26+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
-            "day": "Sunday",
-            "start_time": 830,
-            "end_time": 2100,
-            "end_next_day": false,
-            "notes": "Chapel hours",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
             "day": "Monday",
-            "start_time": 830,
-            "end_time": 2100,
+            "start_time": 1800,
+            "end_time": null,
             "end_next_day": false,
-            "notes": "Chapel hours",
+            "notes": "Adoration & Rosary",
             "cancelled": false,
             "site_label": null
           },
           {
-            "day": "Tuesday",
-            "start_time": 830,
-            "end_time": 2100,
+            "day": "Sunday",
+            "start_time": 1430,
+            "end_time": null,
             "end_next_day": false,
-            "notes": "Chapel hours",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Wednesday",
-            "start_time": 830,
-            "end_time": 2100,
-            "end_next_day": false,
-            "notes": "Chapel hours",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Thursday",
-            "start_time": 830,
-            "end_time": 2100,
-            "end_next_day": false,
-            "notes": "Chapel hours",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Friday",
-            "start_time": 830,
-            "end_time": 2100,
-            "end_next_day": false,
-            "notes": "Chapel hours",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Saturday",
-            "start_time": 830,
-            "end_time": 2100,
-            "end_next_day": false,
-            "notes": "Chapel hours",
+            "notes": "Divine Mercy Holy Hour",
             "cancelled": false,
             "site_label": null
           }
@@ -1569,22 +1450,11 @@
       }
     },
     {
-      "parish_id": "1548",
-      "parish_name": "Saint Therese Parish",
-      "site_name": "Saint Therese Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1548/20261220B.pdf",
-      "captured_at": "2026-12-19T11:44:32+00:00",
-      "adoration": {
-        "is_perpetual": false,
-        "times": []
-      }
-    },
-    {
       "parish_id": "1572",
       "parish_name": "Saint Monica Catholic Church",
       "site_name": "Saint Monica Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1572/20261220B.pdf",
-      "captured_at": "2026-12-19T11:49:07+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1572/20261227B.pdf",
+      "captured_at": "2026-12-26T11:44:10+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1604,8 +1474,8 @@
       "parish_id": "1584",
       "parish_name": "Saint Martin of Tours Parish",
       "site_name": "St. Martin of Tours Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1584/20261220B.pdf",
-      "captured_at": "2026-12-19T11:53:51+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1584/20261227B.pdf",
+      "captured_at": "2026-12-26T11:46:34+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1679,21 +1549,49 @@
       "parish_id": "15918",
       "parish_name": "Church of the Holy Angels",
       "site_name": "Church of the Holy Angels",
-      "bulletin_url": "https://files.ecatholic.com/15918/bulletins/20261213.pdf",
-      "captured_at": "2026-12-19T12:19:10+00:00",
+      "bulletin_url": "https://files.ecatholic.com/15918/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:59:29+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": []
+        "times": [
+          {
+            "day": "Monday",
+            "start_time": 1900,
+            "end_time": 2030,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Friday",
+            "start_time": 930,
+            "end_time": 1900,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Friday",
+            "start_time": 1100,
+            "end_time": null,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": "(MC)"
+          }
+        ]
       }
     },
     {
       "parish_id": "1608",
       "parish_name": "Sacred Heart of Jesus Catholic Church",
       "site_name": "Sacred Heart of Jesus Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1608/20261220B.pdf",
-      "captured_at": "2026-12-19T12:11:14+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1608/20261227B.pdf",
+      "captured_at": "2026-12-26T11:54:50+00:00",
       "adoration": {
-        "is_perpetual": false,
+        "is_perpetual": true,
         "times": []
       }
     },
@@ -1701,8 +1599,8 @@
       "parish_id": "1639",
       "parish_name": "Saint Michael Catholic Church",
       "site_name": "St. Michael Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1639/20261220B.pdf",
-      "captured_at": "2026-12-19T11:49:48+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1639/20261227B.pdf",
+      "captured_at": "2026-12-26T11:44:42+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1712,8 +1610,8 @@
       "parish_id": "1687",
       "parish_name": "Church of the Gesu",
       "site_name": "Church of the Gesu",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1687/20261220B.pdf",
-      "captured_at": "2026-12-19T12:19:55+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1687/20261227B.pdf",
+      "captured_at": "2026-12-26T12:00:19+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1724,7 +1622,7 @@
             "end_next_day": false,
             "notes": null,
             "cancelled": false,
-            "site_label": "(Marian Chapel)"
+            "site_label": null
           }
         ]
       }
@@ -1733,8 +1631,8 @@
       "parish_id": "1704",
       "parish_name": "Saint Ladislas Church",
       "site_name": "St. Ladislas Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1704/20261220B.pdf",
-      "captured_at": "2026-12-19T11:55:58+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1704/20261227B.pdf",
+      "captured_at": "2026-12-26T11:47:20+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1762,9 +1660,9 @@
     {
       "parish_id": "1714",
       "parish_name": "Saint Noel Parish",
-      "site_name": "St. Noel Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1714/20261220B.pdf",
-      "captured_at": "2026-12-19T11:48:48+00:00",
+      "site_name": "Saint Noel Parish",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1714/20261227B.pdf",
+      "captured_at": "2026-12-26T11:44:14+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1784,8 +1682,8 @@
       "parish_id": "1733",
       "parish_name": "Church of the Resurrection",
       "site_name": "Church of the Resurrection",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1733/20261220B.pdf",
-      "captured_at": "2026-12-19T12:12:45+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1733/20261227B.pdf",
+      "captured_at": "2026-12-26T11:55:12+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1795,8 +1693,8 @@
       "parish_id": "1734",
       "parish_name": "Saint Eugene Catholic Church",
       "site_name": "St. Eugene Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1734/20261220B.pdf",
-      "captured_at": "2026-12-19T12:01:37+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1734/20261227B.pdf",
+      "captured_at": "2026-12-26T11:50:09+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1806,8 +1704,8 @@
       "parish_id": "1736",
       "parish_name": "Saint Anselm Catholic Church",
       "site_name": "St. Anselm Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1736/20261220B.pdf",
-      "captured_at": "2026-12-19T12:08:58+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1736/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:41+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1827,8 +1725,8 @@
       "parish_id": "1759",
       "parish_name": "Saint Elizabeth Ann Seton Roman Catholic Parish",
       "site_name": "St. Elizabeth Ann Seton Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1759/20261220B.pdf",
-      "captured_at": "2026-12-19T12:02:34+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1759/20261227B.pdf",
+      "captured_at": "2026-12-26T11:50:19+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1837,7 +1735,7 @@
             "start_time": 1200,
             "end_time": 1300,
             "end_next_day": false,
-            "notes": "Eucharistic Adoration",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           }
@@ -1847,9 +1745,9 @@
     {
       "parish_id": "1772",
       "parish_name": "Saint Rita Parish",
-      "site_name": "Saint Rita Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1772/20261220B.pdf",
-      "captured_at": "2026-12-19T11:45:43+00:00",
+      "site_name": "Saint Rita Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1772/20261227B.pdf",
+      "captured_at": "2026-12-26T11:43:14+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1858,7 +1756,7 @@
             "start_time": 915,
             "end_time": 1900,
             "end_next_day": false,
-            "notes": "Begins after the 8:45 morning Mass",
+            "notes": "Begins after the 8:45am Mass",
             "cancelled": false,
             "site_label": null
           }
@@ -1868,9 +1766,9 @@
     {
       "parish_id": "1776",
       "parish_name": "Saint Mark Parish",
-      "site_name": "St. Mark Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1776/20261220B.pdf",
-      "captured_at": "2026-12-19T11:54:02+00:00",
+      "site_name": "St. Mark Catholic Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1776/20261227B.pdf",
+      "captured_at": "2026-12-26T11:47:14+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1879,7 +1777,7 @@
             "start_time": 1600,
             "end_time": 1700,
             "end_next_day": false,
-            "notes": "First Friday of the month; concluding with Benediction at 5:00pm",
+            "notes": "First Friday of the Month",
             "cancelled": false,
             "site_label": null
           }
@@ -1890,8 +1788,8 @@
       "parish_id": "1786",
       "parish_name": "Saint Teresa of Avila Parish",
       "site_name": "St. Teresa of Avila Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0147/20261220B.pdf",
-      "captured_at": "2026-12-19T12:08:02+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/0147/20261227B.pdf",
+      "captured_at": "2026-12-26T11:53:06+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1911,8 +1809,8 @@
       "parish_id": "1794",
       "parish_name": "Saint Vincent de Paul Catholic Church - Akron",
       "site_name": "St. Vincent de Paul Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1794/20261220B.pdf",
-      "captured_at": "2026-12-19T11:44:33+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1794/20261227B.pdf",
+      "captured_at": "2026-12-26T11:42:08+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1931,9 +1829,9 @@
     {
       "parish_id": "1806",
       "parish_name": "Saints Robert & William",
-      "site_name": "Ss. Robert & William Catholic Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1806/20261220B.pdf",
-      "captured_at": "2026-12-19T11:41:59+00:00",
+      "site_name": "Ss. Robert & William",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1806/20261227B.pdf",
+      "captured_at": "2026-12-26T11:41:07+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1942,9 +1840,9 @@
     {
       "parish_id": "1806-sjc",
       "parish_name": "Saint John of the Cross ",
-      "site_name": "St. John of the Cross Catholic Parish",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1806/20261220B.pdf",
-      "captured_at": "2026-12-19T11:42:00+00:00",
+      "site_name": "St. John of the Cross",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1806/20261227B.pdf",
+      "captured_at": "2026-12-26T11:41:08+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1954,8 +1852,8 @@
       "parish_id": "1810",
       "parish_name": "Mother of Sorrows Parish",
       "site_name": "Mother of Sorrows Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1810/20261220B.pdf",
-      "captured_at": "2026-12-19T12:15:10+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1810/20261227B.pdf",
+      "captured_at": "2026-12-26T11:57:02+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -1965,8 +1863,8 @@
       "parish_id": "1814",
       "parish_name": "Saint Raphael Catholic Church",
       "site_name": "Saint Raphael Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1814/20261220B.pdf",
-      "captured_at": "2026-12-19T11:46:46+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1814/20261227B.pdf",
+      "captured_at": "2026-12-26T11:43:17+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -1974,17 +1872,8 @@
             "day": "Friday",
             "start_time": 1000,
             "end_time": 1600,
-            "end_next_day": false,
+            "end_next_day": true,
             "notes": "In the Franciscan Chapel",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Saturday",
-            "start_time": 900,
-            "end_time": 1600,
-            "end_next_day": false,
-            "notes": "In the Franciscan Chapel; special schedule",
             "cancelled": false,
             "site_label": null
           }
@@ -1995,8 +1884,8 @@
       "parish_id": "1823",
       "parish_name": "Sacred Heart Chapel",
       "site_name": "Sacred Heart Chapel",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1823/20261220B.pdf",
-      "captured_at": "2026-12-19T12:12:21+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1823/20261227B.pdf",
+      "captured_at": "2026-12-26T11:55:26+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2006,8 +1895,8 @@
       "parish_id": "1831",
       "parish_name": "Church of Saint Dominic",
       "site_name": "Church of St. Dominic",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1831/20261220B.pdf",
-      "captured_at": "2026-12-19T12:03:22+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1831/20261227B.pdf",
+      "captured_at": "2026-12-26T11:50:45+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2017,8 +1906,8 @@
       "parish_id": "1841",
       "parish_name": "Saint Rocco Catholic Church",
       "site_name": "Saint Rocco Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1841/20261220B.pdf",
-      "captured_at": "2026-12-19T11:45:23+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1841/20261227B.pdf",
+      "captured_at": "2026-12-26T11:42:39+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2047,8 +1936,8 @@
       "parish_id": "1855",
       "parish_name": "Saint Luke",
       "site_name": "St. Luke Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261220B.pdf",
-      "captured_at": "2026-12-19T11:55:29+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261227B.pdf",
+      "captured_at": "2026-12-26T11:46:51+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2058,8 +1947,8 @@
       "parish_id": "1855-clem",
       "parish_name": "Saint Clement - Lakewood",
       "site_name": "St. Clement Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261220B.pdf",
-      "captured_at": "2026-12-19T11:55:30+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261227B.pdf",
+      "captured_at": "2026-12-26T11:46:52+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2133,8 +2022,8 @@
       "parish_id": "1855-james",
       "parish_name": "Saint James",
       "site_name": "St. James Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261220B.pdf",
-      "captured_at": "2026-12-19T11:55:31+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1855/20261227B.pdf",
+      "captured_at": "2026-12-26T11:46:54+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2144,8 +2033,8 @@
       "parish_id": "1883",
       "parish_name": "Saint Agnes + Our Lady of Fatima Catholic Church",
       "site_name": "St. Agnes + Our Lady Of Fatima Catholic Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1883/20261220B.pdf",
-      "captured_at": "2026-12-19T12:10:24+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1883/20261227B.pdf",
+      "captured_at": "2026-12-26T11:54:03+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2154,9 +2043,9 @@
     {
       "parish_id": "1900",
       "parish_name": "Saint Augustine Church",
-      "site_name": "St. Augustine Church",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1900/20261220B.pdf",
-      "captured_at": "2026-12-19T12:07:32+00:00",
+      "site_name": "Saint Augustine Church",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1900/20261227B.pdf",
+      "captured_at": "2026-12-26T11:52:45+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2166,29 +2055,19 @@
       "parish_id": "1905",
       "parish_name": "Saint Patrick Parish",
       "site_name": "St. Patrick (STP)",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1905/20261220B.pdf",
-      "captured_at": "2026-12-19T11:48:48+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1905/20261227B.pdf",
+      "captured_at": "2026-12-26T11:44:26+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Wednesday",
-            "start_time": 1800,
-            "end_time": 2000,
-            "end_next_day": false,
-            "notes": null,
-            "cancelled": false,
-            "site_label": "(STP-RC)"
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "1905-smo",
       "parish_name": "Saint Malachi Oratory",
       "site_name": "St. Malachi (SMO)",
-      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1905/20261220B.pdf",
-      "captured_at": "2026-12-19T11:48:50+00:00",
+      "bulletin_url": "https://container.parishesonline.com/bulletins/14/1905/20261227B.pdf",
+      "captured_at": "2026-12-26T11:44:28+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2199,7 +2078,7 @@
       "parish_name": "Saint Stephen Catholic Church",
       "site_name": "St. Stephen Catholic Church",
       "bulletin_url": "https://account-media.s3.amazonaws.com/36521/uploaded/s/0e21729085_1797607260_stephen-west-salem-12-20-1.pdf",
-      "captured_at": "2026-12-19T11:45:38+00:00",
+      "captured_at": "2026-12-26T11:42:54+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2218,9 +2097,9 @@
     {
       "parish_id": "20822",
       "parish_name": "Saint Michael the Archangel Parish",
-      "site_name": "Saint Michael the Archangel Parish (Main Church/Campus)",
-      "bulletin_url": "https://files.ecatholic.com/20822/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T11:50:11+00:00",
+      "site_name": "Saint Michael the Archangel Parish",
+      "bulletin_url": "https://files.ecatholic.com/20822/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:44:35+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2238,7 +2117,7 @@
             "start_time": 1900,
             "end_time": null,
             "end_next_day": false,
-            "notes": "First Friday of each month (except New Year\u2019s Day)",
+            "notes": "First Friday of each month",
             "cancelled": false,
             "site_label": null
           }
@@ -2249,19 +2128,38 @@
       "parish_id": "21865",
       "parish_name": "Queen of Heaven Parish",
       "site_name": "Queen of Heaven Parish",
-      "bulletin_url": "https://files.ecatholic.com/21865/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T11:42:07+00:00",
+      "bulletin_url": "https://files.ecatholic.com/21865/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:41:05+00:00",
       "adoration": {
         "is_perpetual": true,
-        "times": []
+        "times": [
+          {
+            "day": "Friday",
+            "start_time": 900,
+            "end_time": 1000,
+            "end_next_day": false,
+            "notes": "First Fridays Devotion with Exposition and Benediction",
+            "cancelled": false,
+            "site_label": null
+          },
+          {
+            "day": "Saturday",
+            "start_time": 900,
+            "end_time": 1000,
+            "end_next_day": false,
+            "notes": "First Saturdays Devotion with Exposition and Benediction",
+            "cancelled": false,
+            "site_label": null
+          }
+        ]
       }
     },
     {
       "parish_id": "22544",
       "parish_name": "Saint Bernard Parish",
-      "site_name": "Saint Bernard Parish (Main Church)",
-      "bulletin_url": "https://files.ecatholic.com/22544/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T12:06:21+00:00",
+      "site_name": "St. Bernard Parish",
+      "bulletin_url": "https://files.ecatholic.com/22544/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:51:52+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2271,8 +2169,8 @@
       "parish_id": "23926",
       "parish_name": "Saint Mary Parish",
       "site_name": "St. Mary Parish",
-      "bulletin_url": "https://files.ecatholic.com/23926/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T11:54:17+00:00",
+      "bulletin_url": "https://files.ecatholic.com/23926/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:46:14+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2293,7 +2191,7 @@
       "parish_name": "Saint John Nepomucene Parish",
       "site_name": "St. John Nepomucene Catholic Church",
       "bulletin_url": "https://files.ecatholic.com/2452/bulletins/20261213.pdf",
-      "captured_at": "2026-12-19T11:57:50+00:00",
+      "captured_at": "2026-12-26T11:48:34+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2303,8 +2201,8 @@
       "parish_id": "2492",
       "parish_name": "Saint Charles Borromeo Parish",
       "site_name": "St. Charles Borromeo Church",
-      "bulletin_url": "https://files.ecatholic.com/2492/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T12:06:05+00:00",
+      "bulletin_url": "https://files.ecatholic.com/2492/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:51:45+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2314,8 +2212,8 @@
       "parish_id": "26778",
       "parish_name": "Saint Patrick Church",
       "site_name": "St. Patrick Church",
-      "bulletin_url": "https://files.ecatholic.com/26778/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T11:47:48+00:00",
+      "bulletin_url": "https://files.ecatholic.com/26778/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:43:37+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2324,12 +2222,22 @@
     {
       "parish_id": "29182",
       "parish_name": "Saint Mary",
-      "site_name": "Saint Mary Parish",
-      "bulletin_url": "https://files.ecatholic.com/29182/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T11:53:01+00:00",
+      "site_name": "St. Mary Parish",
+      "bulletin_url": "https://files.ecatholic.com/29182/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:46:10+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": []
+        "times": [
+          {
+            "day": "Thursday",
+            "start_time": 2300,
+            "end_time": 0,
+            "end_next_day": true,
+            "notes": "Midnight Adoration",
+            "cancelled": false,
+            "site_label": null
+          }
+        ]
       }
     },
     {
@@ -2337,7 +2245,7 @@
       "parish_name": "Saint Peter Parish",
       "site_name": "Saint Peter Parish",
       "bulletin_url": "https://files.ecatholic.com/29676/bulletins/20261213.pdf",
-      "captured_at": "2026-12-19T11:47:09+00:00",
+      "captured_at": "2026-12-26T11:43:10+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2347,8 +2255,8 @@
       "parish_id": "30803",
       "parish_name": "Our Lady of Grace Catholic Church",
       "site_name": "Our Lady of Grace Catholic Church",
-      "bulletin_url": "https://files.ecatholic.com/30803/bulletins/20261213.pdf",
-      "captured_at": "2026-12-19T12:14:34+00:00",
+      "bulletin_url": "https://files.ecatholic.com/30803/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:56:29+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2357,7 +2265,7 @@
             "start_time": 830,
             "end_time": 1800,
             "end_next_day": false,
-            "notes": "Adoration",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           }
@@ -2368,53 +2276,53 @@
       "parish_id": "37345",
       "parish_name": "Saint Justin Martyr Church",
       "site_name": "St. Justin Martyr Church",
-      "bulletin_url": "https://files.ecatholic.com/37345/bulletins/20261213.pdf",
-      "captured_at": "2026-12-19T11:55:32+00:00",
+      "bulletin_url": "https://files.ecatholic.com/37345/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:47:22+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
             "day": "Monday",
-            "start_time": 2100,
+            "start_time": 900,
             "end_time": 1500,
-            "end_next_day": true,
-            "notes": "In the Chapel",
+            "end_next_day": false,
+            "notes": "In the chapel",
             "cancelled": false,
             "site_label": null
           },
           {
             "day": "Tuesday",
-            "start_time": 2100,
+            "start_time": 900,
             "end_time": 1500,
-            "end_next_day": true,
-            "notes": "In the Chapel",
+            "end_next_day": false,
+            "notes": "In the chapel",
             "cancelled": false,
             "site_label": null
           },
           {
             "day": "Wednesday",
-            "start_time": 2100,
+            "start_time": 900,
             "end_time": 1500,
-            "end_next_day": true,
-            "notes": "In the Chapel",
+            "end_next_day": false,
+            "notes": "In the chapel",
             "cancelled": false,
             "site_label": null
           },
           {
             "day": "Thursday",
-            "start_time": 2100,
+            "start_time": 900,
             "end_time": 1500,
-            "end_next_day": true,
-            "notes": "In the Chapel",
+            "end_next_day": false,
+            "notes": "In the chapel",
             "cancelled": false,
             "site_label": null
           },
           {
             "day": "Friday",
-            "start_time": 2100,
+            "start_time": 900,
             "end_time": 1500,
-            "end_next_day": true,
-            "notes": "In the Chapel",
+            "end_next_day": false,
+            "notes": "In the chapel",
             "cancelled": false,
             "site_label": null
           }
@@ -2425,8 +2333,8 @@
       "parish_id": "40500",
       "parish_name": "Saint Helen",
       "site_name": "Saint Helen Catholic Church",
-      "bulletin_url": "https://files.ecatholic.com/40500/bulletins/20261213.pdf",
-      "captured_at": "2026-12-19T12:02:01+00:00",
+      "bulletin_url": "https://files.ecatholic.com/40500/bulletins/20261220.pdf",
+      "captured_at": "2026-12-26T11:50:31+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2452,11 +2360,32 @@
       }
     },
     {
+      "parish_id": "40750",
+      "parish_name": "Church of Saint Clare",
+      "site_name": "Church of Saint Clare",
+      "bulletin_url": "https://files.ecatholic.com/40750/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:51:30+00:00",
+      "adoration": {
+        "is_perpetual": false,
+        "times": [
+          {
+            "day": "Wednesday",
+            "start_time": 900,
+            "end_time": 1300,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": "(CH)"
+          }
+        ]
+      }
+    },
+    {
       "parish_id": "5217",
       "parish_name": "Holy Rosary Church",
       "site_name": "Holy Rosary Church",
-      "bulletin_url": "https://files.ecatholic.com/5217/bulletins/20261220.pdf",
-      "captured_at": "2026-12-19T12:17:58+00:00",
+      "bulletin_url": "https://files.ecatholic.com/5217/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:58:31+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2477,6 +2406,15 @@
             "notes": "First Friday: Exposition of the Blessed Sacrament after 12:15 p.m. Mass until 1:45 p.m.",
             "cancelled": false,
             "site_label": null
+          },
+          {
+            "day": "Friday",
+            "start_time": 1100,
+            "end_time": 2345,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
           }
         ]
       }
@@ -2485,8 +2423,8 @@
       "parish_id": "5493",
       "parish_name": "Saint Paschal Baylon",
       "site_name": "Saint Paschal Baylon Church",
-      "bulletin_url": "https://files.ecatholic.com/5493/bulletins/20261213.pdf",
-      "captured_at": "2026-12-19T11:50:45+00:00",
+      "bulletin_url": "https://files.ecatholic.com/5493/bulletins/20261227.pdf",
+      "captured_at": "2026-12-26T11:44:15+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2506,8 +2444,8 @@
       "parish_id": "amherst",
       "parish_name": "Saint Joseph",
       "site_name": "St. Joseph Parish",
-      "bulletin_url": "https://stjosephamherst.com/wp-content/uploads/2026/12/Joseph-Nativity-Amherst-12-20.pdf",
-      "captured_at": "2026-12-19T11:57:10+00:00",
+      "bulletin_url": "https://stjosephamherst.com/wp-content/uploads/2026/12/Joseph-Nativity-Amherst-12-27.pdf",
+      "captured_at": "2026-12-26T11:48:03+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2517,8 +2455,8 @@
       "parish_id": "amherst-bvm",
       "parish_name": "Nativity of the Blessed Virgin Mary, South Amherst.",
       "site_name": "Nativity of the BVM Parish",
-      "bulletin_url": "https://stjosephamherst.com/wp-content/uploads/2026/12/Joseph-Nativity-Amherst-12-20.pdf",
-      "captured_at": "2026-12-19T11:57:11+00:00",
+      "bulletin_url": "https://stjosephamherst.com/wp-content/uploads/2026/12/Joseph-Nativity-Amherst-12-27.pdf",
+      "captured_at": "2026-12-26T11:48:05+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2527,7 +2465,7 @@
             "start_time": 1100,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "Eucharistic Adoration (NBVM)",
+            "notes": null,
             "cancelled": false,
             "site_label": "(NBVM)"
           },
@@ -2536,7 +2474,7 @@
             "start_time": 1100,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "Eucharistic Adoration (NBVM)",
+            "notes": null,
             "cancelled": false,
             "site_label": "(NBVM)"
           },
@@ -2545,7 +2483,7 @@
             "start_time": 1100,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "Eucharistic Adoration (NBVM)",
+            "notes": null,
             "cancelled": false,
             "site_label": "(NBVM)"
           },
@@ -2554,7 +2492,7 @@
             "start_time": 1100,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "Eucharistic Adoration (NBVM)",
+            "notes": null,
             "cancelled": false,
             "site_label": "(NBVM)"
           },
@@ -2563,7 +2501,7 @@
             "start_time": 1100,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "Eucharistic Adoration (NBVM)",
+            "notes": null,
             "cancelled": false,
             "site_label": "(NBVM)"
           }
@@ -2574,8 +2512,8 @@
       "parish_id": "bearer",
       "parish_name": "Saint Edward, Parkman",
       "site_name": "St. Edward",
-      "bulletin_url": "https://www.ssedwardlucy.com/uploads/1/3/2/1/132124471/december_20_2026.pdf",
-      "captured_at": "2026-12-19T12:04:11+00:00",
+      "bulletin_url": "https://www.ssedwardlucy.com/uploads/1/3/2/1/132124471/december_27_2026.pdf",
+      "captured_at": "2026-12-26T11:50:46+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2584,7 +2522,7 @@
             "start_time": 1000,
             "end_time": 1800,
             "end_next_day": false,
-            "notes": null,
+            "notes": "In the Chapel",
             "cancelled": false,
             "site_label": null
           }
@@ -2595,8 +2533,8 @@
       "parish_id": "bearer-mission",
       "parish_name": "Saint Lucy Mission",
       "site_name": "St. Lucy",
-      "bulletin_url": "https://www.ssedwardlucy.com/uploads/1/3/2/1/132124471/december_20_2026.pdf",
-      "captured_at": "2026-12-19T12:04:12+00:00",
+      "bulletin_url": "https://www.ssedwardlucy.com/uploads/1/3/2/1/132124471/december_27_2026.pdf",
+      "captured_at": "2026-12-26T11:50:48+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2616,8 +2554,8 @@
       "parish_id": "holy-family-parma-oh",
       "parish_name": "Holy Family Parish",
       "site_name": "Holy Family Parish (Church)",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=tK0Fc66MmAxzBie%2BJ9UUDy0T3Az3bRGTn%2BCjKWp4CruFyBXkh9s%2BOfhB%2F4JlZCs2E1iqVe%2FzjwIY0XY5S%2BdpO4cxmncXwMWbZRwHAkxjaMs%3D",
-      "captured_at": "2026-12-19T12:19:29+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=ie%2BvZYFubF3hZYG1aEukTe3hzb2Wz%2FNNSYnEcUUcD3ZwG1L33N4eu15lkG5NMfcWK0LP8wCXET2Qw%2FZQpboW7wJ9Y%2B6pVOnNl%2Ba4fSwjx2E%3D",
+      "captured_at": "2026-12-26T11:59:23+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2635,7 +2573,7 @@
             "start_time": 720,
             "end_time": 820,
             "end_next_day": false,
-            "notes": "Exposition",
+            "notes": "Adoration",
             "cancelled": false,
             "site_label": null
           },
@@ -2644,7 +2582,7 @@
             "start_time": 720,
             "end_time": 820,
             "end_next_day": false,
-            "notes": "Exposition",
+            "notes": "Adoration",
             "cancelled": false,
             "site_label": null
           },
@@ -2653,7 +2591,7 @@
             "start_time": 720,
             "end_time": 820,
             "end_next_day": false,
-            "notes": "Exposition",
+            "notes": "Adoration",
             "cancelled": false,
             "site_label": null
           },
@@ -2662,7 +2600,7 @@
             "start_time": 720,
             "end_time": 820,
             "end_next_day": false,
-            "notes": "Exposition",
+            "notes": "Adoration",
             "cancelled": false,
             "site_label": null
           },
@@ -2683,7 +2621,7 @@
       "parish_name": "Holy Spirit Catholic Church",
       "site_name": "Holy Spirit Catholic Church",
       "bulletin_url": "https://www.holyspiritcleveland.org/wp-content/uploads/2026/11/bulletin_DECEMBER-2026.pdf",
-      "captured_at": "2026-12-19T12:17:20+00:00",
+      "captured_at": "2026-12-26T11:58:33+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2703,8 +2641,8 @@
       "parish_id": "immaculate-heart-of-mary-cuyahoga-falls-oh",
       "parish_name": "Immaculate Heart of Mary Church",
       "site_name": "Immaculate Heart of Mary Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=npYJVcqe9l4fdMyu4w63knVD82BUvFFlhbV6SD%2BR8W0mnyJEKyhSTjhl8Fo3vk5PZVEKmoHzXaSoJygrDH7z6ioBC5iVeTGPN%2FVzqIoT%2FKY%3D",
-      "captured_at": "2026-12-19T12:16:05+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=kIILnBsEazDnu8GcaQOA0KI66%2BSzWfUy67Rie%2BYSSpac00GupIAHbXrYKFQydDT6PtgalleOITGAvHm%2BkJsJWCmLogEIpR8lD6Ps2f%2BpXGs%3D",
+      "captured_at": "2026-12-26T11:57:48+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2724,29 +2662,19 @@
       "parish_id": "immat-con-cle",
       "parish_name": "Immaculate Conception, Cleveland",
       "site_name": "Immaculate Conception Oratory",
-      "bulletin_url": "https://institute-christ-king.org/images/cleveland/bulletins/Cleveland_Bulletin_2026-12-13.pdf",
-      "captured_at": "2026-12-19T12:16:57+00:00",
+      "bulletin_url": "https://institute-christ-king.org/images/cleveland/bulletins/Cleveland_Bulletin_2026-12-20.pdf",
+      "captured_at": "2026-12-26T11:58:00+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Thursday",
-            "start_time": 1730,
-            "end_time": null,
-            "end_next_day": false,
-            "notes": "Holy Hour",
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "nativity-of-blessed-virgin-mary-lorain-oh",
       "parish_name": "Nativity of the Blessed Virgin Mary Parish",
       "site_name": "Nativity of the Blessed Virgin Mary Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=Xwkp4%2BIuLHCdxTYTLYZQN8nqLBhY37IHNTZXaoyQ83VafOQ4uFRY8VzdcVyAj9N244HSSuNml9xh3OXJkenS3JJ8l5mGcFGlqpdxSfIHLVY%3D",
-      "captured_at": "2026-12-19T12:15:40+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=U2Wdi5Gtxjug79I3aZwNLm4BxKoU2fyiMq4X9s4L5xfhkdmsHtaibwzgFui%2Fn%2BbLhJb%2FoLaBavUFD88dSr4uXRRyvfP%2FYQ16ND5TWDF2y24%3D",
+      "captured_at": "2026-12-26T11:57:14+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2765,65 +2693,38 @@
     {
       "parish_id": "olg-m",
       "parish_name": "Our Lady of Guadalupe Parish",
-      "site_name": "Our Lady of Guadalupe Church",
-      "bulletin_url": "https://olg.cc/wp-content/uploads/2026/12/20261220.pdf",
-      "captured_at": "2026-12-19T12:14:41+00:00",
+      "site_name": "Our Lady of Guadalupe Parish",
+      "bulletin_url": "https://olg.cc/wp-content/uploads/2026/12/20261227.pdf",
+      "captured_at": "2026-12-26T11:56:25+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
             "day": "Monday",
             "start_time": 900,
-            "end_time": 800,
-            "end_next_day": true,
-            "notes": "Perpetual",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Monday",
-            "start_time": 900,
             "end_time": 1600,
             "end_next_day": false,
-            "notes": "Daily",
+            "notes": "Eucharistic Adoration",
             "cancelled": false,
-            "site_label": null
+            "site_label": "HFC"
           },
           {
             "day": "Tuesday",
             "start_time": 900,
             "end_time": 1600,
             "end_next_day": false,
-            "notes": "Daily",
+            "notes": "Eucharistic Adoration",
             "cancelled": false,
-            "site_label": null
+            "site_label": "HFC"
           },
           {
             "day": "Wednesday",
             "start_time": 900,
             "end_time": 1600,
             "end_next_day": false,
-            "notes": "Daily",
+            "notes": "Eucharistic Adoration",
             "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Thursday",
-            "start_time": 900,
-            "end_time": 1600,
-            "end_next_day": false,
-            "notes": "Daily",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Friday",
-            "start_time": 900,
-            "end_time": 1400,
-            "end_next_day": false,
-            "notes": "Daily",
-            "cancelled": false,
-            "site_label": null
+            "site_label": "HFC"
           }
         ]
       }
@@ -2832,8 +2733,8 @@
       "parish_id": "olhc-lodi",
       "parish_name": "Our Lady Help of Christians Catholic Church - Lodi",
       "site_name": "Lodi Worship Site",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=qxRIVfywNZjuXiQlkHVQ82y%2FIFqxB3i4zaOJnSr3gRiuPvfvMIkHfodo9LucEbGffKGdBgIwCYLRWH6jCgFcX8ssHN%2FRXRwkOMC0F%2BcwOKA%3D",
-      "captured_at": "2026-12-19T12:15:40+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=tESKGGMdwAL2CZbsKBl6IIkUAnMr%2B2RBT9eaoWjz%2F0ogxrOref2OdetYrhtlMee8kwn7Ne2advzBG3%2FkYwT1OaO4H9WXEGDigiy01M7MWkg%3D",
+      "captured_at": "2026-12-26T11:57:29+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2843,8 +2744,8 @@
       "parish_id": "olhc-nova",
       "parish_name": "Our Lady Help of Christians Catholic Church - Nova",
       "site_name": "Nova Worship Site",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=qxRIVfywNZjuXiQlkHVQ82y%2FIFqxB3i4zaOJnSr3gRiuPvfvMIkHfodo9LucEbGffKGdBgIwCYLRWH6jCgFcX8ssHN%2FRXRwkOMC0F%2BcwOKA%3D",
-      "captured_at": "2026-12-19T12:15:41+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=tESKGGMdwAL2CZbsKBl6IIkUAnMr%2B2RBT9eaoWjz%2F0ogxrOref2OdetYrhtlMee8kwn7Ne2advzBG3%2FkYwT1OaO4H9WXEGDigiy01M7MWkg%3D",
+      "captured_at": "2026-12-26T11:57:31+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2854,8 +2755,8 @@
       "parish_id": "olhc-seville",
       "parish_name": "Our Lady Help of Christians Catholic Church - Seville",
       "site_name": "Seville Worship Site",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=qxRIVfywNZjuXiQlkHVQ82y%2FIFqxB3i4zaOJnSr3gRiuPvfvMIkHfodo9LucEbGffKGdBgIwCYLRWH6jCgFcX8ssHN%2FRXRwkOMC0F%2BcwOKA%3D",
-      "captured_at": "2026-12-19T12:15:43+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=tESKGGMdwAL2CZbsKBl6IIkUAnMr%2B2RBT9eaoWjz%2F0ogxrOref2OdetYrhtlMee8kwn7Ne2advzBG3%2FkYwT1OaO4H9WXEGDigiy01M7MWkg%3D",
+      "captured_at": "2026-12-26T11:57:33+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -2865,8 +2766,8 @@
       "parish_id": "our-lady-help-of-christians-litchfield-oh",
       "parish_name": "Our Lady Help of Christians Catholic Church - Litchfield",
       "site_name": "Litchfield Worship Site and Administrative Offices",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=qxRIVfywNZjuXiQlkHVQ82y%2FIFqxB3i4zaOJnSr3gRiuPvfvMIkHfodo9LucEbGffKGdBgIwCYLRWH6jCgFcX8ssHN%2FRXRwkOMC0F%2BcwOKA%3D",
-      "captured_at": "2026-12-19T12:15:39+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=tESKGGMdwAL2CZbsKBl6IIkUAnMr%2B2RBT9eaoWjz%2F0ogxrOref2OdetYrhtlMee8kwn7Ne2advzBG3%2FkYwT1OaO4H9WXEGDigiy01M7MWkg%3D",
+      "captured_at": "2026-12-26T11:57:28+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2875,7 +2776,7 @@
             "start_time": 1800,
             "end_time": null,
             "end_next_day": false,
-            "notes": "First Friday of the month",
+            "notes": "First Friday",
             "cancelled": false,
             "site_label": null
           }
@@ -2885,9 +2786,9 @@
     {
       "parish_id": "our-lady-of-angels-cleveland-oh",
       "parish_name": "Our Lady of Angels",
-      "site_name": "Our Lady of Angels (Church Campus)",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=335rKb2X1h3rjXCH1am0oh1jCyUapP6VK7egdBuKla9Huz9%2FEY9ZRcUb%2BMBohjdah5w2nuogYhQe%2Bs7fFdL1Oy5kjE1GuvUi1lxCB4fOw1k%3D",
-      "captured_at": "2026-12-19T12:15:04+00:00",
+      "site_name": "Our Lady of Angels",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=R0HU%2Bnf6ciUVNLutPo37jMxT7OCNu%2FesOr8uXHjDp2jZkMcHmJ%2BSb0GsLL9m20v6ZLXQ2tvUO95sizxtSAiogkOx1DD6I3cKHJmdVjha0ts%3D",
+      "captured_at": "2026-12-26T11:57:24+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2961,8 +2862,8 @@
       "parish_id": "our-lady-of-lourdes-cleveland-oh",
       "parish_name": "Our Lady of Lourdes Parish",
       "site_name": "Our Lady of Lourdes Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=45JivtoSR6O%2B1NCYRqZBWQwcbF2JKfmUsunfdEEY8ONvtCaGNZ%2B%2F8eq54XUVI%2F6BFLbh15fOMGXMrUvRu88pHYosibvzzszGfa3skTfBidY%3D",
-      "captured_at": "2026-12-19T12:13:43+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=diDKoVlhfPvm3BZN7iBgBpbFZPfVen15JwcgyCpzfhWw7srgZTvs3FX%2B9RlRTMV%2FZ3emAdQpx6Q0BXOUy0HMOlmgAls6aC6lD0S0Su5PtoA%3D",
+      "captured_at": "2026-12-26T11:56:20+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -2971,7 +2872,7 @@
             "start_time": 1900,
             "end_time": null,
             "end_next_day": false,
-            "notes": "Holy Hour (First Thursday of the month)",
+            "notes": "First Thursday of the month (Holy Hour)",
             "cancelled": false,
             "site_label": null
           }
@@ -2982,8 +2883,8 @@
       "parish_id": "our-lady-of-mount-carmel-wickliffe-oh",
       "parish_name": "Our Lady of Mt. Carmel Church",
       "site_name": "Our Lady of Mt. Carmel Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=e3hNoW9q5jeE%2FeSlGh21L%2F70Gz5C0RyMGGLQoh01x%2FGmaTJheH5nQK%2Bt%2Bm8LznuocO%2Ba0jMrP5yjJR5wBMabrRfZPgyq54hT%2F73gYpYwjoE%3D",
-      "captured_at": "2026-12-19T12:14:03+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=IauMnw1u%2BAzbYkKLLqoMcYpjRTfmnC6nn7Eiw7HmxHRFHLEmEvRdBP9xAfFYpwc7bZnnnLtJQxUFAAB1b5QkJkzZcoT1QZIBC4XQn5gtm50%3D",
+      "captured_at": "2026-12-26T11:56:09+00:00",
       "adoration": {
         "is_perpetual": true,
         "times": []
@@ -2993,8 +2894,8 @@
       "parish_id": "our-lady-of-victory-tallmadge-oh",
       "parish_name": "Our Lady of Victory Church",
       "site_name": "Our Lady of Victory Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=y6Q522maK5%2Bq5WPh%2F3aDWgxJSDrFJZugWyOgtNNJ%2BOteTJtNC8yLlnQP8UVKUgMWKobeyQohQ1bvmadCHqn8bxpXLNDuWXTodpC7lJI3lGI%3D",
-      "captured_at": "2026-12-19T12:12:39+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=WSoByak1QEsC%2FJkCfhibnHaWHWKdNiFDzsmE6gqm%2FIGMlHsmI6NC2Eup7lK6eT%2FLx%2Frk47Ijt6GiN%2FqFIG1Z7Kb%2FP7Ph4qAh1fO8veyR1Qc%3D",
+      "captured_at": "2026-12-26T11:55:40+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3004,14 +2905,14 @@
       "parish_id": "sa-o",
       "parish_name": "Saint Agnes Church (Orrville, Ohio)",
       "site_name": "St. Agnes Church",
-      "bulletin_url": "https://irp.cdn-website.com/e66a8a1f/files/uploaded/Agnes+Orrville+12-13.pdf",
-      "captured_at": "2026-12-19T12:09:44+00:00",
+      "bulletin_url": "https://irp.cdn-website.com/e66a8a1f/files/uploaded/Agnes+Orrville+12-20.pdf",
+      "captured_at": "2026-12-26T11:54:06+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
           {
             "day": "Thursday",
-            "start_time": 915,
+            "start_time": 845,
             "end_time": 2045,
             "end_next_day": false,
             "notes": "After the 8:15 a.m. Mass; concludes with Benediction at 8:45 p.m.",
@@ -3024,9 +2925,9 @@
     {
       "parish_id": "saint-agnes-elyria-oh",
       "parish_name": "Saint Agnes - Elyria",
-      "site_name": "St. Agnes",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=M87n8xnHfiQpCG1RnjcqNCw5U3ybGFCtvRLlc%2FbkrZTBuAWj24KOPU5RraQaHc%2BZ1ukGiqKxNDpwuys9OUYLWl3cB%2FAlkuiyDHXPztoUI4M%3D",
-      "captured_at": "2026-12-19T12:11:37+00:00",
+      "site_name": "Saint Agnes Catholic Church",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=n8o4YB1UWVYlZJ3EuMOo7AJ8MfXNZuCUFG3Wtxi%2BHRBgoSINmRuWFOvpfpiv5zV%2BimqQIRk9M4WSGiS7gKuUEE0BjYxkHZ17H%2BtWyF2wJ6A%3D",
+      "captured_at": "2026-12-26T11:55:15+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3045,20 +2946,30 @@
     {
       "parish_id": "saint-agnes-elyria-oh-ola",
       "parish_name": "Saint Mary (Our Lady of the Assumption) - Elyria",
-      "site_name": "St. Mary",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=M87n8xnHfiQpCG1RnjcqNCw5U3ybGFCtvRLlc%2FbkrZTBuAWj24KOPU5RraQaHc%2BZ1ukGiqKxNDpwuys9OUYLWl3cB%2FAlkuiyDHXPztoUI4M%3D",
-      "captured_at": "2026-12-19T12:11:38+00:00",
+      "site_name": "Saint Mary Catholic Church (Our Lady of the Assumption)",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=n8o4YB1UWVYlZJ3EuMOo7AJ8MfXNZuCUFG3Wtxi%2BHRBgoSINmRuWFOvpfpiv5zV%2BimqQIRk9M4WSGiS7gKuUEE0BjYxkHZ17H%2BtWyF2wJ6A%3D",
+      "captured_at": "2026-12-26T11:55:17+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": []
+        "times": [
+          {
+            "day": "Thursday",
+            "start_time": 930,
+            "end_time": 1130,
+            "end_next_day": false,
+            "notes": "Eucharistic Adoration - Lower Church",
+            "cancelled": false,
+            "site_label": null
+          }
+        ]
       }
     },
     {
       "parish_id": "saint-albert-the-great-north-royalton-oh",
       "parish_name": "Saint Albert the Great Roman Catholic Parish",
       "site_name": "St. Albert the Great Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=t7yuZ1BDKtE21eFiLtdYR0U4JkP%2B7yNB%2B%2BEHPM4Rsd2Cla4SJC2rfs7Jlf290Y0pfW%2FEwys1IjmaoG9ej%2BBSOttPFkZIbgC90mvpBYbmQiM%3D",
-      "captured_at": "2026-12-19T12:09:58+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=T4Z4x4sH0ky5wQaOJ%2BoE1wk3tWjoti0uPc9yd4CVuHv90NCabcP4zI4u9ThSx8C51Fh21Y6ZastEUuKKYTKdmJvQQIZVGfyIs3ce4S4dbk4%3D",
+      "captured_at": "2026-12-26T11:54:05+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3070,6 +2981,15 @@
             "notes": null,
             "cancelled": false,
             "site_label": null
+          },
+          {
+            "day": "Friday",
+            "start_time": 0,
+            "end_time": 1700,
+            "end_next_day": false,
+            "notes": "Ends at 5:00pm",
+            "cancelled": false,
+            "site_label": null
           }
         ]
       }
@@ -3078,30 +2998,11 @@
       "parish_id": "saint-john-bosco-parma-heights-oh",
       "parish_name": "Saint John Bosco Church",
       "site_name": "St. John Bosco",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=Ab8IDCVi2Nz3gN2I2yewrtR%2FF%2FTDDEmGEruq6k2y2CQ7c38e99M%2Bqmc5Hr9tmTFtO19Y7kO9Yg6DZ%2F88dG4oQuPm8aq%2BiwsAerfsRIKZcII%3D",
-      "captured_at": "2026-12-19T11:58:27+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=pIgQ%2FKfc0fCOKzHXTiylajj4Nlol9%2Bh72uV0YOZp1FHHDaxGQoyWd0nS55nwzUOBuXWIZdG4z5S2s8bAQrFmvbKRKoRfOHlw7pZm82E6diE%3D",
+      "captured_at": "2026-12-26T11:48:55+00:00",
       "adoration": {
         "is_perpetual": true,
-        "times": [
-          {
-            "day": "Tuesday",
-            "start_time": 2200,
-            "end_time": 600,
-            "end_next_day": true,
-            "notes": "Blessed Sacrament reposed",
-            "cancelled": false,
-            "site_label": null
-          },
-          {
-            "day": "Wednesday",
-            "start_time": 2200,
-            "end_time": 600,
-            "end_next_day": true,
-            "notes": "Blessed Sacrament reposed",
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
+        "times": []
       }
     },
     {
@@ -3109,7 +3010,7 @@
       "parish_name": "Saint Barbara",
       "site_name": "St Barbara Church",
       "bulletin_url": "https://www.stbarbarachurch.com/",
-      "captured_at": "2026-12-19T12:06:35+00:00",
+      "captured_at": "2026-12-26T11:52:19+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3128,9 +3029,9 @@
     {
       "parish_id": "sc-c",
       "parish_name": "St. Casimir Parish",
-      "site_name": "Church of St. Casimir (Parafia Sw. Kazimierza)",
-      "bulletin_url": "https://www.stcasimir.com/s/Bulletin-English-2026-12-20.pdf",
-      "captured_at": "2026-12-19T12:05:20+00:00",
+      "site_name": "Church of St. Casimir / Parafia Sw. Kazimierza",
+      "bulletin_url": "https://www.stcasimir.com/s/Bulletin-English-2026-12-27.pdf",
+      "captured_at": "2026-12-26T11:51:35+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3160,9 +3061,9 @@
     {
       "parish_id": "sc-p",
       "parish_name": "Saint Columbkille Parish",
-      "site_name": "St. Columbkille Parish (Main Church)",
+      "site_name": "St. Columbkille Parish",
       "bulletin_url": "https://irp.cdn-website.com/b80bca3b/files/uploaded/12-20.pdf",
-      "captured_at": "2026-12-19T12:03:56+00:00",
+      "captured_at": "2026-12-26T11:51:12+00:00",
       "adoration": {
         "is_perpetual": true,
         "times": []
@@ -3171,9 +3072,9 @@
     {
       "parish_id": "scas-e",
       "parish_name": "Church of Saint Casimir / Parafia Sw. Kazimierza",
-      "site_name": "St. Casimir (Church)",
+      "site_name": "St. Casimir",
       "bulletin_url": "http://www.saintcasimirparish.org/main-en/masses-en.html",
-      "captured_at": "2026-12-19T12:04:38+00:00",
+      "captured_at": "2026-12-26T11:51:27+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3191,7 +3092,7 @@
             "start_time": 1700,
             "end_time": 1800,
             "end_next_day": false,
-            "notes": "Second Tuesday of the month; Quiet prayer before the Blessed Sacrament in church.",
+            "notes": "Second Tuesday of the month; in church.",
             "cancelled": false,
             "site_label": null
           }
@@ -3201,9 +3102,9 @@
     {
       "parish_id": "scy-perry",
       "parish_name": "Saint Cyprian Parish",
-      "site_name": "Parish Church",
+      "site_name": "Parish (site name not specified)",
       "bulletin_url": "https://www.stcypriansparish.com/upcoming-events",
-      "captured_at": "2026-12-19T12:02:53+00:00",
+      "captured_at": "2026-12-26T11:50:40+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3213,8 +3114,8 @@
       "parish_id": "sem-c",
       "parish_name": "Saint Emeric Parish",
       "site_name": "St. Emeric Church",
-      "bulletin_url": "https://stemeric.com/third-sunday-of-advent-b-december-13-2026-gaudete-sunday/",
-      "captured_at": "2026-12-19T12:02:19+00:00",
+      "bulletin_url": "https://stemeric.com/fourth-sunday-of-advent-december-20-2026/",
+      "captured_at": "2026-12-26T11:50:24+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3225,7 +3126,7 @@
       "parish_name": "Saint Francis de Sales",
       "site_name": "St. Francis de Sales Church",
       "bulletin_url": "https://stfparish.com/wp-content/uploads/2026/12/Francis-Akron-12-20-compressed.pdf",
-      "captured_at": "2026-12-19T12:02:32+00:00",
+      "captured_at": "2026-12-26T11:50:47+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3234,7 +3135,7 @@
             "start_time": 700,
             "end_time": 800,
             "end_next_day": false,
-            "notes": null,
+            "notes": "Breaking for Masses",
             "cancelled": false,
             "site_label": null
           },
@@ -3243,7 +3144,7 @@
             "start_time": 1800,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "(breaking for Masses)",
+            "notes": "Breaking for Masses",
             "cancelled": false,
             "site_label": null
           },
@@ -3252,7 +3153,7 @@
             "start_time": 700,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "(breaking for Masses)",
+            "notes": "Breaking for Masses",
             "cancelled": false,
             "site_label": null
           },
@@ -3261,7 +3162,7 @@
             "start_time": 700,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "(breaking for Masses)",
+            "notes": "Breaking for Masses",
             "cancelled": false,
             "site_label": null
           },
@@ -3270,7 +3171,7 @@
             "start_time": 700,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "(breaking for Masses)",
+            "notes": "Breaking for Masses",
             "cancelled": false,
             "site_label": null
           },
@@ -3279,7 +3180,7 @@
             "start_time": 700,
             "end_time": 2200,
             "end_next_day": false,
-            "notes": "(breaking for Masses)",
+            "notes": "Breaking for Masses",
             "cancelled": false,
             "site_label": null
           }
@@ -3300,30 +3201,20 @@
     {
       "parish_id": "shc",
       "parish_name": "Sacred Heart, Oberlin",
-      "site_name": "Sacred Heart of Jesus Catholic Church (Oberlin)",
+      "site_name": "Sacred Heart of Jesus Catholic Church",
       "bulletin_url": "https://shoj.cc/PDFs/Bulletins/CurrentBulletin.pdf",
-      "captured_at": "2026-12-19T12:13:44+00:00",
+      "captured_at": "2026-12-26T11:55:43+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Friday",
-            "start_time": 700,
-            "end_time": 830,
-            "end_next_day": false,
-            "notes": "Eucharistic Adoration & Confession",
-            "cancelled": false,
-            "site_label": null
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "shc-pat",
       "parish_name": "Saint Patrick, Wellington",
-      "site_name": "St. Patrick Church (Wellington)",
+      "site_name": "St. Patrick Parish",
       "bulletin_url": "https://shoj.cc/PDFs/Bulletins/CurrentBulletin.pdf",
-      "captured_at": "2026-12-19T12:13:42+00:00",
+      "captured_at": "2026-12-26T11:55:41+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3332,7 +3223,7 @@
             "start_time": 1730,
             "end_time": 1820,
             "end_next_day": false,
-            "notes": "Eucharistic Adoration & Confession",
+            "notes": null,
             "cancelled": false,
             "site_label": null
           }
@@ -3343,8 +3234,8 @@
       "parish_id": "sp-l",
       "parish_name": "Saint Peter Catholic Church",
       "site_name": "Saint Peter Roman Catholic Church",
-      "bulletin_url": "https://s3.amazonaws.com/media.cloversites.com/0d/0d6bd6e3-1576-4167-a49f-e74e8a3d534e/documents/12-20-26.pdf",
-      "captured_at": "2026-12-19T11:47:04+00:00",
+      "bulletin_url": "https://s3.amazonaws.com/media.cloversites.com/0d/0d6bd6e3-1576-4167-a49f-e74e8a3d534e/documents/12-27-26.pdf",
+      "captured_at": "2026-12-26T11:43:12+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3383,8 +3274,8 @@
       "parish_id": "ss-cosmas-damian-twinsburg-oh",
       "parish_name": "Saints Cosmas & Damian Catholic Church",
       "site_name": "Saints Cosmas & Damian Catholic Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=ut0tv6QiQ4rvHt1k1vgfZve9FDCYANuV69hjyOh6GWHFx1e%2B0GQwWwdYsJYnrxb5VxmNUWNiT7xMinIVfxpu%2FoKOjdlz2yD7sY60209VvUg%3D",
-      "captured_at": "2026-12-19T11:43:20+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=wEmao7YgMf5S1su%2BPiK04OlJqQ%2BKtaRQohWbNzcFyeWTT9Nudwb5PpRpS2hNKeFKWzlqLBhys%2Blo0nYe7KrTzN6pBqpKcvgMiTeLUC4jQVc%3D",
+      "captured_at": "2026-12-26T11:41:35+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3394,8 +3285,8 @@
       "parish_id": "st-anthony-of-padua-akron-oh",
       "parish_name": "Saint Anthony of Padua Parish & School",
       "site_name": "St. Anthony of Padua Parish & School",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=bEZPS5gC9%2BxOUX5iDVSAwm5PZnRg5OPd2fTp6hRvr1ORVeQQ7yRWfRBDshF1tuzMoLML%2BFTZ2YulMfpqPW0drK1GwShGdH2ZoEO2mx%2BQuHY%3D",
-      "captured_at": "2026-12-19T12:07:48+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=NSLWUH%2BxHEX4WD9CkxynCzrjWGxIWj66nwP4am%2BM%2F3fYWdpvecdZ7i0eAO9CBhl2Z491i2g7ms7a8JtSNCj93sIRR3kywLDH6iqp68s4aAM%3D",
+      "captured_at": "2026-12-26T11:53:19+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3415,8 +3306,8 @@
       "parish_id": "st-barnabas-roman-catholic-parish-northfield-oh",
       "parish_name": "Saint Barnabas",
       "site_name": "Saint Barnabas Catholic Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=z4ejBWC5c2936dlrqx03ZezLCPaJL7OXd1tv7YSibM%2FmUwaXBD72nsGFUWDwzrK4qYhRVqzLZMxOA7C%2FyYiaiICbeBGSlxD7QzZdwfVtsb0%3D",
-      "captured_at": "2026-12-19T21:07:08+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=X7ULxHdVOyeRJYOt%2BU%2BFXD88I2A2gujgbra7rOJsqySbOSKuFxEt%2FGywOFO05kOInFuYhzXag2zH3ohjw9xgSgPpvt43FeHEburmvZxHam0%3D",
+      "captured_at": "2026-12-26T11:52:46+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3482,15 +3373,6 @@
             "notes": null,
             "cancelled": false,
             "site_label": null
-          },
-          {
-            "day": "Thursday",
-            "start_time": 1900,
-            "end_time": 2000,
-            "end_next_day": false,
-            "notes": "Blue Army Rosary and Divine Mercy Chaplet (Adoration Chapel)",
-            "cancelled": false,
-            "site_label": null
           }
         ]
       }
@@ -3529,8 +3411,8 @@
       "parish_id": "st-bernadette-westlake-oh",
       "parish_name": "Saint Bernadette Parish",
       "site_name": "St. Bernadette Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=6peWk%2BNTeJoO5urZ88sdoJaSmThDfUt4DT4AZw3b%2Bg2g20dVHSWDrAH%2FWNS8AZnBMaMOuwHrK%2FiGqfdOb17QJuuozFFPILiZHnZB0hGyrBw%3D",
-      "captured_at": "2026-12-19T12:06:33+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=ALB4IrIc0i8zNhTX6HGnteVCkVYD4lbTQOzeqji%2FMWPmyI6fVvQ9Q6itwBQTc%2Bg1I2n9u%2B5DLwGoEd0jKxWpHb%2Buy1IGHjr75bXwaqsKIQI%3D",
+      "captured_at": "2026-12-26T11:52:19+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3568,29 +3450,19 @@
       "parish_id": "st-jerome-cleveland-oh",
       "parish_name": "Saint Jerome Church",
       "site_name": "St. Jerome Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=%2FyXpqNZoWxkdyxl1y5Mj1kzJ127DNKCSzQ%2FOkzNbAUPzGcLXn6nF6Vk25OcfN98uTz%2FfX18IHaX3YJ%2Brm31mtBtTBKgFAGzEydFIIzYsKJ8%3D",
-      "captured_at": "2026-12-19T11:59:44+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=E%2BJEY%2FD8UpflBZhIaKaklNHNjb4oRxOYEXXoDnONe93MzIX3G%2BTtikUr%2B3bEzpx4A58ELj0Vf0RxxlLgTa8gUuc8PGegBr3Ed6ZL81S2A2M%3D",
+      "captured_at": "2026-12-26T11:49:11+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": [
-          {
-            "day": "Wednesday",
-            "start_time": 1900,
-            "end_time": null,
-            "end_next_day": false,
-            "notes": "Holy Hour",
-            "cancelled": false,
-            "site_label": "St. Jerome"
-          }
-        ]
+        "times": []
       }
     },
     {
       "parish_id": "st-martin-of-tours-maple-heights-oh",
       "parish_name": "Saint Martin of Tours",
       "site_name": "Saint Martin of Tours",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=H5MZ4pzLLngkMsNVKmueZY1lpimbK%2F7AZgicdc%2BPWF6Wugao9V7i0xWpyGrXYmpuQE5GUDj%2Bw8m4cMy3BdwNnGVPtizSFZTD0jdh%2BZz%2FBQc%3D",
-      "captured_at": "2026-12-19T11:54:22+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=ms2I64dJnGZtopmEnE3RZ6ODVWHZL3oCMt%2BhMHK%2BmH4kinGBYAFwv3Sm30vrPEQHDtGoH2%2BQQpmgnnGqJhb1olZc7s%2BEzBWsGPACyOmlUrM%3D",
+      "captured_at": "2026-12-26T11:46:50+00:00",
       "adoration": {
         "is_perpetual": true,
         "times": []
@@ -3600,8 +3472,8 @@
       "parish_id": "st-mary-berea-oh",
       "parish_name": "Saint Mary",
       "site_name": "St. Mary's Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=gYLWsiz6m30xgm0IRyZcU5NHuVM%2FOorLbXAuVpUhI5vdg3%2F4cKsrrp%2FEjy7nBClf6xvixa4LwIFU8s%2FVPn5JZF00jf7pXbdNRHrk7cRrqHk%3D",
-      "captured_at": "2026-12-19T11:54:05+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=LOi19H3aHtZnOh2p2t8m7xToq82C6b6m5nKd%2B3t1sxbqO%2FTSTR6cAYMORMpz%2B4EF27GFfU4ng6BLm33tcewIocQNgtG%2FLXG5jT9zusBxOX4%3D",
+      "captured_at": "2026-12-26T11:46:16+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3611,8 +3483,8 @@
       "parish_id": "st-mary-cleveland-oh",
       "parish_name": "Church of Saint Mary of the Assumption",
       "site_name": "Church of St. Mary of the Assumption",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=cTN%2F2nc%2BfEdPsaGMyY9uY8NNON0SVLCR53PMSEQgQJKFMd6vflxkrt8hXaMwUmyFBRaT%2BqeSNzu4I8AlKfkiLRiAm1gAcb5HGNf8kkQz1sU%3D",
-      "captured_at": "2026-12-19T11:52:25+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=EOgi%2BepYv2uF2wL0CDyA4fgHiuQlMU%2By0Y0J0FWs%2F0O335xxc87IV4kxYJD0vgc6UliBv9Xv2Lw0Vfk8G%2BgSjQZGDz0SQ8%2F%2Bd1Tv%2BbrStOc%3D",
+      "captured_at": "2026-12-26T11:46:03+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3622,8 +3494,8 @@
       "parish_id": "st-mary-hudson-oh",
       "parish_name": "Saint Mary Parish",
       "site_name": "Saint Mary Parish (Main Church)",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=5m1cMRWhRXE8mvbYXwpNru%2F6mRJSlkDwO95oYoLoIvhbWvhJV8kowXBVHFodEO3718Xq34uMppNAuBpHpeu0O%2Fa%2FLc2TbVfZj%2Bd33XbOefs%3D",
-      "captured_at": "2026-12-19T11:52:46+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=39SPDFjwsta77Nk2FW%2BPABKxuRCelQ5xqfJ1zusVT76X5PCpRKA0tHEI0jefIeZPnesoUc5NObhpeNcxpwuEJ2mMrcmEVFkaHxNBC%2FasShw%3D",
+      "captured_at": "2026-12-26T11:45:55+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3634,7 +3506,7 @@
             "end_next_day": false,
             "notes": null,
             "cancelled": false,
-            "site_label": "(CH)"
+            "site_label": null
           },
           {
             "day": "Thursday",
@@ -3651,20 +3523,30 @@
     {
       "parish_id": "st-mary-of-the-falls-olmsted-falls-oh",
       "parish_name": "Saint Mary of the Falls",
-      "site_name": "St. Mary of the Falls Catholic Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=AxK%2BsdvJ%2BikjWcff5mF8kEmx5F5Ybn70Scis86ic0B7WSgCPMcOusMiKhbiodXAHNXl88fmKWR08LvgCLgskddt3TdRIZ1PFMPwwgLTK8sY%3D",
-      "captured_at": "2026-12-19T11:51:26+00:00",
+      "site_name": "St. Mary of the Falls",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=LYdbCGzcgMLpchnWgP4%2Bvy31tm8cXXUvQvn796%2BqLZug%2Bn9U%2FUO5a7eG2uNshQeCCiuKYX9O4rS8k5pOFgw%2F61LsmB%2BUx6exI37pBmyQlsU%3D",
+      "captured_at": "2026-12-26T11:45:34+00:00",
       "adoration": {
         "is_perpetual": false,
-        "times": []
+        "times": [
+          {
+            "day": "Tuesday",
+            "start_time": 1900,
+            "end_time": null,
+            "end_next_day": false,
+            "notes": null,
+            "cancelled": false,
+            "site_label": null
+          }
+        ]
       }
     },
     {
       "parish_id": "st-mary-painesville-oh",
       "parish_name": "Saint Mary Catholic Church",
       "site_name": "St. Mary Catholic Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=O9kBIVN0hm5NyJF0gtR2%2B9Cg4J7QGP%2B4MKLQb2HdTixqC5PZ1kYh2MHyB6tPXzr3YXRIT4KlplFohUthlGz18wrhK1TbmD3TWzb3pK5L84c%3D",
-      "captured_at": "2026-12-19T11:52:22+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=3tG97HSYIog4ucLsyg%2FNIxryh7PEBu031BmYbInryEYOeH5KUzLN1uCSPF1zcXyKUNpA5JbKPeIbQV7FG%2BVx8iRpYjhkI3Ape9MsCrdMtYo%3D",
+      "captured_at": "2026-12-26T11:45:38+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3674,8 +3556,8 @@
       "parish_id": "st-matthew-akron-oh",
       "parish_name": "Saint Matthew Parish",
       "site_name": "Saint Matthew Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=57tWgk07gJtPMBh9Xzgaa87pD0qwj761WU5tjhiCaSM2xfiIcKKksM2TJxUDJ5jC9wsKcg%2BLkcEfyKh%2B4bDb%2BkQ8UXQtFSCbwCK%2BHnEoj7A%3D",
-      "captured_at": "2026-12-19T11:55:43+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=DdgHJuRTbBpPKG6awAse%2FfDEzBi%2BkGuyUhbMJ2oZodtYvgGudZ0qkTe1HrPFc4D5naAhf7ekPjlk67fZ%2FxoLOWxnu55thCOHB1ul6oX9jBA%3D",
+      "captured_at": "2026-12-26T11:46:56+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3685,8 +3567,8 @@
       "parish_id": "st-matthias-the-apostle-parma-oh",
       "parish_name": "Saint Matthias the Apostle Catholic Church",
       "site_name": "St. Matthias the Apostle Catholic Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=oN%2B4kNUogSLZNr4u5SSZjxzB2qy43TAPDkvJFJk7pKaRpA%2B7RHdhBZd1qm8LO7XcUb1SD558mG6wfp%2BxpdoTB%2B83dqBJtqSM4w2Ig6ol66I%3D",
-      "captured_at": "2026-12-19T11:50:08+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=8JY2XfHOkQbnxyRJIae6L7lG1fOg6%2BBGls8seRtG9jh9gwMxi9ExKtdO5rcllccv%2BzV%2Fwqx7xN6EdtHmADPL8V%2Fqvxac6YpHySNt%2FafEAj0%3D",
+      "captured_at": "2026-12-26T11:45:06+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3696,8 +3578,8 @@
       "parish_id": "st-mel-cleveland-oh",
       "parish_name": "Saint Mel Catholic Church",
       "site_name": "St. Mel Catholic Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=buDqLe%2FPSmVSfoe25lRkKl63rFw1ekl%2FSTJADErFumWcjryH9e6rRwI2pUfSlwTWMsGIWKHS0f0ynossnFPm%2FFT3pbswCndNEBB25Kyfdkc%3D",
-      "captured_at": "2026-12-19T11:49:48+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=DuV4QCilFrUefvekDcJNsc82%2F6MzuW2aKk2Tb%2BK1axyPOJJCh6CMQl2KJKaoNcz4UHI1Jtf92tC%2BvqwVO5zIR%2BD7uVpUKjjqJLqMO0%2BDDdE%3D",
+      "captured_at": "2026-12-26T11:44:45+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3706,9 +3588,9 @@
     {
       "parish_id": "st-paul-akron-oh",
       "parish_name": "Saint Paul Catholic Parish",
-      "site_name": "St. Paul Catholic Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=gmtXmNuuL0CHZDho3k9hOsMAS6p7g3534LjOpqKLKbCfMNqPbK4FhFF%2BOT8mcGMf4IBESf4uxHbmsFhqFPjbGE%2FPxrIVroz1uE1KGHD2GGQ%3D",
-      "captured_at": "2026-12-19T11:48:08+00:00",
+      "site_name": "St. Paul Church",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=%2BLv2tH%2BjSWYxFyhBIQojV%2FIqGxFgVY6UcaMsDr%2BXVTaT%2FApsSOzMtqg%2FiJwKIpM%2FeE%2BLAJpRHUN97F8GOtQ%2BDVFMURfHnf5vcMGoJ9TYk0c%3D",
+      "captured_at": "2026-12-26T11:44:28+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3718,8 +3600,8 @@
       "parish_id": "st-vincent-de-paul-elyria-oh",
       "parish_name": "Saint Vincent de Paul Catholic Church",
       "site_name": "St. Vincent de Paul (SVDP)",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=v%2BmPOYRZShI6yY77oLLPpTqyEiLrdNGI%2BWbfENTxhw3s4hDj%2FXlyxzlM44%2FIRXZ%2B0DcK9Eet7ddLXYW1Ox1LEmbMPIL%2B9OyeCQtb1lSpz%2B0%3D",
-      "captured_at": "2026-12-19T11:43:44+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=Id%2BPcgdQxgPhY6LTc6WjPg6bBDTAYTEke2sqCTcG5mHTHe1BbUFlAaf8oKb%2F%2FOEGM2ND2gB7qz1XrmB8mZJTqcamsSloj5Y5FAPV8%2Bwxzi4%3D",
+      "captured_at": "2026-12-26T11:42:10+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3739,8 +3621,8 @@
       "parish_id": "st-vincent-de-paul-elyria-oh-sfxc",
       "parish_name": "Saint Frances Xavier Cabrini Catholic Church",
       "site_name": "St. Frances Xavier Cabrini (SFXC)",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=v%2BmPOYRZShI6yY77oLLPpTqyEiLrdNGI%2BWbfENTxhw3s4hDj%2FXlyxzlM44%2FIRXZ%2B0DcK9Eet7ddLXYW1Ox1LEmbMPIL%2B9OyeCQtb1lSpz%2B0%3D",
-      "captured_at": "2026-12-19T11:43:43+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=Id%2BPcgdQxgPhY6LTc6WjPg6bBDTAYTEke2sqCTcG5mHTHe1BbUFlAaf8oKb%2F%2FOEGM2ND2gB7qz1XrmB8mZJTqcamsSloj5Y5FAPV8%2Bwxzi4%3D",
+      "captured_at": "2026-12-26T11:42:09+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3749,9 +3631,9 @@
     {
       "parish_id": "st-vitus-cleveland-oh",
       "parish_name": "Saint Vitus Parish - \u017dupnija Svetega Vida",
-      "site_name": "St. Vitus Church",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=%2FrthGEMGDVnyVMHMNNy%2B8HtUjLqWW0ZeR%2FM1X51BdBlNzLcfoacxizlXFlqVxGBvdHOR2iwF60AUrh9cBn8KY3Bi6p0Vn%2FlFsuhb65a0QnA%3D",
-      "captured_at": "2026-12-19T15:41:21+00:00",
+      "site_name": "St. Vitus Parish (Church & The Village Chapel)",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=fcwa%2FGShk6tteVVJdzFuZFrgw0VM%2BXvkk0GmyQ67t9%2F3gdOyQF%2Fp%2FJhwBun2wpX%2FYtK%2BT4ogl08t5%2FK4F7Ijk%2FMyxAkyfhlCqeSyZ%2FLZD60%3D",
+      "captured_at": "2026-12-26T11:41:51+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3762,7 +3644,7 @@
       "parish_name": "Saint Wendelin Catholic Church",
       "site_name": "St. Wendelin Catholic Church",
       "bulletin_url": "https://www.stwendelincleveland.org/",
-      "captured_at": "2026-12-19T11:42:32+00:00",
+      "captured_at": "2026-12-26T11:41:23+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
@@ -3771,9 +3653,9 @@
     {
       "parish_id": "visitation-of-mary-parish-akron-oh",
       "parish_name": "Visitation of Mary Parish",
-      "site_name": "Visitation of Mary Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=QHGQtPsPLKmfGdKVgk4UMu34A26Nl%2BYuGBBezl6Z7BQReTVc49ollGb6dsSr%2FTJZ1GOB6d8MakjbZK%2BYLjgFbBP%2BZowCHqpLYFus9CYxkzw%3D",
-      "captured_at": "2026-12-19T11:43:15+00:00",
+      "site_name": "Visitation of Mary Parish (Annunciation Church)",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=%2FhJDPJjAU27d3qkNOYulnN%2Bj9WAmnKQGx1NBwdoWNRP98jKL7oKF01AAlpAyA25LVP%2Bmy3IqIEvVcurnCKuUc3%2F3%2FJqTHx%2FItXs7InD2GGE%3D",
+      "captured_at": "2026-12-26T11:41:43+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": [
@@ -3793,8 +3675,8 @@
       "parish_id": "visitation-of-mary-parish-akron-oh-sjb",
       "parish_name": "Saint John the Baptist Parish",
       "site_name": "St. John the Baptist Parish",
-      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=QHGQtPsPLKmfGdKVgk4UMu34A26Nl%2BYuGBBezl6Z7BQReTVc49ollGb6dsSr%2FTJZ1GOB6d8MakjbZK%2BYLjgFbBP%2BZowCHqpLYFus9CYxkzw%3D",
-      "captured_at": "2026-12-19T11:43:16+00:00",
+      "bulletin_url": "https://bulletins.discovermass.com/download.php?bulletin=%2FhJDPJjAU27d3qkNOYulnN%2Bj9WAmnKQGx1NBwdoWNRP98jKL7oKF01AAlpAyA25LVP%2Bmy3IqIEvVcurnCKuUc3%2F3%2FJqTHx%2FItXs7InD2GGE%3D",
+      "captured_at": "2026-12-26T11:41:46+00:00",
       "adoration": {
         "is_perpetual": false,
         "times": []
