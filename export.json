@@ -9911,6 +9911,14 @@
           "language": null,
           "notes": "Vigil Mass",
           "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:00",
+          "mass_date": "2027-01-01",
+          "language": null,
+          "notes": "Solemnity of Mary, Mother of God",
+          "cancelled": false
         }
       ],
       "confession": [

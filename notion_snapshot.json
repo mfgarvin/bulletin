@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:28:50+00:00",
+  "generated_at": "2026-12-26T18:30:28+00:00",
   "database_id": "2de29b8f-0e6e-801a-bd81-db3ade199a45",
   "parish_count": 189,
   "parishes": [
@@ -11883,7 +11883,7 @@
     {
       "parish_id": "2452",
       "page_id": "2df29b8f-0e6e-81c3-9376-c42b78bffd7f",
-      "last_edited_time": "2026-12-26T11:48:00.000Z",
+      "last_edited_time": "2026-12-26T18:29:00.000Z",
       "properties": {
         "Adoration": {
           "type": "rich_text",
@@ -11955,7 +11955,7 @@
         },
         "Mass Times": {
           "type": "rich_text",
-          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}]"
+          "value": "[{\"day\": \"Saturday\", \"time\": 1600, \"mass_date\": null, \"language\": null, \"notes\": \"Vigil Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Sunday\", \"time\": 1000, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Tuesday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 900, \"mass_date\": null, \"language\": null, \"notes\": null, \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 1600, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Thursday\", \"time\": 2200, \"mass_date\": \"2026-12-24\", \"language\": null, \"notes\": \"Christmas Eve Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2026-12-25\", \"language\": null, \"notes\": \"Christmas Day Mass\", \"cancelled\": false, \"site_label\": null}, {\"day\": \"Friday\", \"time\": 1000, \"mass_date\": \"2027-01-01\", \"language\": null, \"notes\": \"Solemnity of Mary, Mother of God\", \"cancelled\": false, \"site_label\": null}]"
         },
         "Name": {
           "type": "title",

@@ -4603,7 +4603,11 @@
       ]
     },
     "Rules": {},
-    "Dated Masses": {}
+    "Dated Masses": {
+      "2027-01-01": [
+        1000
+      ]
+    }
   },
   "2df29b8f-0e6e-8176-a3ac-e95c75aace8e": {
     "ID": 83,
