@@ -1373,12 +1373,16 @@ MANUAL_FIXES: dict[str, ManualFix] = {
         ] + [
             ConfessionTime(day="Saturday", start_time=845),
             ConfessionTime(day="Saturday", start_time=1500),
-            # 2026-11-28 called this a new weekly slot; 2026-12-13 corrected:
-            # it is SEASONAL - "Every year during Advent and Lent ... I offer
-            # Confessions on Sundays from 10 to 10:45 am" (20261129B). Drop
-            # it after Christmas, restore it for Lent.
-            ConfessionTime(day="Sunday", start_time=1000, end_time=1045,
-                           notes="During Advent and Lent"),
+            # SEASONAL Sunday 10:00-10:45, "Every year during Advent and Lent"
+            # (20261129B). Dropped 2026-12-26; RESTORE FOR LENT (Ash Wednesday
+            # is 2027-02-10):
+            # ConfessionTime(day="Sunday", start_time=1000, end_time=1045,
+            #                notes="During Advent and Lent"),
+            # 2026-12-26: "First Saturday ... the regular schedule will be
+            # followed ... Confessions at 7:30 am and 8:30 am"; the run stored
+            # the 7:30 weekly.
+            ConfessionTime(day="Saturday", start_time=730,
+                           notes="First Saturday"),
         ] + [
             # 2026-11-28 called these dated one-offs; 2026-12-13 corrected:
             # a standing monthly schedule. The First Friday calendars of
@@ -1436,13 +1440,13 @@ MANUAL_FIXES: dict[str, ManualFix] = {
         # 13:00 are St. Mary's ('Mass Intentions - St. Mary ... 9:00 am ...
         # 1:00 pm', row 29182); Monday 18:15 'Immaculate Conception
         # (Obligatory)' is in no line; Monday 12:10 is printed ('Monday
-        # December 7, 2026 12:10 pm'). Thursday reverted to the stored 09:30
-        # - the image masthead cannot be read and the change was not
-        # reproduced.
-        drop_masses={("Sunday", 900), ("Sunday", 1300), ("Monday", 1815),
-                     ("Thursday", 1210)},
-        add_masses=[MassTime(day=DayOfWeek.MONDAY, time=1210),
-                    MassTime(day=DayOfWeek.THURSDAY, time=930)],
+        # December 7, 2026 12:10 pm').
+        # CORRECTED 2026-12-26: this entry also "reverted" Thursday to 09:30,
+        # and that was WRONG - it republished a one-off for three weeks.
+        # Thursday is 12:10 (listings of Nov 19, Dec 17, Dec 31); 9:30 is
+        # Thanksgiving, Dec 3 and Dec 24 only.
+        drop_masses={("Sunday", 900), ("Sunday", 1300), ("Monday", 1815)},
+        add_masses=[MassTime(day=DayOfWeek.MONDAY, time=1210)],
     ),
     "1841": ManualFix(
         reason="the Oct 19-22 parish mission's evening confessions published as a "
@@ -1650,7 +1654,8 @@ MANUAL_FIXES: dict[str, ManualFix] = {
             ConfessionTime(day="Wednesday", start_time=1700, end_time=1725,
                            notes="Confession in the Chapel"),
         ] + [
-            ConfessionTime(day=day, start_time=start, end_time=None)
+            ConfessionTime(day=day, start_time=start, end_time=None,
+                           notes="In the Chapel")
             for day in ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday")
             for start in (745, 1130)
         ],
@@ -2157,336 +2162,231 @@ def _merge_fixes(base: dict[str, ManualFix], extra: dict[str, ManualFix]) -> Non
             old.adoration_times = fix.adoration_times
 
 
-# ---- 2026-12-19 run triage (Advent IV) -----------------------------------
-#
-# First run started by the home worker (dispatched 06:40 local, 11:40 UTC).
-# Christmas week: Thursday and Friday held on 38 rows. Merged into
-# MANUAL_FIXES by `_merge_fixes`, so parishes that already have an entry keep
-# it. Retire the whole block at the 12-26 triage except where noted (37345:
-# retire at 12-26 anyway; 0886: revisit in January; 0674: after Jan 12).
-#
-# The 12-12 block is retired. Carried here: what the 12-19 run got wrong
-# again (1259 weekday Masses, 1286, shc-pat, 0882). Moved to standing
-# entries: 15918, sfds-a's Monday, 1101's nursing homes, 5493's Tuesday.
-_TRIAGE_2026_12_19: dict[str, ManualFix] = {
-    "1259": ManualFix(
-        reason="2026-12-19: Mon/Tue/Wed 07:15 and 12:00 all dropped (LIKELY "
-        "WRONG WRITE; 12-12 lost the noons too). Masthead 'Monday - Friday in "
-        "the Chapel: 7:15 am, 12:00 pm'. The run missed 'Christmas Mass at "
-        "Night 10:00 pm', and invented a 12:30 confession on Dec 21-23",
-        add_masses=[MassTime(day=d, time=t,
-                             notes="In 1404 Chapel" if t == 715 else None)
-                    for d in (DayOfWeek.MONDAY, DayOfWeek.TUESDAY,
-                              DayOfWeek.WEDNESDAY)
-                    for t in (715, 1200)]
-        + [MassTime(day=DayOfWeek.THURSDAY, time=2200, mass_date="2026-12-24",
-                    notes="Christmas Mass at Night")],
-        drop_confessions={("Monday", 1230, "2026-12-21"),
-                          ("Tuesday", 1230, "2026-12-22"),
-                          ("Wednesday", 1230, "2026-12-23")},
-    ),
-    "0085": ManualFix(
-        reason="2026-12-19: Tuesday and Saturday 07:30 dropped (LIKELY WRONG "
-        "WRITE); masthead 'Weekdays: 7:30am Croatian'",
-        add_masses=[MassTime(day=d, time=730, language="Croatian",
-                             notes="Weekdays")
-                    for d in (DayOfWeek.TUESDAY, DayOfWeek.SATURDAY)],
-    ),
-    "29676": ManualFix(
-        reason="2026-12-19 (stale 12-13 edition): Wednesday 17:30 added ('NOT "
-        "reproduced'); the listing prints 'Wednesday, December 16 - No Mass' "
-        "and no snapshot has a Wednesday Mass",
-        drop_masses={("Wednesday", 1730)},
-    ),
-    "st-mary-berea-oh": ManualFix(
-        reason="2026-12-19: the Saturday 4:00 pm vigil published as Sunday "
-        "16:00 - the listing prints it under 'Sunday December 20 ... 4:00pm'",
-        drop_masses={("Sunday", 1600)},
-        add_masses=[MassTime(day=DayOfWeek.SATURDAY, time=1600,
-                             notes="Vigil Mass")],
-    ),
-    "shc": ManualFix(
-        reason="2026-12-19: CurrentBulletin.pdf is still the 12-13 edition. "
-        "Christmas from the parish site (shoj.cc, Christmas Masses image): "
-        "Sacred Heart Dec 24 10:00 pm, Dec 25 10:00 am, Jan 1 10:00 am",
-        add_masses=[
-            MassTime(day=DayOfWeek.THURSDAY, time=2200, mass_date="2026-12-24",
-                     notes="Christmas Eve"),
-            MassTime(day=DayOfWeek.FRIDAY, time=1000, mass_date="2026-12-25",
-                     notes="Christmas Day"),
-            MassTime(day=DayOfWeek.FRIDAY, time=1000, mass_date="2027-01-01",
-                     notes="Solemnity of Mary, Mother of God"),
-        ],
-    ),
-    "shc-pat": ManualFix(
-        reason="2026-12-19 (stale 12-13 edition, as on 12-12): Monday 08:45 "
-        "moved to 18:30 again. Christmas from the parish site: St. Patrick "
-        "Dec 24 4:00 pm and Dec 31 4:00 pm; the stored Dec 25 / Jan 1 10:00 "
-        "are Sacred Heart's (the other column)",
-        drop_masses={("Monday", 1830), ("Friday", 1000, "2026-12-25"),
-                     ("Friday", 1000, "2027-01-01")},
-        add_masses=[
-            MassTime(day=DayOfWeek.MONDAY, time=845),
-            MassTime(day=DayOfWeek.THURSDAY, time=1600, mass_date="2026-12-24",
-                     notes="Christmas Eve"),
-        ],
-    ),
-    "scy-perry": ManualFix(
-        reason="2026-12-19: Webpage row; Christmas and the Advent confessions "
-        "are an image on the page ('Christmas Schedule')",
-        add_masses=[
-            MassTime(day=DayOfWeek.THURSDAY, time=1530, mass_date="2026-12-24",
-                     notes="Christmas Eve"),
-            MassTime(day=DayOfWeek.THURSDAY, time=1700, mass_date="2026-12-24",
-                     notes="Christmas Eve Children's Mass"),
-            MassTime(day=DayOfWeek.FRIDAY, time=0, mass_date="2026-12-25",
-                     notes="Midnight Mass (outside in the Grotto)"),
-            MassTime(day=DayOfWeek.FRIDAY, time=1000, mass_date="2026-12-25",
-                     notes="Christmas Day"),
-        ],
-        confession_times=[
-            ConfessionTime(day="Saturday", start_time=1600, end_time=1645),
-            ConfessionTime(day="Monday", start_time=900, end_time=930,
-                           mass_date="2026-12-21"),
-            ConfessionTime(day="Tuesday", start_time=900, end_time=930,
-                           mass_date="2026-12-22"),
-            ConfessionTime(day="Tuesday", start_time=1730, end_time=1800,
-                           mass_date="2026-12-22"),
-            ConfessionTime(day="Tuesday", start_time=1830, end_time=1930,
-                           mass_date="2026-12-22", notes="After Vespers"),
-            ConfessionTime(day="Wednesday", start_time=1800, end_time=1900,
-                           mass_date="2026-12-23"),
-            ConfessionTime(day="Thursday", start_time=1100, end_time=1200,
-                           mass_date="2026-12-24"),
-        ],
-    ),
-    "scas-e": ManualFix(
-        reason="2026-12-19: Webpage row; Christmas is in the site's events "
-        "calendar only",
-        add_masses=[
-            MassTime(day=DayOfWeek.THURSDAY, time=1600, mass_date="2026-12-24",
-                     language="English", notes="Christmas Eve"),
-            MassTime(day=DayOfWeek.THURSDAY, time=2200, mass_date="2026-12-24",
-                     language="Bilingual", notes="Christmas Eve"),
-            MassTime(day=DayOfWeek.FRIDAY, time=1000, mass_date="2026-12-25",
-                     language="Bilingual", notes="Christmas Day"),
-        ],
-    ),
-    "sbar-c": ManualFix(
-        reason="2026-12-19: Christmas, from the Dec 13 bulletin images",
-        add_masses=[
-            MassTime(day=DayOfWeek.THURSDAY, time=1600, mass_date="2026-12-24",
-                     language="English", notes="Christmas Eve"),
-            MassTime(day=DayOfWeek.THURSDAY, time=2200, mass_date="2026-12-24",
-                     language="English", notes="Christmas Eve"),
-            MassTime(day=DayOfWeek.FRIDAY, time=900, mass_date="2026-12-25",
-                     language="English", notes="Christmas Day"),
-            MassTime(day=DayOfWeek.FRIDAY, time=1100, mass_date="2026-12-25",
-                     language="Polish", notes="Christmas Day"),
-            MassTime(day=DayOfWeek.THURSDAY, time=1600, mass_date="2026-12-31",
-                     language="English", notes="New Year's Eve"),
-            MassTime(day=DayOfWeek.FRIDAY, time=900, mass_date="2027-01-01",
-                     language="English", notes="New Year's Day"),
-            MassTime(day=DayOfWeek.FRIDAY, time=1000, mass_date="2027-01-01",
-                     language="Polish", notes="New Year's Day"),
-        ],
-    ),
-    "5493": ManualFix(
-        reason="2026-12-19 (stale 12-13 edition): Christmas Eve '4:00 pm "
-        "(Vigil Mass)' stored as 04:00. 2026-12-12: the Monday 18:00 "
-        "confession dropped in the Advent Penance Service week; 'NO Monday "
-        "evening Confession in January' confirms it is standing - drop it "
-        "for January at the 12-26 triage",
-        drop_masses={("Thursday", 400, "2026-12-24")},
-        add_masses=[MassTime(day=DayOfWeek.THURSDAY, time=1600,
-                             mass_date="2026-12-24", notes="Christmas Eve "
-                             "Vigil Mass")],
-        confession_times=[
-            ConfessionTime(day="Saturday", start_time=1530, end_time=1615,
-                           notes="in church; or by appointment"),
-            ConfessionTime(day="Monday", start_time=1800, end_time=1830),
-        ],
-    ),
-    "20822": ManualFix(
-        reason="2026-12-19: the New Year's Eve Mass ('Thursday, December 31 "
-        "4:00 pm Bilingual') was never emitted. Wednesday 18:30 Spanish was "
-        "dropped and Thursday's held: the 12-20 masthead no longer prints "
-        "'Miércoles, Jueves - 6:30pm'. Settle both at 12-26",
-        add_masses=[MassTime(day=DayOfWeek.THURSDAY, time=1600,
-                             mass_date="2026-12-31", language="Bilingual",
-                             notes="Solemnity of Mary (Vigil)")],
-    ),
-    "1101": ManualFix(
-        reason="2026-12-19: Christmas-week confessions stored as weekly ('Monday "
-        "11:00am / 6:30pm Confessions', 'Wednesday 10:30am / 6:30pm', "
-        "'Thursday 8:00am'); standing is Sunday 9:00 and Saturday 3:00",
-        confession_times=[
-            ConfessionTime(day="Sunday", start_time=900),
-            ConfessionTime(day="Saturday", start_time=1500),
-        ] + [
-            ConfessionTime(day=d, start_time=t, mass_date=md)
-            for d, t, md in (("Monday", 1100, "2026-12-21"),
-                             ("Monday", 1830, "2026-12-21"),
-                             ("Wednesday", 1030, "2026-12-23"),
-                             ("Wednesday", 1830, "2026-12-23"),
-                             ("Thursday", 800, "2026-12-24"))
-        ],
-    ),
-    "23926": ManualFix(
-        reason="2026-12-19: 'individual confessions' on Mon Dec 21 4-5 pm and "
-        "Tue Dec 22 10-11 am stored weekly; Thursday 07:30 noted 'No 7:30 "
-        "a.m. Mass on December 24'",
-        confession_times=[
-            ConfessionTime(day="Monday", start_time=1600, end_time=1700,
-                           mass_date="2026-12-21",
-                           notes="Individual confessions"),
-            ConfessionTime(day="Tuesday", start_time=1000, end_time=1100,
-                           mass_date="2026-12-22",
-                           notes="Individual confessions"),
-        ],
-        mass_note_fixes={("Thursday", 730): None},
-    ),
-    "1776": ManualFix(
-        reason="2026-12-19: the hold kept Thursday/Friday, and the run's dated "
-        "Christmas Masses went with them: 'Christmas Eve 4:30 pm', 'Christmas "
-        "Day 8:30 am'",
-        add_masses=[
-            MassTime(day=DayOfWeek.THURSDAY, time=1630, mass_date="2026-12-24",
-                     notes="Christmas Eve"),
-            MassTime(day=DayOfWeek.FRIDAY, time=830, mass_date="2026-12-25",
-                     notes="Christmas Day"),
-        ],
-    ),
-    "st-matthew-akron-oh": ManualFix(
-        reason="2026-12-19: the Saturday 4:00 pm vigil emitted only as a "
-        "dated Dec 26 copy",
-        add_masses=[MassTime(day=DayOfWeek.SATURDAY, time=1600,
-                             notes="Vigil Mass")],
-    ),
-    "st-jerome-cleveland-oh": ManualFix(
-        reason="2026-12-19: Wednesday 18:30 confession is 'December 23: St. "
-        "Jerome 6:30pm Confessions' - alternating with Holy Redeemer (0342)",
-        confession_times=[
-            ConfessionTime(day="Wednesday", start_time=1830,
-                           mass_date="2026-12-23",
-                           notes="Confessions before the Holy Hour"),
-        ],
-    ),
-    "1286": ManualFix(
-        reason="2026-12-19: Saturday 08:30 dropped again (12-12 too); the "
-        "listing prints it",
-        add_masses=[MassTime(day=DayOfWeek.SATURDAY, time=830)],
-    ),
-    "bearer-mission": ManualFix(
-        reason="2026-12-19 (image masthead): St. Lucy has Saturday 6:30 pm "
-        "and Sunday 10:30 am only; Tuesday 20:00 is not St. Lucy's",
-        drop_masses={("Tuesday", 2000)},
-    ),
-    "0882": ManualFix(
-        reason="2026-12-12 and 12-19: Sunday 13:00 is in the Dec 20 listing "
-        "only (stored dated)",
-        drop_masses={("Sunday", 1300)},
-    ),
-    "0290": ManualFix(
-        reason="2026-12-19 (image masthead 'Saturday | 3:30pm - 4:30pm'): the "
-        "run stored 13:30-16:30. St. Brendan's 3-hour window was the known "
-        "long-span false positive; this edition prints one hour",
-        confession_times=[
-            ConfessionTime(day="Saturday", start_time=1530, end_time=1630,
-                           notes="Or by appointment"),
-        ],
-    ),
-    "22544": ManualFix(
-        reason="2026-12-19: a Christmas Eve Mass at 02:40, printed nowhere",
-        drop_masses={("Thursday", 240, "2026-12-24")},
-    ),
-    "1060": ManualFix(
-        reason="2026-12-19: Sunday 08:30 and 12:00 are Christmas Day's times, "
-        "read across a two-column listing; Sunday is 7:30, 9:30 and 5:30",
-        drop_masses={("Sunday", 830), ("Sunday", 1200)},
-    ),
-    "1810": ManualFix(
-        reason="2026-12-19: Wednesday 09:00 dropped - Christmas week has no "
-        "weekday Mass, the 12-13 edition prints 'Weekday Mass 9:00 AM' on "
-        "Dec 16. The Friday 17:00 'Until 2:30 PM' confession is the MARRIAGE "
-        "line ('Fridays at 5:00 PM, Saturdays until 2:30 PM')",
-        add_masses=[MassTime(day=DayOfWeek.WEDNESDAY, time=900)],
-        confession_times=[
-            ConfessionTime(day="Saturday", start_time=1615, end_time=1645,
-                           notes="Before Mass"),
-        ],
-    ),
-    "1236": ManualFix(
-        reason="2026-12-19: a Thursday Dec 24 5:30-6:25 confession that is the "
-        "'Wednesdays of Advent' box, jumbled under a Thursday header",
-        drop_confessions={("Thursday", 1730, "2026-12-24")},
-    ),
-    "holy-family-parma-oh": ManualFix(
-        reason="2026-12-19: a Thursday Dec 24 5-7 pm confession - the calendar "
-        "has nothing on Dec 24; it is Tuesday Dec 22's",
-        drop_confessions={("Thursday", 1700, "2026-12-24")},
-    ),
-    "0414": ManualFix(
-        reason="2026-12-19: '12/31 Mass at 5:30PM (CHP)' is St. Philomena's "
-        "(0414-sp holds it); the Dec 21 Advent Penance Service stored as a "
-        "Mass as well as a confession",
-        drop_masses={("Thursday", 1730, "2026-12-31"),
-                     ("Monday", 1900, "2026-12-21")},
-    ),
-    "0674": ManualFix(
-        reason="2026-12-19: Tuesday 09:00 dropped (reproduced, wrong): "
-        "'TUESDAY MASSES ARE AT 9AM AT OLL UNTIL JANUARY 12'. After Jan 12 it "
-        "is 8:45 at VASJ again (the standing entry's suspended add)",
-        add_masses=[MassTime(day=DayOfWeek.TUESDAY, time=900,
-                             notes="At OLL until January 12")],
-    ),
-    "0131": ManualFix(
-        reason="2026-12-19: '6:00am misa de Aguinaldo' under Sunday Dec 20 "
-        "stored weekly. The pastor's letter: Noche Buena '5 p.m. bilingüe ... "
-        "10 p.m. en español', Navidad 'una sola misa a las 10 a.m.' - the "
-        "6:30 pm entries are the intentions grid's template",
-        drop_masses={("Sunday", 600), ("Thursday", 1830, "2026-12-24"),
-                     ("Friday", 1830, "2026-12-25")},
-        add_masses=[MassTime(day=DayOfWeek.SUNDAY, time=600,
-                             mass_date="2026-12-20", language="Spanish",
-                             notes="Misa de Aguinaldo")],
-    ),
-    "saint-agnes-elyria-oh": ManualFix(
-        reason="2026-12-19: 'Wednesday, December 23rd 9:30am at St. Agnes' "
-        "stored weekly as well as dated; St. Agnes has no standing confession "
-        "('Reconciliation: All Saturdays: 3:30 - 4:15pm at St. Mary')",
-        confession_times=[],
-    ),
-    "saint-agnes-elyria-oh-ola": ManualFix(
-        reason="2026-12-19: Saturday 09:00 dropped; the St. Mary listing "
-        "prints it Dec 19 and Dec 26",
-        add_masses=[MassTime(day=DayOfWeek.SATURDAY, time=900)],
-    ),
-    # Carried from the 12-12 block.
-    "0886": ManualFix(
-        reason="2026-12-12: Thursday 08:15 is 'Beginning in 2027 our Tuesday "
-        "weekday Mass will move to Thursdays at 8:15 am' - not yet; Wednesday "
-        "07:00 is the masthead's 'Wednesday 7:00pm' AM-flipped. Revisit the "
-        "Thursday in January",
-        drop_masses={("Thursday", 815), ("Wednesday", 700)},
-        add_masses=[MassTime(day=DayOfWeek.WEDNESDAY, time=1900)],
-    ),
-    "37345": ManualFix(
-        reason="2026-12-12: the schedule that starts January 2nd (Mon/Thu/Fri "
-        "8:30, Tue 6:30 pm) published now. Retire at the 12-26 triage, when it "
-        "becomes true",
-        drop_masses={("Tuesday", 1830)},
-        mass_note_fixes={("Monday", 830): None, ("Thursday", 830): None,
-                         ("Friday", 830): None},
-    ),
-}
-_merge_fixes(MANUAL_FIXES, _TRIAGE_2026_12_19)
-
-
 def _dated(day: str, when: str, *times: int, notes: str | None = None,
            language: str | None = None) -> list[MassTime]:
     return [MassTime(day=day, time=t, mass_date=when, notes=notes,
                      language=language) for t in times]
+
+
+# ---- 2026-12-26 run triage (Holy Family) --------------------------------
+#
+# Thursday and Friday held on 43 rows (Dec 24/25, Dec 31, Jan 1). Retire the
+# whole block at the 01-02 triage except 0674 (after Jan 12) and st-paul's
+# First Saturday slot. Dated adds expire by themselves.
+#
+# The 12-19 block is retired. Carried here: 0085, 0674, 1236, 1259, 1286.
+# Not carried on purpose: 0886's Thursday 08:15 drop and 37345's Tuesday 18:30
+# drop, both schedules that become TRUE in January.
+#
+# Watch on 01-02: 1494 loses Sunday 18:00 and Mon-Thu 08:30 ("beginning next
+# weekend, January 3rd"); 5493 "NO Monday evening Confession in January".
+_TRIAGE_2026_12_26: dict[str, ManualFix] = {
+    "0085": ManualFix(
+        reason="2026-12-26: Tuesday and Saturday 07:30 dropped again (12-19 "
+        "too); masthead 'Weekdays: 7:30am Croatian'",
+        add_masses=[MassTime(day=d, time=730, language="Croatian",
+                             notes="Weekday Mass")
+                    for d in (DayOfWeek.TUESDAY, DayOfWeek.SATURDAY)],
+    ),
+    "0090": ManualFix(
+        reason="2026-12-26: the monthly 09:00 emitted only as a dated Jan 2 copy",
+        add_masses=[MassTime(day=DayOfWeek.SATURDAY, time=900,
+                             notes="First Saturday Mass")],
+    ),
+    "0131": ManualFix(
+        reason="2026-12-26: '6:00am misa de Aguinaldo' (Advent) stored weekly "
+        "again - the intentions grid's template was not cleared",
+        drop_masses={("Sunday", 600)},
+    ),
+    "0674": ManualFix(
+        reason="2026-12-26: 'TUESDAY MASSES ARE AT 9AM AT OLL UNTIL JANUARY "
+        "12'; the run published the masthead's 8:45 at VASJ. After Jan 12 "
+        "delete this entry - 8:45 is right again",
+        drop_masses={("Tuesday", 845)},
+        add_masses=[MassTime(day=DayOfWeek.TUESDAY, time=900,
+                             notes="At OLL until January 12")],
+    ),
+    "0069": ManualFix(
+        reason="2026-12-26: 'Saints Peter & Paul-4:30 PM Confessions' on Dec 31 "
+        "stored as a Mass as well; the vigil is St. Therese's (1548)",
+        drop_masses={("Thursday", 1630, "2026-12-31")},
+    ),
+    "0164": ManualFix(
+        reason="2026-12-26 (image listing): under '9:00 AM WEEKDAY MASS' the "
+        "Thursday line reads 'Thursday 4:00' - there is no 9:00 on Dec 31",
+        drop_masses={("Thursday", 900, "2026-12-31")},
+    ),
+    "0290": ManualFix(
+        reason="2026-12-26 (image listing): 'Thursday, December 31 ... 8:30am "
+        "... 5:00pm' - the vigil was never emitted",
+        add_masses=_dated("Thursday", "2026-12-31", 1700,
+                          notes="Vigil, Mary, the Holy Mother of God"),
+    ),
+    "0920": ManualFix(
+        reason="2026-12-26: the Dec 31 4:00 pm vigil also emitted on Wednesday "
+        "Dec 30 (listing: Wednesday 8:00am only). The Tuesday confession, in "
+        "the image masthead and stored since August, was dropped",
+        drop_masses={("Wednesday", 1600, "2026-12-30")},
+        confession_times=[
+            ConfessionTime(day="Tuesday", start_time=1800, end_time=1830),
+            ConfessionTime(day="Saturday", start_time=900, end_time=1000,
+                           notes="1st Saturday; by appointment also available"),
+        ],
+    ),
+    "1236": ManualFix(
+        reason="2026-12-26: 'Wednesday Evening | 6:00 pm' confession dropped; "
+        "still in the masthead, stored since August",
+        confession_times=[
+            ConfessionTime(day="Wednesday", start_time=1800),
+            ConfessionTime(day="Saturday", start_time=1500, end_time=1600,
+                           notes="Or by appointment"),
+        ],
+    ),
+    "1259": ManualFix(
+        reason="2026-12-26: Wednesday and Thursday noon flagged CANCELLED off "
+        "'No morning Mass', which is the 7:15 only; the noon Masses are "
+        "printed Dec 28-31",
+        uncancel_masses={("Wednesday", 1200), ("Thursday", 1200)},
+    ),
+    "1286": ManualFix(
+        reason="2026-12-26: 'Monday - Dec. 28 ... 9:30am' (holiday week) "
+        "replaced the weekly 07:00; the Dec 31 5:00pm and Jan 1 9:30am Masses "
+        "were never stored",
+        drop_masses={("Monday", 930)},
+        add_masses=[MassTime(day=DayOfWeek.MONDAY, time=700)]
+        + _dated("Monday", "2026-12-28", 930)
+        + _dated("Thursday", "2026-12-31", 1700,
+                 notes="Vigil, Mary, Mother of God")
+        + _dated("Friday", "2027-01-01", 930,
+                 notes="Solemnity of Mary, Mother of God"),
+    ),
+    "1311": ManualFix(
+        reason="2026-12-26: Sunday 09:00 flagged CANCELLED off a notice about "
+        "Sunday January 17",
+        uncancel_masses={("Sunday", 900)},
+    ),
+    "1352": ManualFix(
+        reason="2026-12-26: Dec 31 '8:30 pm' is a misprint/misread of the 8:30 am "
+        "daily Mass; the 4:30 pm vigil was missing",
+        drop_masses={("Thursday", 2030, "2026-12-31")},
+        add_masses=_dated("Thursday", "2026-12-31", 1630,
+                          notes="Vigil, Mary, the Holy Mother of God"),
+    ),
+    "1494": ManualFix(
+        reason="2026-12-26: the listing's own pm typos - Dec 31 '8:30pm' and "
+        "Jan 1 '11:30pm'. Dec 31 vigil is 4:00 pm, Jan 1 11:30 am",
+        drop_masses={("Thursday", 2030, "2026-12-31"),
+                     ("Friday", 2330, "2027-01-01")},
+        add_masses=_dated("Thursday", "2026-12-31", 1600,
+                          notes="Vigil, Mary, the Holy Mother of God")
+        + _dated("Friday", "2027-01-01", 1130,
+                 notes="Solemnity of Mary, the Holy Mother of God"),
+    ),
+    "1687": ManualFix(
+        reason="2026-12-26: '8:00 am Mass (Marian Chapel)' Dec 28-31 is the "
+        "Christmas-break time, stored weekly beside the standing 7:30/8:30",
+        drop_masses={(d, 800) for d in ("Monday", "Tuesday", "Wednesday")},
+        add_masses=[m for d, w in (("Monday", "2026-12-28"),
+                                   ("Tuesday", "2026-12-29"),
+                                   ("Wednesday", "2026-12-30"),
+                                   ("Thursday", "2026-12-31"))
+                    for m in _dated(d, w, 800, notes="Marian Chapel")],
+    ),
+    "1736": ManualFix(
+        reason="2026-12-26 (image masthead): Tuesday 8:30 is 'Morning Prayer & "
+        "Adoration', not a Mass; the Dec 29 listing has none",
+        drop_masses={("Tuesday", 830)},
+    ),
+    "1772": ManualFix(
+        reason="2026-12-26: Monday moved to 08:45; the listing prints 'Monday, "
+        "December 28 8:30am' and it has been 8:30 since August",
+        mass_time_fixes={("Monday", 845): 830},
+    ),
+    "1776": ManualFix(
+        reason="2026-12-26: Tuesday 08:30 dropped (standing since August; the "
+        "holiday weeks have only St. Mel's 6:45). The Dec 31 7:00 pm and Jan 1 "
+        "8:30 am Masses went with the held days, as at Christmas",
+        add_masses=[MassTime(day=DayOfWeek.TUESDAY, time=830)]
+        + _dated("Thursday", "2026-12-31", 1900,
+                 notes="Vigil, Mary, Mother of God")
+        + _dated("Friday", "2027-01-01", 830,
+                 notes="Solemnity of Mary, Mother of God"),
+    ),
+    "st-mel-cleveland-oh": ManualFix(
+        reason="2026-12-26: St. Mark's weekend Masses ('@ St. Mark'), dated",
+        drop_masses={("Saturday", 1630, "2026-12-26"),
+                     ("Sunday", 830, "2026-12-27")},
+    ),
+    "1905-smo": ManualFix(
+        reason="2026-12-26: 'FAMILY MASS - Jan. 3rd - SMO, 4:30pm' stored as a "
+        "monthly slot; its hour moves (Dec 6 was 10:00am), so it is dated",
+        drop_masses={("Sunday", 1630)},
+        add_masses=_dated("Sunday", "2027-01-03", 1630, notes="Family Mass"),
+    ),
+    "2452": ManualFix(
+        reason="2026-12-26 (stale 12-13 edition): its raffle notice is the only "
+        "mention - 'on Friday, January 1, after the 10:00 a.m. Mass'",
+        add_masses=_dated("Friday", "2027-01-01", 1000,
+                          notes="Solemnity of Mary, Mother of God"),
+    ),
+    "20822": ManualFix(
+        reason="2026-12-26: Thursday 18:30 Spanish survived only under the "
+        "holiday hold; the masthead's Spanish weekdays are now 'Lunes y "
+        "Viernes: Misa a las 12pm' (12-20 and 12-27)",
+        drop_masses={("Thursday", 1830)},
+    ),
+    "22544": ManualFix(
+        reason="2026-12-26: 'Friday, January 1 NO MASS' - the 9:30 is St. "
+        "Mary's (29182). Thursday 09:30 was the THANKSGIVING time, stored "
+        "weekly since 11-28 (and restated by a wrong 12-05 entry); Thursday is "
+        "12:10 (listings of Nov 19, Dec 17, Dec 31)",
+        drop_masses={("Friday", 930, "2027-01-01"), ("Thursday", 930)},
+        add_masses=[MassTime(day=DayOfWeek.THURSDAY, time=1210)],
+    ),
+    "40500": ManualFix(
+        reason="2026-12-26 (12-20 edition): Mon-Wed moved to the masthead's "
+        "8:00; the listing prints 'TUE 22 ... 7:00 a.m.', 'WED 23 ... 7:00 "
+        "a.m.', as it has every week. Same error 10-10",
+        drop_masses={(d, 800) for d in ("Monday", "Tuesday", "Wednesday")},
+        add_masses=[MassTime(day=d, time=700)
+                    for d in (DayOfWeek.MONDAY, DayOfWeek.TUESDAY,
+                              DayOfWeek.WEDNESDAY)],
+    ),
+    "saint-agnes-elyria-oh-ola": ManualFix(
+        reason="2026-12-26: the Saturday vigil AM-flipped to 04:30",
+        mass_time_fixes={("Saturday", 430): 1630},
+    ),
+    "scas-e": ManualFix(
+        reason="2026-12-26: Webpage row; the site's events calendar has 'Dec 31 "
+        "Mary Mother of God ... 5:00 pm' and 'January 1 10:00 am'",
+        add_masses=_dated("Thursday", "2026-12-31", 1700,
+                          notes="Vigil, Mary, Mother of God")
+        + _dated("Friday", "2027-01-01", 1000,
+                 notes="Solemnity of Mary, Mother of God"),
+    ),
+    "st-jerome-cleveland-oh": ManualFix(
+        reason="2026-12-26: a Tuesday 08:00 Mass noted 'No morning Mass'",
+        drop_masses={("Tuesday", 800)},
+    ),
+    "st-paul-akron-oh": ManualFix(
+        reason="2026-12-26: 'SATURDAY January 2 8:00am Confession / 9:00am First "
+        "Saturday Mass' stored weekly",
+        confession_times=[
+            ConfessionTime(day="Friday", start_time=1600, end_time=1700,
+                           notes="Also by appointment; please call the rectory"),
+            ConfessionTime(day="Saturday", start_time=1500, end_time=1600,
+                           notes="Also by appointment; please call the rectory"),
+            ConfessionTime(day="Saturday", start_time=800,
+                           notes="First Saturday"),
+        ],
+    ),
+    "st-barnabas-roman-catholic-parish-northfield-oh": ManualFix(
+        reason="2026-12-26: the Jan 1 10:00 at OLG (site label '(OLG)') is "
+        "olg-m's",
+        drop_masses={("Friday", 1000, "2027-01-01")},
+    ),
+}
+_merge_fixes(MANUAL_FIXES, _TRIAGE_2026_12_26)
 
 
 # 2026-12-19: Christmas / New Year schedules for the hand-maintained rows
@@ -2782,7 +2682,11 @@ def plan_fixes(parish: FullParishData) -> tuple[dict[str, Any], list[str]]:
         site.confession_times = kept
 
     if manual and manual.confession_times is not None:
-        stated = [t.model_copy(deep=True) for t in manual.confession_times]
+        # A stated dated service whose date has passed is inert, as for Masses.
+        stated = [
+            t.model_copy(deep=True) for t in manual.confession_times
+            if t.mass_date is None or t.mass_date >= date.today()
+        ]
         stated_dates = {t.mass_date for t in stated if t.mass_date is not None}
         dated = [
             c for c in site.confession_times

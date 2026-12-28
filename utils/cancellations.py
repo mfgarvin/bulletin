@@ -345,6 +345,21 @@ def _governing_date(
     return best[1] if best else None
 
 
+# "No morning Mass" says nothing about noon. Guard 10, from 2026-12-26: the
+# Cathedral (1259) suspended its 7:15 for Christmas week ("No morning Mass") and
+# printed the 12:00 with an intention beside it, and both days' noon Masses were
+# flagged. Noon counts as neither morning nor evening.
+_PART_OF_DAY_RE = re.compile(r"\b(morning|evening)\b", re.IGNORECASE)
+
+
+def _wrong_part_of_day(phrase: str, time: int) -> bool:
+    """Does the phrase name a part of the day this slot is not in?"""
+    m = _PART_OF_DAY_RE.search(phrase)
+    if not m:
+        return False
+    return time >= 1200 if m.group(1).lower() == "morning" else time < 1600
+
+
 # How far before a time-less phrase its day label may sit. Tighter than
 # _DAY_SCOPE_CHARS on purpose: the time path can afford a wide window because
 # the slot's own digits pin the entry down; here the label is the only anchor.
@@ -365,6 +380,7 @@ _COLON_LIST_RE = re.compile(r"[^.;:!?\d]{0,40}:(?!\d)\s*(?P<days>[^.;!?]{0,90})"
 
 
 def _cancelled_by_day(
+    time: int,
     day: str,
     text: str,
     week: tuple[date, date],
@@ -403,6 +419,8 @@ def _cancelled_by_day(
     for hit in _CANCELLATION_RE.finditer(text):
         if hit.group("t1"):
             continue  # names a time: the time path decides it
+        if _wrong_part_of_day(hit.group(0), time):
+            continue  # guard 10
 
         # Guard 9: the sacrament must match.
         if kind is not None:
@@ -528,6 +546,9 @@ def _cancelled_near(
                 # "there is no 5:30pm Mass" says nothing about the 9:00 - and
                 # olp-cle's Labor Day notice cancelled two Sunday Masses that
                 # were never in question, because the digits went unchecked.
+                if _wrong_part_of_day(hit.group(0), time):
+                    continue  # guard 10
+
                 stated = hit.group("t1")
                 if stated and not _same_time(stated, time):
                     continue
@@ -635,7 +656,7 @@ def _cancelled_near(
     # No phrase sat beside this slot's own time. A listing that cancels the
     # whole day without printing the hour is the second, dated path.
     if week is not None:
-        return _cancelled_by_day(day, text, week, kind)
+        return _cancelled_by_day(time, day, text, week, kind)
     return None
 
 

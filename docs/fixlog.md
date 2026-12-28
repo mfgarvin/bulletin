@@ -52,6 +52,60 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-12-26 (Holy Family; Dec 31 and Jan 1 in the covered week)
+
+Dispatched by the worker at 11:40:02 UTC, done in 22m29s, export chained. 156
+parishes, 0 failed. Thursday and Friday were held on 43 rows. 61 rows written
+by `notion_fixes`; the second pass was a no-op. Repairs are in
+`_TRIAGE_2026_12_26`; the 12-19 block is retired (`0085`, `0674`, `1236`,
+`1259`, `1286` carried).
+
+**Two rules had their first live run and both worked.** v2.5.46: the Jan 1
+Masses landed dated and no Dec 31 vigil went weekly. v2.5.50: Jan 1 cancels 120
+ordinary Friday slots on 110 rows (72 were projected on 12-19; more rows have a
+Jan 1 schedule now). Dec 31 Masses on 141 rows, Jan 1 on 159.
+
+**Freshness.** 139 parishes got the 12-27 edition. `2452` and `29676` are still
+on 12-13; `40500`, `sa-o`, `sc-p`, `sfds-a`, `20812`, `st-vitus`,
+`immat-con-cle`, `sem-c`, `ss-c`, `olp-cle` are on 12-20. Neither `sc-p`,
+`29676` nor `st-vitus` prints a New Year's schedule in the edition we have.
+
+| parish | field | change applied | category | cause | resolution |
+|---|---|---|---|---|---|
+| `22544` | Mass | weekly Thu 09:30 -> 12:10; dropped dated 01-01 09:30 | holiday-displacement | 9:30 was the THANKSGIVING time. **The 12-05 triage locked it in by hand** ("reverted to the stored 09:30"), so it published for a month. Listings of Nov 19, Dec 17 and Dec 31 print 12:10. The Jan 1 9:30 is St. Mary's | manual (bad entry removed) |
+| `1259` | Mass | uncancelled Wed/Thu 12:00 | one-week-cancellation | "No morning Mass" was applied to noon | structural (guard 10) |
+| `1311` | Mass | uncancelled Sun 09:00 | wrong-week | a notice about Sunday January 17, its date too far from the phrase for guard 7 | manual |
+| `0069`, `1548` | Mass | uncancelled Fri 08:30; Mon 18:30, Thu 08:30 | layout-slip | the two-column masthead, as always | treadmill |
+| `1286` | Mass | Mon 09:30 -> 07:00; + dated 12-28 09:30, 12-31 17:00, 01-01 09:30 | holiday-displacement | the *replaced* shape; Monday was not a held day | manual |
+| `1687` | Mass | weekly Mon-Wed 08:00 -> dated Dec 28-31 | dated-as-recurring | the Christmas-break time | manual |
+| `0131` | Mass | dropped weekly Sun 06:00 | dated-as-recurring | Misa de Aguinaldo, left in the intentions grid. 12-31 19:00 and 01-01 10:00 are right (pastor's letter, 12-20 edition) | manual |
+| `1494`, `1352` | Mass | dropped 12-31 20:30 (both), 01-01 23:30; + 12-31 16:00 / 16:30, 01-01 11:30 | layout-slip | am/pm slips in the New Year listing | manual |
+| `saint-agnes-elyria-oh-ola` | Mass | Sat 04:30 -> 16:30 | layout-slip | AM flip | manual |
+| `1772`, `40500` | Mass | Mon 08:45 -> 08:30; Mon-Wed 08:00 -> 07:00 | noise-drop | the listing prints the old times; `40500`'s masthead says 8:00 and has been wrong since at least September | manual |
+| `0085`, `0674`, `1776`, `sfds-a` | Mass | restored Tue/Sat 07:30; Tue 09:00 (until Jan 12); Tue 08:30; Wed 09:00 | noise-drop | standing Masses absent from a holiday-week listing | treadmill |
+| `1776`, `0290`, `2452`, `scas-e` | Mass | + dated 12-31 19:00 and 01-01 08:30; 12-31 17:00; 01-01 10:00; 12-31 17:00 and 01-01 10:00 | - | printed, never stored. `scas-e` is on the site's events calendar only | manual |
+| `0090` | Mass | restored "First Saturday Mass" 09:00 | monthly-dropped | emitted as a dated Jan 2 copy only | manual |
+| `0069`, `0164`, `0920` | Mass | dropped dated 12-31 16:30, 12-31 09:00, 12-30 16:00 | non-mass-as-mass / layout-slip | confessions; a "9:00 AM" column header; the vigil on the wrong day | manual |
+| `1736`, `1130`, `st-jerome-cleveland-oh` | Mass | dropped Tue 08:30, Mon 17:30, Tue 08:00 | non-mass-as-mass | Morning Prayer; Exposition; an entry noted "No morning Mass" | manual |
+| `st-mel-cleveland-oh`, `st-barnabas-roman-catholic-parish-northfield-oh`, `shc` | Mass, Conf | dropped St. Mark's 12-26/12-27 Masses and Saturday confession; OLG's 01-01 10:00; Tue 08:00/09:00 | cluster-bleed | the first two rows' `site_label` names the other church. **Dated entries escape `SITE_EXCLUSIONS`**: second run for St. Barnabas | manual |
+| `1905-smo` | Mass | weekly Sun 16:30 -> dated 01-03 | dated-as-recurring | "FAMILY MASS - Jan. 3rd - SMO, 4:30pm"; December's was at 10:00am | manual |
+| `visitation-of-mary-parish-akron-oh-sjb`, `our-lady-of-angels-cleveland-oh`, `sbar-c` | Mass | dropped Vietnamese Sun 14:00, summer Wed 18:00, Sun 09:00 | - | standing entries re-applied | treadmill |
+| `20822` | Mass | dropped Thu 18:30 Spanish | - | gone from the 12-20 and 12-27 mastheads; it survived only under the hold. Closes the 12-19 item | manual |
+| `1236`, `0920` | Conf | restored Wed 18:00; Tue 18:00-18:30 | noise-drop | both in the masthead, stored since August | manual |
+| `st-paul-akron-oh`, `0875` | Conf | Sat 08:00 and Sat 07:30 -> First Saturday | monthly-as-weekly | Jan 2 is the first Saturday | manual |
+| `0875` | Conf | dropped Sun 10:00 | - | Advent is over; restore for Lent | manual (standing) |
+| `holy-family-parma-oh`, `20812` | Conf | dropped weekly Mon/Wed 09:00; Sat 14:30 | dated-as-recurring | Dec 21/23 and Dec 19 one-offs | manual |
+| `olhc-lodi`, `our-lady-help-of-christians-litchfield-oh`, `1494`, `sbar-c` | Conf | Mon 18:30 -> 19:00; dropped Lodi's; 16:00 -> 17:00; dropped Sun 10:15 | - | standing entries re-applied | treadmill |
+| `5493` | Mass | - | one-week-cancellation | "NO SAINT ANN SHRINE MASS" on Dec 31 is not matched, so Thu 11:30 shows as held. Loosening the pattern would cancel the 9:00 too | deferred |
+| `0582` | Mass | - | one-week-cancellation | image listing "TUES. DEC. 28 NO MASS"; the detector needs text | deferred |
+| `1810` | Mass | Wed 09:00 left dropped | - | printed for Dec 16 only; no weekday Mass in the masthead | - |
+
+Next week (01-02): `1494` loses Sunday 18:00 and Mon-Thu 08:30 ("beginning next
+weekend, January 3rd") - expect the partial-retraction hold; `5493` "NO Monday
+evening Confession in January"; `0886` Tuesday 08:15 moves to Thursday; `37345`
+Tuesday becomes 18:30; delete `0674`'s entry after Jan 12; delete
+`_HAND_ROWS_CHRISTMAS_2026` except `st-anne`.
+
 ## 2026-12-19 (Advent IV; Christmas week) - the first run the home worker started
 
 **The dispatch worked.** The worker ran its own three parishes at 05:00 local,

@@ -798,6 +798,26 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.51 (2026-12-26) - "No morning Mass" says nothing about noon
+
+From the 12-26 triage (`docs/fixlog.md`). The Cathedral suspended its 7:15 for
+Christmas week ("No morning Mass") and printed the 12:00 with an intention
+beside it; Wednesday's and Thursday's noon Masses were published as cancelled.
+**Guard 10** (`_wrong_part_of_day`, `utils/cancellations.py`, both the time and
+the day path): a "morning" phrase cancels only slots before 12:00, an "evening"
+phrase only slots from 16:00. It can only refuse. Replayed over the week's
+cached bulletins against every stored recurring slot: 27 hits -> 25, the two
+removed being exactly those; the other "no morning Mass" flags (`1259` 07:15,
+`immat-con-cle`, `st-bernadette`) are kept.
+
+Also: `notion_fixes` skips a stated dated confession whose date has passed, as
+v2.5.47 does for Masses.
+
+**A lesson about hand repairs.** `22544` published a Thursday 9:30 Mass for a
+month because the 12-05 triage *restored* it: the stored value was itself
+Thanksgiving's. A "reverted to stored" entry needs an edition that prints the
+time, not just the previous snapshot.
+
 ### v2.5.50 (2026-12-19) - New Year's Day replaces the day's weekly Masses
 
 `REPLACING_HOLIDAYS` gains "Mary, Mother of God" (Jan 1), the v2.5.41 rule:
