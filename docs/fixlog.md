@@ -67,8 +67,10 @@ Jan 1 schedule now). Dec 31 Masses on 141 rows, Jan 1 on 159.
 
 **Freshness.** 139 parishes got the 12-27 edition. `2452` and `29676` are still
 on 12-13; `40500`, `sa-o`, `sc-p`, `sfds-a`, `20812`, `st-vitus`,
-`immat-con-cle`, `sem-c`, `ss-c`, `olp-cle` are on 12-20. Neither `sc-p`,
-`29676` nor `st-vitus` prints a New Year's schedule in the edition we have.
+`immat-con-cle`, `sem-c`, `ss-c`, `olp-cle` are on 12-20. Neither `sc-p`
+nor `29676` prints a New Year's schedule in the edition we have. Re-checked 12-27:
+`immat-con-cle`, `ss-c`, `sfds-a` and `st-vitus` have since posted 12-27; the
+first three match their rows.
 
 | parish | field | change applied | category | cause | resolution |
 |---|---|---|---|---|---|
@@ -84,6 +86,8 @@ on 12-13; `40500`, `sa-o`, `sc-p`, `sfds-a`, `20812`, `st-vitus`,
 | `1772`, `40500` | Mass | Mon 08:45 -> 08:30; Mon-Wed 08:00 -> 07:00 | noise-drop | the listing prints the old times; `40500`'s masthead says 8:00 and has been wrong since at least September | manual |
 | `0085`, `0674`, `1776`, `sfds-a` | Mass | restored Tue/Sat 07:30; Tue 09:00 (until Jan 12); Tue 08:30; Wed 09:00 | noise-drop | standing Masses absent from a holiday-week listing | treadmill |
 | `1776`, `0290`, `2452`, `scas-e` | Mass | + dated 12-31 19:00 and 01-01 08:30; 12-31 17:00; 01-01 10:00; 12-31 17:00 and 01-01 10:00 | - | printed, never stored. `scas-e` is on the site's events calendar only | manual |
+| `st-vitus-cleveland-oh` | Mass | + dated 12-31 16:00, 01-01 10:00 and 12:00 (applied 12-27) | - | its 12-27 edition went up after the run | manual |
+| `ss-c` | Mass | two Sat 09:30 entries -> one (applied 12-27) | - | the standing add did not merge with a run's Latin-tagged copy | manual (standing) |
 | `0090` | Mass | restored "First Saturday Mass" 09:00 | monthly-dropped | emitted as a dated Jan 2 copy only | manual |
 | `0069`, `0164`, `0920` | Mass | dropped dated 12-31 16:30, 12-31 09:00, 12-30 16:00 | non-mass-as-mass / layout-slip | confessions; a "9:00 AM" column header; the vigil on the wrong day | manual |
 | `1736`, `1130`, `st-jerome-cleveland-oh` | Mass | dropped Tue 08:30, Mon 17:30, Tue 08:00 | non-mass-as-mass | Morning Prayer; Exposition; an entry noted "No morning Mass" | manual |

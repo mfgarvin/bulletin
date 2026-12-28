@@ -493,7 +493,9 @@ MANUAL_FIXES: dict[str, ManualFix] = {
         # 9:00am". Not a Mass.
         # 2026-12-12: Wednesday 07:00 Latin is the one-off Dec 9 Candlelight
         # Mass, published weekly. Retire after 12-19.
-        drop_masses={("Sunday", 930), ("Wednesday", 700)},
+        # 2026-12-26: Saturday 09:30 is dropped and re-added above: a run that
+        # tags it Latin (the listing does not) otherwise leaves two entries.
+        drop_masses={("Sunday", 930), ("Wednesday", 700), ("Saturday", 930)},
         # 2026-10-03: the masthead's Mon-Fri 6:30 pm and "1st Friday Mass & Benediction:
         # 6:30pm" merged into one Friday 18:30 whose note derived [1], hiding the
         # weekly Mass three Fridays in four. Fixed in the sanitizer the same day.
@@ -2379,6 +2381,18 @@ _TRIAGE_2026_12_26: dict[str, ManualFix] = {
             ConfessionTime(day="Saturday", start_time=800,
                            notes="First Saturday"),
         ],
+    ),
+    "st-vitus-cleveland-oh": ManualFix(
+        reason="2026-12-27: the 12-27 edition went up after the run. 'Vigil "
+        "Mass on Thurs., Dec. 31st at 4:00 p.m., in the church, an ALL-PARISH "
+        "Mass on New Year's Day at 10:00 a.m., and a Mass at the Village "
+        "Chapel at Noon'",
+        add_masses=_dated("Thursday", "2026-12-31", 1600,
+                          notes="Vigil, Mary, Mother of God (in the church)")
+        + _dated("Friday", "2027-01-01", 1000,
+                 notes="All-parish Mass, Mary, Mother of God (in the church)")
+        + _dated("Friday", "2027-01-01", 1200,
+                 notes="Mary, Mother of God (Village Chapel)"),
     ),
     "st-barnabas-roman-catholic-parish-northfield-oh": ManualFix(
         reason="2026-12-26: the Jan 1 10:00 at OLG (site label '(OLG)') is "
