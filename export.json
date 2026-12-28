@@ -1947,7 +1947,7 @@
           "mass_date": null,
           "language": null,
           "notes": "Weekday Mass (The Village Chapel)",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -1958,11 +1958,27 @@
           "cancelled": false
         },
         {
-          "day": "Sunday",
-          "start": "10:00",
-          "mass_date": "2026-12-27",
+          "day": "Thursday",
+          "start": "16:00",
+          "mass_date": "2026-12-31",
           "language": null,
-          "notes": "All-parish Mass (Holy Family of Jesus, Mary, & Joseph)",
+          "notes": "Vigil, Mary, Mother of God (in the church)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "10:00",
+          "mass_date": "2027-01-01",
+          "language": null,
+          "notes": "All-parish Mass, Mary, Mother of God (in the church)",
+          "cancelled": false
+        },
+        {
+          "day": "Friday",
+          "start": "12:00",
+          "mass_date": "2027-01-01",
+          "language": null,
+          "notes": "Mary, Mother of God (Village Chapel)",
           "cancelled": false
         }
       ],
@@ -2925,17 +2941,6 @@
           "day": "Saturday",
           "start": "09:30",
           "mass_date": null,
-          "language": "Latin",
-          "notes": "1st Saturday",
-          "cancelled": false,
-          "weeks_of_month": [
-            1
-          ]
-        },
-        {
-          "day": "Saturday",
-          "start": "09:30",
-          "mass_date": null,
           "language": null,
           "notes": "First Saturday Mass & Lecture",
           "cancelled": false,
@@ -2949,14 +2954,6 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "10:00",
-          "mass_date": "2026-12-26",
-          "language": "Latin",
-          "notes": "Feast of Saint Stephen",
           "cancelled": false
         },
         {
@@ -4370,14 +4367,6 @@
           "cancelled": false
         },
         {
-          "day": "Saturday",
-          "start": "08:30",
-          "mass_date": "2026-12-26",
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Tuesday",
           "start": "19:30",
           "mass_date": "2026-12-29",
@@ -5374,14 +5363,6 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "08:00",
-          "mass_date": "2026-12-26",
-          "language": null,
-          "notes": "Feast of Saint Stephen",
           "cancelled": false
         },
         {
@@ -15173,14 +15154,6 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Saturday",
-          "start": "18:00",
-          "mass_date": "2026-12-26",
-          "language": null,
-          "notes": null,
           "cancelled": false
         },
         {
