@@ -14,10 +14,12 @@ from notion_client import AsyncClient
 try:
     from .bulletin_week import run_week
     from .holidays import replaced_by_holiday_mass
+    from .date_exceptions import apply_exceptions
     from .monthly_recurrence import derive_ordinal
 except ImportError:
     from bulletin_week import run_week
     from holidays import replaced_by_holiday_mass
+    from date_exceptions import apply_exceptions
     from monthly_recurrence import derive_ordinal
 
 logger = logging.getLogger(__name__)
@@ -350,10 +352,22 @@ def _schedule_rules(
     # The same holiday rule export.json applies (REPLACING_HOLIDAYS): a dated
     # Thanksgiving Mass means the weekday's other Masses are off that day. Here
     # it is a date, like every cancellation the board is given.
+    week = run_week(date.fromisoformat(today))
     replaced = replaced_by_holiday_mass(
-        parish.mass_times, *run_week(date.fromisoformat(today)),
-        parish_id=parish.parish_id,
+        parish.mass_times, *week, parish_id=parish.parish_id,
     )
+
+    def off_on(items: list[dict], kind: str) -> dict[tuple[str, int], date]:
+        """Slots a hand-stated one-date exception cancels this week."""
+        return apply_exceptions(items, kind, parish.parish_id, *week)[1]
+
+    def with_date(rule: dict, when: Optional[date]) -> dict:
+        if when is None:
+            return rule
+        dates = set(rule.get("cancelled_on", [])) | {when.isoformat()}
+        return {**rule, "cancelled_on": sorted(dates)}
+
+    off = off_on(parish.mass_times, "mass")
     masses = []
     for m in parish.mass_times:
         if not m.get("day") or m.get("time") is None or m.get("mass_date"):
@@ -361,9 +375,8 @@ def _schedule_rules(
         rule = _entry_rule(m, run)
         when = replaced.get((m["day"], m["time"]))
         if when and set(rule) <= {"cancelled_on"}:
-            rule["cancelled_on"] = sorted(
-                set(rule.get("cancelled_on", [])) | {when.isoformat()}
-            )
+            rule = with_date(rule, when)
+        rule = with_date(rule, off.get((m["day"], m["time"])))
         masses.append((m["day"], m["time"], rule))
     ranges: dict[str, list[dict]] = {"Confessions": parish.confessions}
     if not parish.adoration.get("is_perpetual"):
@@ -371,8 +384,11 @@ def _schedule_rules(
 
     rules = {"Mass Times": _rules(masses, parish.name, "Mass Times")}
     for kind, items in ranges.items():
+        off = off_on(items, "adoration" if kind == "Adoration" else "confession")
         kept = [
-            (it["day"], it["start_time"], _entry_rule(it, run))
+            (it["day"], it["start_time"], with_date(
+                _entry_rule(it, run), off.get((it["day"], it["start_time"]))
+            ))
             for it in items
             if it.get("day") and it.get("start_time") is not None
             and not it.get("mass_date")

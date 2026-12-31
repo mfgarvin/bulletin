@@ -22,11 +22,13 @@ try:
     from .monthly_recurrence import derive_ordinal
     from .bulletin_week import run_week
     from .holidays import replaced_by_holiday_mass
+    from .date_exceptions import apply_exceptions
 except ImportError:
     from notion_to_json import FullParishData, exportable, fetch_all_parishes
     from monthly_recurrence import derive_ordinal
     from bulletin_week import run_week
     from holidays import replaced_by_holiday_mass
+    from date_exceptions import apply_exceptions
 
 logger = logging.getLogger(__name__)
 
@@ -280,6 +282,12 @@ def format_parish_for_app(parish: FullParishData, today: str) -> dict[str, Any]:
         *_split_lonlat(parish.lonlat), parish.name or parish.parish_id
     )
 
+    week = run_week(date.fromisoformat(today))
+
+    def excepted(items: list[dict], kind: str) -> list[dict]:
+        """Entries with this week's hand-stated one-date changes applied."""
+        return apply_exceptions(items, kind, parish.parish_id, *week)[0]
+
     return {
         "name": parish.name or "",
         "parish_id": parish.parish_id,
@@ -294,9 +302,16 @@ def format_parish_for_app(parish: FullParishData, today: str) -> dict[str, Any]:
         "timestamp": parish.last_run,
         "invite_feedback": parish.issues in FEEDBACK_STATUSES,
         "schedules": {
-            "mass": _structured_mass(parish.mass_times, today, parish.parish_id),
-            "confession": _structured_ranges(parish.confessions, today),
-            "adoration": _structured_adoration(parish.adoration),
+            "mass": _structured_mass(
+                excepted(parish.mass_times, "mass"), today, parish.parish_id
+            ),
+            "confession": _structured_ranges(
+                excepted(parish.confessions, "confession"), today
+            ),
+            "adoration": _structured_adoration({
+                **parish.adoration,
+                "times": excepted(parish.adoration.get("times", []), "adoration"),
+            }),
         },
         "events_summary": parish.events_summary,
     }
