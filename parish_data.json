@@ -1638,6 +1638,13 @@
             ]
           }
         },
+        "Saturday": {
+          "645": {
+            "cancelled_on": [
+              "2027-01-02"
+            ]
+          }
+        },
         "Thursday": {
           "1830": {
             "cancelled_on": [
@@ -8521,6 +8528,15 @@
     },
     "Adoration": {},
     "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "830": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      },
       "Confessions": {
         "Saturday": {
           "900": {

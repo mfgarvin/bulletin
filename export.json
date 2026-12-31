@@ -3349,7 +3349,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -17873,7 +17873,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
