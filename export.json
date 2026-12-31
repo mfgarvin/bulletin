@@ -4367,14 +4367,6 @@
           "cancelled": false
         },
         {
-          "day": "Tuesday",
-          "start": "19:30",
-          "mass_date": "2026-12-29",
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "17:00",
           "mass_date": "2026-12-31",
@@ -10784,14 +10776,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "09:30",
-          "mass_date": "2026-12-28",
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "17:00",
           "mass_date": "2026-12-31",
@@ -14597,14 +14581,6 @@
           "cancelled": false
         },
         {
-          "day": "Wednesday",
-          "start": "08:00",
-          "mass_date": "2026-12-30",
-          "language": null,
-          "notes": null,
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "16:00",
           "mass_date": "2026-12-31",
@@ -16293,7 +16269,7 @@
           "mass_date": null,
           "language": null,
           "notes": "Live-streamed",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -16381,8 +16357,8 @@
           {
             "day": "Thursday",
             "start": "00:00",
-            "end": "00:00",
-            "end_next_day": true,
+            "end": "12:00",
+            "end_next_day": false,
             "notes": "Continuation of Monday–Friday adoration window",
             "cancelled": false
           },
@@ -16392,7 +16368,7 @@
             "end": "17:00",
             "end_next_day": false,
             "notes": "Ends Friday at 5:00pm",
-            "cancelled": false
+            "cancelled": true
           }
         ]
       }
@@ -20737,14 +20713,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "18:30",
-          "mass_date": "2026-12-28",
-          "language": null,
-          "notes": "Feast of the Holy Innocents",
-          "cancelled": false
-        },
-        {
           "day": "Friday",
           "start": "09:00",
           "mass_date": "2027-01-01",
@@ -22318,30 +22286,6 @@
           "cancelled": false
         },
         {
-          "day": "Monday",
-          "start": "08:00",
-          "mass_date": "2026-12-28",
-          "language": null,
-          "notes": "Marian Chapel",
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "08:00",
-          "mass_date": "2026-12-29",
-          "language": null,
-          "notes": "Marian Chapel",
-          "cancelled": false
-        },
-        {
-          "day": "Wednesday",
-          "start": "08:00",
-          "mass_date": "2026-12-30",
-          "language": null,
-          "notes": "Marian Chapel",
-          "cancelled": false
-        },
-        {
           "day": "Thursday",
           "start": "08:00",
           "mass_date": "2026-12-31",
@@ -22470,14 +22414,6 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
-          "cancelled": false
-        },
-        {
-          "day": "Tuesday",
-          "start": "19:00",
-          "mass_date": "2026-12-29",
-          "language": null,
-          "notes": "Christmas Concert (in the church)",
           "cancelled": false
         },
         {
