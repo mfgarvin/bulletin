@@ -798,6 +798,38 @@ the compose default — so the template needs the same edit by hand.
 
 ## Changelog
 
+### v2.5.52 (2026-12-30) - One-date exceptions; the holiday Mass check (report only)
+
+Found from St. Albert the Great: it left its 11:30 out of the Dec 31 listing and
+closed its adoration chapel, and we published both as usual. 38 more parishes
+had the same Mass problem. `REPLACING_HOLIDAYS` covers Jan 1, not its eve; the
+holiday hold keeps Thursday live with no warning; and the cancellation detector
+needs a "no Mass" phrase, where most bulletins just omit the time. About half
+of the parishes KEEP the Mass, so no blanket rule for the eve can be right.
+
+**`utils/date_exceptions.py`**: a standing Mass, confession or adoration slot
+that is off on one date, stated by hand, applied at export for that week only.
+Nothing is stored, so nothing has to be cleared. It is the only way to say this
+for adoration, which no run writes. Limits: a perpetual chapel has no slot to
+mark, and the mapboard cannot show a shortened slot.
+
+**`utils/day_listing.py`**: the model transcribes each list on the page, per
+date, and code compares it with the standing schedule. A Mass is "off" only if
+the bulletin says so, or if a day-by-day MASS list omits it that otherwise
+matches the parish's usual week. Events calendars that omit daily Mass and
+last week's editions come out "unknown". It reads page images: a text layer can
+be out of order (`st-basil-the-g` swaps Dec 31 and Jan 1). Tested on 100
+hand-read bulletins, `studies/day_listing/README.md`: 34-35 of 39 missing
+Masses, 0 of 54 kept Masses called off. The catch rate is in-sample.
+
+**`utils/holiday_check.py`** runs it inside `process_parish` in weeks where
+`displaced_weekdays` finds a holiday, on the same bytes, beside the extraction.
+It changes no schedule. Verdicts are `HOLIDAY CHECK {json}` lines in `GPT Logs`,
+so home-worker rows are covered, and `check-issues.yml` posts one separate
+message listing only the disagreements and the unknowns. First weeks: runs of
+2027-01-16 (MLK), 02-06 (Ash Wednesday), 02-13, 03-20 (Triduum), 03-27.
+**Before letting it cancel anything:** one holiday with no false "off".
+
 ### v2.5.51 (2026-12-26) - "No morning Mass" says nothing about noon
 
 From the 12-26 triage (`docs/fixlog.md`). The Cathedral suspended its 7:15 for

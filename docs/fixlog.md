@@ -52,6 +52,25 @@ most, because it separates *fixed* from *patched*:
 
 ---
 
+## 2026-12-30 (between runs): usual Masses left out of the Dec 31 listing
+
+Found from St. Albert the Great, then a survey of the 12-27 bulletins. All are
+one-date entries in `utils/date_exceptions.py` (resolution `manual`; they lapse
+by themselves), read off the page. No run warned about any of them.
+
+- 39 parishes' usual Thursday Mass on Dec 31: the list is
+  `_NOT_LISTED_2026_12_31`, plus `saint-albert-the-great-north-royalton-oh`.
+- `1905` Jan 1 17:30 ("only Mass of the day" at St. Malachi) and `1841` Jan 2
+  06:45 ("NO 6:45am Mass").
+- `0242`: dated Dec 31 12:15 added in Notion.
+- St. Albert's adoration: closed from noon Dec 31 through Jan 1. Other parishes'
+  adoration changes were seen and left alone (user decision).
+- Not a fault, though the text layer says so: `st-basil-the-g`, whose Thursday
+  and Friday blocks come out swapped in text.
+
+What keeps breaking: a listing that OMITS a Mass, with no "no Mass" to find.
+v2.5.52's holiday check is the first thing that looks for it.
+
 ## 2026-12-26 (Holy Family; Dec 31 and Jan 1 in the covered week)
 
 Dispatched by the worker at 11:40:02 UTC, done in 22m29s, export chained. 156

@@ -2,6 +2,7 @@
 
 import argparse
 import asyncio
+import json
 import logging
 import re
 import sys
@@ -28,6 +29,7 @@ from utils.bulletin_week import (
 from utils.holidays import displaced_weekdays, obligations_in
 from utils.content_fingerprint import compare as compare_content
 from utils.cancellations import mark_cancelled_slots
+from utils import holiday_check
 from utils.verify_changes import verify_schedule_changes
 
 logging.basicConfig(
@@ -358,6 +360,7 @@ async def process_parish(
     set_parish_context(parish_id, parish_name)
     log_entries: list[str] = []
     warnings: list[str] = []
+    listing_task: asyncio.Task | None = None
 
     def log(msg: str):
         logger.info(f"[{parish_id}] {parish_name} - {msg}")
@@ -433,6 +436,20 @@ async def process_parish(
                 f"{'' if exact else ' (assumed - undated source)'} contains "
                 f"{named}; recurring changes on those weekdays are held"
             )
+
+            # Report-only: what does the bulletin print for those days? Read
+            # alongside the extraction, judged once the schedule is known.
+            if result.content_type == "pdf" and extractor.method == "direct_pdf":
+                listing_task = asyncio.create_task(holiday_check.read_all(
+                    extractor.client, extractor.model,
+                    {p.parish_id: p.name for p in group_parishes},
+                    week_start, result.pdf_bytes,
+                ))
+            else:
+                log(holiday_check.TAG + json.dumps({
+                    "id": parish_id, "name": parish_name,
+                    "week": week_start.isoformat(), "error": "no PDF bulletin",
+                }))
 
         # A parish website has no edition and no date, so `bulletin_date` is
         # None for these rows and always will be. Fingerprinting the extracted
@@ -545,6 +562,23 @@ async def process_parish(
             week=(week_start, week_end),
         ):
             log(msg)
+
+        if listing_task is not None:
+            for pid, listing in (await listing_task).items():
+                stored_masses = (stored_schedules.get(pid) or (None,))[0]
+                if not stored_masses:
+                    continue
+                try:
+                    for line in holiday_check.records(
+                        pid,
+                        next(p.name for p in group_parishes if p.parish_id == pid),
+                        listing, stored_masses,
+                        [m.model_dump(mode="json") for m in pairings[pid].mass_times],
+                        week_start, week_end,
+                    ):
+                        log(line)
+                except Exception as e:
+                    log(f"Holiday check failed for {pid}: {e}")
 
         for msg in await verify_schedule_changes(
             pairings, stored_schedules, _reextract,
@@ -682,6 +716,9 @@ async def process_parish(
     except Exception as e:
         logger.exception(f"Failed to process {parish_id}")
         return ProcessResult(parish_id, parish_name, success=False, error=str(e), warnings=warnings)
+    finally:
+        if listing_task is not None and not listing_task.done():
+            listing_task.cancel()
 
 
 def parse_arguments() -> argparse.Namespace:
