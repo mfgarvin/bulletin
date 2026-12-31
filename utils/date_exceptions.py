@@ -59,6 +59,62 @@ DATE_EXCEPTIONS: tuple[DateException, ...] = (
         "saint-albert-the-great-north-royalton-oh", date(2027, 1, 1),
         "adoration", "same notice: closed until Monday, January 4th",
     ),
+    DateException(
+        "1905", date(2027, 1, 1), "mass",
+        "'Jan. 1 - 10:00am Mass at St. Malachi (only Mass of the day)'",
+        times=frozenset({1730}),
+    ),
+)
+
+# 2026-12-31: the usual Thursday Mass is missing from the parish's own Dec 31
+# listing (12-27 bulletins). Each was read off the PAGE, not the text layer:
+# st-basil-the-g looked the same in text, where its Thursday and Friday blocks
+# come out swapped, and keeps its 8:00. Parishes whose bulletin contradicts
+# itself were left alone.
+_NOT_LISTED_2026_12_31: dict[str, frozenset[int]] = {
+    "0042": frozenset({1900}),
+    "0090": frozenset({1830}),
+    "0216": frozenset({900}),
+    "0242": frozenset({645, 1900}),  # 12:15 only
+    "0244": frozenset({830}),
+    "0288": frozenset({700}),  # "7:00am No Mass"
+    "0414": frozenset({800}),
+    "0523": frozenset({1210}),
+    "0674": frozenset({900}),
+    "0882": frozenset({800}),
+    "0885": frozenset({1210}),
+    "1130": frozenset({830}),
+    "1136": frozenset({800}),
+    "1170": frozenset({1900}),
+    "1285": frozenset({800}),
+    "1286": frozenset({1900}),
+    "13722": frozenset({900}),
+    "1397": frozenset({1200}),
+    "1445": frozenset({830}),
+    "1485": frozenset({1730}),
+    "1687": frozenset({730}),  # 8:00 that day, stored dated
+    "1734": frozenset({1100}),
+    "1736": frozenset({830}),
+    "1759": frozenset({1200}),
+    "1794": frozenset({628}),
+    "1806": frozenset({830}),
+    "1806-sjc": frozenset({1830}),
+    "1841": frozenset({1830}),  # 6:45am stays
+    "5493": frozenset({1130}),  # "NO SAINT ANN SHRINE MASS"; 9:00 stays
+    "amherst": frozenset({1900}),  # "no 7:00 p.m. evening Mass tonight"
+    "bearer": frozenset({800}),
+    "our-lady-of-angels-cleveland-oh": frozenset({1800}),
+    "our-lady-of-mount-carmel-wickliffe-oh": frozenset({700}),
+    "saint-john-bosco-parma-heights-oh": frozenset({1900}),
+    "shc": frozenset({845}),
+    "st-mary-painesville-oh": frozenset({645}),
+    "visitation-of-mary-parish-akron-oh": frozenset({800}),
+}
+
+DATE_EXCEPTIONS += tuple(
+    DateException(pid, date(2026, 12, 31), "mass",
+                  "not in the parish's Dec 31 listing", times=times)
+    for pid, times in _NOT_LISTED_2026_12_31.items()
 )
 
 

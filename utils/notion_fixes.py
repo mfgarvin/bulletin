@@ -2529,6 +2529,14 @@ _APP_FEEDBACK_2026_12: dict[str, ManualFix] = {
 }
 _merge_fixes(MANUAL_FIXES, _APP_FEEDBACK_2026_12)
 
+_merge_fixes(MANUAL_FIXES, {
+    "0242": ManualFix(
+        reason="2026-12-30: 'Thu Dec 31 St. Sylvester / 12:15PM' (12-27 "
+        "listing); the usual 6:45 and 7PM are off via utils/date_exceptions",
+        add_masses=_dated("Thursday", "2026-12-31", 1215),
+    ),
+})
+
 
 def _to_site(parish: FullParishData) -> SiteInfo:
     """Rebuild the typed schedule objects from the JSON stored in Notion.
