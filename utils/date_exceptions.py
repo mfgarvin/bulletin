@@ -60,6 +60,10 @@ DATE_EXCEPTIONS: tuple[DateException, ...] = (
         "adoration", "same notice: closed until Monday, January 4th",
     ),
     DateException(
+        "1841", date(2027, 1, 2), "mass",
+        "'Saturday, January 2nd: NO 6:45am Mass'", times=frozenset({645}),
+    ),
+    DateException(
         "1905", date(2027, 1, 1), "mass",
         "'Jan. 1 - 10:00am Mass at St. Malachi (only Mass of the day)'",
         times=frozenset({1730}),
@@ -105,6 +109,7 @@ _NOT_LISTED_2026_12_31: dict[str, frozenset[int]] = {
     "bearer": frozenset({800}),
     "our-lady-of-angels-cleveland-oh": frozenset({1800}),
     "our-lady-of-mount-carmel-wickliffe-oh": frozenset({700}),
+    "our-lady-of-victory-tallmadge-oh": frozenset({830}),  # 4:00 at St. Matthew
     "saint-john-bosco-parma-heights-oh": frozenset({1900}),
     "shc": frozenset({845}),
     "st-mary-painesville-oh": frozenset({645}),
