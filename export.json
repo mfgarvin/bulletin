@@ -1005,7 +1005,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -1130,7 +1130,7 @@
           "mass_date": null,
           "language": null,
           "notes": "Weekdays in Rectory Chapel",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -1478,7 +1478,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -2171,7 +2171,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -3119,7 +3119,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Thursday",
@@ -3127,7 +3127,7 @@
           "mass_date": null,
           "language": "Polish",
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -3159,6 +3159,14 @@
           "mass_date": null,
           "language": null,
           "notes": "Vigil Mass",
+          "cancelled": false
+        },
+        {
+          "day": "Thursday",
+          "start": "12:15",
+          "mass_date": "2026-12-31",
+          "language": null,
+          "notes": null,
           "cancelled": false
         },
         {
@@ -3317,7 +3325,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -4926,7 +4934,7 @@
           "mass_date": null,
           "language": null,
           "notes": "First Friday",
-          "cancelled": false,
+          "cancelled": true,
           "weeks_of_month": [
             1
           ]
@@ -5076,7 +5084,7 @@
           "mass_date": null,
           "language": null,
           "notes": "Saint Ann Shrine",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -6639,7 +6647,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -7405,7 +7413,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -8268,7 +8276,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -9284,7 +9292,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -9711,7 +9719,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -9982,7 +9990,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -10105,7 +10113,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -10749,7 +10757,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -11234,7 +11242,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -11570,7 +11578,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -11700,7 +11708,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -11911,7 +11919,7 @@
           "mass_date": null,
           "language": null,
           "notes": "Weekday Mass (in the Chapel)",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -12034,7 +12042,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -12549,7 +12557,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -14562,7 +14570,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -15576,7 +15584,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -16020,7 +16028,7 @@
           "mass_date": null,
           "language": null,
           "notes": "Subject to change",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -16821,7 +16829,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -17230,7 +17238,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -17427,7 +17435,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -17766,7 +17774,7 @@
           "mass_date": null,
           "language": null,
           "notes": "(Chapel)",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -17967,7 +17975,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -18200,7 +18208,7 @@
           "mass_date": null,
           "language": null,
           "notes": "(Chapel)",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -18818,7 +18826,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -19211,7 +19219,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -20537,7 +20545,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -21577,7 +21585,7 @@
           "mass_date": null,
           "language": null,
           "notes": "Daily Mass",
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Saturday",
@@ -22259,7 +22267,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -22521,7 +22529,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",
@@ -22910,7 +22918,7 @@
           "mass_date": null,
           "language": null,
           "notes": null,
-          "cancelled": false
+          "cancelled": true
         },
         {
           "day": "Friday",

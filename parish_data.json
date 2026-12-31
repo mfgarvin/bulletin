@@ -495,6 +495,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "830": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "1130": {
             "cancelled_on": [
@@ -556,6 +563,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "800": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "800": {
             "cancelled_on": [
@@ -746,6 +760,13 @@
     "Adoration": {},
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "1830": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "830": {
             "cancelled_on": [
@@ -1084,6 +1105,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "628": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "628": {
             "cancelled_on": [
@@ -1478,6 +1506,18 @@
     "Adoration": {},
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "645": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          },
+          "1900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "645": {
             "cancelled_on": [
@@ -1493,6 +1533,9 @@
       }
     },
     "Dated Masses": {
+      "2026-12-31": [
+        1215
+      ],
       "2027-01-01": [
         830,
         1000,
@@ -1592,6 +1635,13 @@
           "1830": {
             "cancelled_on": [
               "2027-01-01"
+            ]
+          }
+        },
+        "Thursday": {
+          "1830": {
+            "cancelled_on": [
+              "2026-12-31"
             ]
           }
         }
@@ -2267,6 +2317,9 @@
           "1730": {
             "weeks_of_month": [
               1
+            ],
+            "cancelled_on": [
+              "2027-01-01"
             ]
           }
         }
@@ -2342,6 +2395,13 @@
           "1130": {
             "cancelled_on": [
               "2027-01-01"
+            ]
+          }
+        },
+        "Thursday": {
+          "1130": {
+            "cancelled_on": [
+              "2026-12-31"
             ]
           }
         }
@@ -3054,6 +3114,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "645": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "1215": {
             "cancelled_on": [
@@ -3402,7 +3469,17 @@
       ]
     },
     "Adoration": {},
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "800": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-31": [
         1600
@@ -3823,6 +3900,13 @@
           "1700": {
             "weeks_of_month": [
               2
+            ]
+          }
+        },
+        "Thursday": {
+          "830": {
+            "cancelled_on": [
+              "2026-12-31"
             ]
           }
         }
@@ -4361,6 +4445,13 @@
               "2027-01-01"
             ]
           }
+        },
+        "Thursday": {
+          "1900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
         }
       }
     },
@@ -4565,6 +4656,13 @@
               "2027-01-01"
             ]
           }
+        },
+        "Thursday": {
+          "1900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
         }
       }
     },
@@ -4648,7 +4746,17 @@
         }
       ]
     },
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "830": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-31": [
         1600
@@ -4702,6 +4810,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "1200": {
             "cancelled_on": [
@@ -5008,6 +5123,13 @@
             ]
           }
         },
+        "Thursday": {
+          "1900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "700": {
             "cancelled_on": [
@@ -5214,7 +5336,17 @@
       ]
     },
     "Adoration": {},
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "1210": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-31": [
         1600
@@ -5350,7 +5482,17 @@
       ]
     },
     "Adoration": {},
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "1100": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-31": [
         1600
@@ -5413,6 +5555,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "1200": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "900": {
             "cancelled_on": [
@@ -5521,6 +5670,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "800": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "800": {
             "cancelled_on": [
@@ -5593,6 +5749,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "800": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "800": {
             "cancelled_on": [
@@ -5821,6 +5984,13 @@
     "Adoration": {},
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "800": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "800": {
             "excluded_weeks": [
@@ -6717,7 +6887,17 @@
     },
     "Confessions": {},
     "Adoration": {},
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "700": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-31": [
         1600
@@ -7181,6 +7361,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "830": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "830": {
             "cancelled_on": [
@@ -7381,6 +7568,13 @@
           "815": {
             "cancelled_on": [
               "2027-01-01"
+            ]
+          }
+        },
+        "Thursday": {
+          "1730": {
+            "cancelled_on": [
+              "2026-12-31"
             ]
           }
         }
@@ -7777,6 +7971,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "1830": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "830": {
             "cancelled_on": [
@@ -7968,6 +8169,13 @@
     "Adoration": {},
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "1210": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "1210": {
             "cancelled_on": [
@@ -8071,6 +8279,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "845": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "845": {
             "cancelled_on": [
@@ -8245,6 +8460,13 @@
             ]
           }
         },
+        "Thursday": {
+          "900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "900": {
             "cancelled_on": [
@@ -8348,7 +8570,17 @@
       ]
     },
     "Adoration": {},
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-31": [
         1700
@@ -8468,6 +8700,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "700": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "700": {
             "cancelled_on": [
@@ -8801,6 +9040,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "1800": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "1800": {
             "cancelled_on": [
@@ -8968,6 +9214,13 @@
           "800": {
             "cancelled_on": [
               "2027-01-01"
+            ]
+          }
+        },
+        "Thursday": {
+          "1900": {
+            "cancelled_on": [
+              "2026-12-31"
             ]
           }
         }
@@ -9535,6 +9788,13 @@
               "2027-01-01"
             ]
           }
+        },
+        "Thursday": {
+          "1900": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
         }
       }
     },
@@ -9999,7 +10259,17 @@
         }
       ]
     },
-    "Rules": {},
+    "Rules": {
+      "Mass Times": {
+        "Thursday": {
+          "1200": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        }
+      }
+    },
     "Dated Masses": {
       "2026-12-31": [
         1700
@@ -10310,6 +10580,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "730": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "730": {
             "cancelled_on": [
@@ -10432,6 +10709,13 @@
     },
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "800": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "800": {
             "cancelled_on": [
@@ -10564,6 +10848,13 @@
     "Adoration": {},
     "Rules": {
       "Mass Times": {
+        "Thursday": {
+          "830": {
+            "cancelled_on": [
+              "2026-12-31"
+            ]
+          }
+        },
         "Friday": {
           "830": {
             "cancelled_on": [
